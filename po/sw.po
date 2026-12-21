@@ -1,0 +1,1624 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: btrfs-gtk 0.1.0\n"
+"Language: sw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/routines_ui.rs:33
+msgid " (completed successfully)"
+msgstr " (imekamilika kwa mafanikio)"
+
+#: src/routines.rs:150
+msgid " (configured in {path})"
+msgstr " (imesanidiwa katika {path})"
+
+#: src/routines_ui.rs:36
+msgid " (failed with code {c})"
+msgstr " (imeshindwa kwa msimbo {c})"
+
+#: src/storage_ui.rs:21
+msgid " (forced: tries to compress everything)"
+msgstr " (kwa nguvu: hujaribu kubana kila kitu)"
+
+#: src/routines_ui.rs:35
+msgid " (found uncorrectable errors)"
+msgstr " (imepata hitilafu zisizoweza kusahihishwa)"
+
+#: src/routines_ui.rs:37
+msgid " (was interrupted)"
+msgstr " (imekatizwa)"
+
+#: src/routines.rs:150
+msgid " · Does not include this filesystem{arg0}"
+msgstr " · Haujumuishi mfumo huu wa faili{arg0}"
+
+#: src/storage_ui.rs:51
+msgid " · Out of date: rescan recommended"
+msgstr " · Imepitwa na wakati: inapendekezwa kuchanganua upya"
+
+#: src/overview.rs:403
+msgid " · This kernel requires administrator permissions to report errors"
+msgstr " · Kerneli hii inahitaji ruhusa ya msimamizi ili kuripoti hitilafu"
+
+#: src/overview.rs:212
+msgid " · occupies {arg0} on disk"
+msgstr " · inachukua {arg0} kwenye diski"
+
+#: src/scrub_ui.rs:287
+msgid " · took {d}"
+msgstr " · ilichukua {d}"
+
+#: src/subvol_ui.rs:203
+msgid ". Enable quotas to see how much space each one uses"
+msgstr ". Washa migao ili kuona nafasi inayotumiwa na kila moja"
+
+#: src/subvol_ui.rs:206
+msgid ". The default is the filesystem root (ID 5)"
+msgstr ". Chaguomsingi ni mzizi wa mfumo wa faili (ID 5)"
+
+#: src/balance_ui.rs:109
+msgid ": unallocated space has not changed"
+msgstr ": nafasi isiyogawiwa haijabadilika"
+
+#: src/balance_ui.rs:108
+msgid ": {arg0} more unallocated"
+msgstr ": {arg0} zaidi isiyogawiwa"
+
+#: src/window.rs:1022
+msgid "A compression change is already in progress on this filesystem"
+msgstr "Tayari kuna badiliko la ubanaji linaloendelea kwenye mfumo huu wa faili"
+
+#: src/storage_ui.rs:111
+msgid "A folder or file"
+msgstr "Folda au faili"
+
+#: src/window.rs:841
+msgid "A quota change is already in progress on this filesystem"
+msgstr "Tayari kuna badiliko la migao linaloendelea kwenye mfumo huu wa faili"
+
+#: src/scrub_ui.rs:293
+msgid "A scrub has never been run"
+msgstr "Ukaguzi haujawahi kuendeshwa"
+
+#: src/scrub_ui.rs:85
+msgid "A scrub is already running"
+msgstr "Ukaguzi tayari unaendelea"
+
+#: src/window.rs:95
+msgid "About btrfs Volumes"
+msgstr "Kuhusu Sehemu za hifadhi za btrfs"
+
+#: src/overview.rs:80
+msgid "Activating a swap file"
+msgstr "Inawasha faili ya swap"
+
+#: src/overview.rs:76
+msgid "Adding a device"
+msgstr "Inaongeza kifaa"
+
+#: src/routines.rs:173
+msgid "Additional timer: {timer}"
+msgstr "Kipima muda cha ziada: {timer}"
+
+#: src/overview.rs:206
+msgid "Allocated and used space are unknown"
+msgstr "Nafasi iliyogawiwa na iliyotumika haijulikani"
+
+#: src/ops.rs:311
+msgid "An operation failed"
+msgstr "Operesheni moja imeshindwa"
+
+#: src/balance_ui.rs:270
+msgid "Another operation is in progress: {arg0}"
+msgstr "Operesheni nyingine inaendelea: {arg0}"
+
+#: src/window.rs:92
+msgid "Appearance"
+msgstr "Mwonekano"
+
+#: src/session.rs:350
+msgid "Authentication cancelled"
+msgstr "Uthibitishaji umeghairiwa"
+
+#: src/balance_ui.rs:196
+msgid "Balance"
+msgstr "Usawazishaji"
+
+#: src/balance_ui.rs:120
+msgid "Balance failed"
+msgstr "Usawazishaji umeshindwa"
+
+#: src/balance_ui.rs:63
+msgid "Balance is no longer being monitored"
+msgstr "Usawazishaji haufuatiliwi tena"
+
+#: src/window.rs:1321
+msgid "Balance of “{title}”"
+msgstr "Usawazishaji wa “{title}”"
+
+#: src/balance_ui.rs:265 src/overview.rs:75
+msgid "Balance paused"
+msgstr "Usawazishaji umesitishwa"
+
+#: src/balance_ui.rs:258 src/balance_ui.rs:260 src/balance_ui.rs:262
+#: src/overview.rs:74
+msgid "Balance running"
+msgstr "Usawazishaji unaendelea"
+
+#: src/overview.rs:39
+msgid "Btrfs counts these since the filesystem was created or the counters were reset. See the error types in the device section below."
+msgstr "Btrfs huzihesabu tangu mfumo wa faili ulipoundwa au vihesabio vilipowekwa upya. Angalia aina za hitilafu katika sehemu ya kifaa hapa chini."
+
+#: src/window.rs:1413
+msgid "Btrfs status and maintenance"
+msgstr "Hali na matengenezo ya Btrfs"
+
+#: src/window.rs:1219
+msgid "Btrfs will move the contents of underused chunks into other chunks and return their space to “unallocated”. It involves intensive disk access and may take a while. The kernel performs it: it continues even if you close the window, and can be paused or cancelled."
+msgstr "Btrfs itahamisha maudhui ya vipande visivyotumika sana kwenda vipande vingine na kurudisha nafasi yao kwa “isiyogawiwa”. Hutumia diski kwa wingi na inaweza kuchukua muda. Kerneli ndiyo hufanya kazi hii: huendelea hata ukifunga dirisha, na inaweza kusitishwa au kughairiwa."
+
+#: src/window.rs:628
+msgid "Btrfs will read all data and metadata on the devices. This may take hours and involves intensive disk access. The kernel performs it: it continues even if you close the window, and can be stopped and resumed."
+msgstr "Btrfs itasoma data na metadata yote kwenye vifaa. Inaweza kuchukua saa kadhaa na hutumia diski kwa wingi. Kerneli ndiyo hufanya kazi hii: huendelea hata ukifunga dirisha, na inaweza kusimamishwa na kuendelezwa."
+
+#: src/window.rs:766
+msgid "Btrfs will track the space used by every subvolume and snapshot. This has a performance cost, especially with many snapshots. Snapper uses quotas if QGROUP is configured."
+msgstr "Btrfs itafuatilia nafasi inayotumiwa na kila sehemu ndogo na nakala. Hupunguza utendaji, hasa kukiwa na nakala nyingi. Snapper hutumia migao ikiwa QGROUP imesanidiwa."
+
+#: src/overview.rs:418
+msgid "By Btrfs device number, as in “btrfs device stats”."
+msgstr "Kwa namba ya kifaa cha Btrfs, kama ilivyo katika “btrfs device stats”."
+
+#: src/balance_ui.rs:265
+msgid "Can be resumed or cancelled"
+msgstr "Inaweza kuendelezwa au kughairiwa"
+
+#: src/balance_ui.rs:221
+msgid "Cancel"
+msgstr "Ghairi"
+
+#: src/window.rs:1239
+msgid "Cancel balance?"
+msgstr "Ghairi usawazishaji?"
+
+#: src/balance_ui.rs:134
+msgid "Cancellation requested, but btrfs did not report the outcome{freed}."
+msgstr "Kughairi kumeombwa, lakini btrfs haikuripoti matokeo{freed}."
+
+#: src/balance_ui.rs:117 src/balance_ui.rs:131
+msgid "Cancelled"
+msgstr "Imeghairiwa"
+
+#: src/balance_ui.rs:254
+msgid "Cancelling…"
+msgstr "Inaghairi…"
+
+#: src/scrub_ui.rs:87
+msgid "Cannot scrub while a device is being replaced"
+msgstr "Haiwezekani kukagua wakati kifaa kinabadilishwa"
+
+#: src/balance_ui.rs:84
+msgid "Cannot start a balance: {arg0}"
+msgstr "Haiwezekani kuanza usawazishaji: {arg0}"
+
+#: src/balance_ui.rs:269
+msgid "Cannot start now"
+msgstr "Haiwezekani kuanza sasa"
+
+#: src/window.rs:618
+msgid "Check only"
+msgstr "Kagua tu"
+
+#: src/scrub_ui.rs:221
+msgid "Check scrub status"
+msgstr "Tazama hali ya ukaguzi"
+
+#: src/scrub_ui.rs:217
+msgid "Check status"
+msgstr "Tazama hali"
+
+#: src/balance_ui.rs:260 src/balance_ui.rs:266 src/routines_ui.rs:111
+#: src/scrub_ui.rs:282
+msgid "Checking…"
+msgstr "Inakagua…"
+
+#: src/overview.rs:459
+msgid "Checksum"
+msgstr "Checksum"
+
+#: src/window.rs:977
+msgid "Choose a folder"
+msgstr "Chagua folda"
+
+#: src/window.rs:1421
+msgid "Close"
+msgstr "Funga"
+
+#: src/balance_ui.rs:197
+msgid "Compacts underused chunks and returns their space to “unallocated”. This is not routine maintenance: it is useful when unallocated space is low."
+msgstr "Hubana vipande visivyotumika sana na kurudisha nafasi yao kwa “isiyogawiwa”. Si matengenezo ya kawaida: ni muhimu nafasi isiyogawiwa ikiwa chache."
+
+#: src/ops.rs:313
+msgid "Completed"
+msgstr "Imekamilika"
+
+#: src/scrub_ui.rs:72
+msgid "Completed with errors"
+msgstr "Imekamilika na hitilafu"
+
+#: src/ops.rs:312
+msgid "Completed with warnings"
+msgstr "Imekamilika na maonyo"
+
+#: src/scrub_ui.rs:74
+msgid "Completed without an error summary"
+msgstr "Imekamilika bila muhtasari wa hitilafu"
+
+#: src/scrub_ui.rs:71
+msgid "Completed without errors"
+msgstr "Imekamilika bila hitilafu"
+
+#: src/balance_ui.rs:118
+msgid "Completed{freed}"
+msgstr "Imekamilika{freed}"
+
+#: src/storage_ui.rs:98 src/window.rs:994
+msgid "Compression"
+msgstr "Ubanaji"
+
+#: src/window.rs:1009
+msgid "Compression of “{path}”"
+msgstr "Ubanaji wa “{path}”"
+
+#: src/window.rs:1037
+msgid "Compression of “{path}”: {arg0}"
+msgstr "Ubanaji wa “{path}”: {arg0}"
+
+#: src/balance_ui.rs:258
+msgid "Continues even if you close the window"
+msgstr "Huendelea hata ukifunga dirisha"
+
+#: src/window.rs:1256
+msgid "Could not cancel balance: {e}"
+msgstr "Haikuweza kughairi usawazishaji: {e}"
+
+#: src/window.rs:1035
+msgid "Could not change compression of “{path}”: {e}"
+msgstr "Haikuweza kubadilisha ubanaji wa “{path}”: {e}"
+
+#: src/window.rs:1130
+msgid "Could not change {timer}: {e}"
+msgstr "Haikuweza kubadilisha {timer}: {e}"
+
+#: src/session.rs:352
+msgid "Could not open the administrator session (code {c})"
+msgstr "Haikuweza kufungua kipindi cha msimamizi (msimbo {c})"
+
+#: src/window.rs:1177
+msgid "Could not pause balance: {e}"
+msgstr "Haikuweza kusitisha usawazishaji: {e}"
+
+#: src/window.rs:1100
+msgid "Could not query systemd"
+msgstr "Haikuweza kuuliza systemd"
+
+#: src/overview.rs:248
+msgid "Could not read"
+msgstr "Haikuweza kusoma"
+
+#: src/balance_ui.rs:123
+msgid "Could not read the btrfs result."
+msgstr "Haikuweza kusoma matokeo ya btrfs."
+
+#: src/window.rs:1004
+msgid "Could not read the current setting ({e})."
+msgstr "Haikuweza kusoma mpangilio wa sasa ({e})."
+
+#: src/subvol_ui.rs:197
+msgid "Could not read the list"
+msgstr "Haikuweza kusoma orodha"
+
+#: src/window.rs:727
+msgid "Could not read the outcome. Check scrub status."
+msgstr "Haikuweza kusoma matokeo. Tazama hali ya ukaguzi."
+
+#: src/window.rs:901
+msgid "Could not reload the subvolume list: {e}"
+msgstr "Haikuweza kupakia upya orodha ya sehemu ndogo: {e}"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Haikuweza kuhifadhi mwonekano"
+
+#: src/i18n.rs:343
+msgid "Could not save language: {error}"
+msgstr "Haikuweza kuhifadhi lugha: {error}"
+
+#: src/session.rs:402
+msgid "Could not send the command to the administrator session: {e}"
+msgstr "Haikuweza kutuma amri kwa kipindi cha msimamizi: {e}"
+
+#: src/window.rs:604
+msgid "Could not stop scrub: {e}"
+msgstr "Haikuweza kusimamisha ukaguzi: {e}"
+
+#: src/window.rs:1038
+msgid "Could not verify compression of “{path}”: {e}"
+msgstr "Haikuweza kuthibitisha ubanaji wa “{path}”: {e}"
+
+#: src/storage_ui.rs:174
+msgid "Could not verify quota status"
+msgstr "Haikuweza kuthibitisha hali ya migao"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Giza"
+
+#: src/overview.rs:362
+msgid "Data"
+msgstr "Data"
+
+#: src/window.rs:1240
+msgid "Data already moved stays where it is; the remaining work will not be done. If it is running, the current chunk finishes before stopping."
+msgstr "Data iliyokwisha hamishwa itabaki ilipo; kazi iliyobaki haitafanywa. Ikiwa inaendesha, kipande cha sasa kitakamilika kabla ya kusimama."
+
+#: src/overview.rs:363
+msgid "Data and metadata"
+msgstr "Data na metadata"
+
+#: src/window.rs:1202
+msgid "Data chunks to compact"
+msgstr "Vipande vya data vya kubana"
+
+#: src/overview.rs:427
+msgid "Device no. {id}"
+msgstr "Kifaa nambari {id}"
+
+#: src/overview.rs:31
+msgid "Device no. {id} is missing"
+msgstr "Kifaa nambari {id} hakipo"
+
+#: src/overview.rs:381
+msgid "Device sizes"
+msgstr "Ukubwa wa vifaa"
+
+#: src/overview.rs:394
+msgid "Devices"
+msgstr "Vifaa"
+
+#: src/window.rs:776
+msgid "Disable quotas?"
+msgstr "Zima migao?"
+
+#: src/storage_ui.rs:85
+msgid "Disabled"
+msgstr "Imezimwa"
+
+#: src/storage_ui.rs:58
+msgid "Disable…"
+msgstr "Zima…"
+
+#: src/overview.rs:358
+msgid "Disk space distribution"
+msgstr "Mgawanyo wa nafasi ya diski"
+
+#: src/ops.rs:215
+msgid "Dismiss"
+msgstr "Ondoa"
+
+#: src/routines.rs:126
+msgid "Distribution timer for {mount}"
+msgstr "Kipima muda cha usambazaji kwa {mount}"
+
+#: src/window.rs:619
+msgid "Does not try to repair damaged data"
+msgstr "Haijaribu kurekebisha data iliyoharibika"
+
+#: src/window.rs:1195
+msgid "Empty only"
+msgstr "Tupu pekee"
+
+#: src/window.rs:765
+msgid "Enable quotas?"
+msgstr "Washa migao?"
+
+#: src/storage_ui.rs:48
+msgid "Enabled"
+msgstr "Imewashwa"
+
+#: src/storage_ui.rs:48
+msgid "Enabled (simple)"
+msgstr "Imewashwa (rahisi)"
+
+#: src/routines_ui.rs:27
+msgid "Enabled, but the timer is not running"
+msgstr "Imewashwa, lakini kipima muda hakiendeshi"
+
+#: src/storage_ui.rs:87
+msgid "Enable…"
+msgstr "Washa…"
+
+#: src/scrub_ui.rs:259
+msgid "Errors"
+msgstr "Hitilafu"
+
+#: src/overview.rs:417
+msgid "Errors per device"
+msgstr "Hitilafu kwa kila kifaa"
+
+#: src/overview.rs:465
+msgid "Features"
+msgstr "Vipengele"
+
+#: src/balance_ui.rs:254 src/balance_ui.rs:256
+msgid "Finishing the current chunk"
+msgstr "Inamaliza kipande cha sasa"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Fuata mfumo"
+
+#: src/window.rs:1421
+msgid "General"
+msgstr "Jumla"
+
+#: src/routines_ui.rs:43
+msgid "Has not run yet"
+msgstr "Bado haijaendeshwa"
+
+#: src/window.rs:1203
+msgid "Higher: frees more space and takes longer"
+msgstr "Juu zaidi: huachilia nafasi zaidi na huchukua muda zaidi"
+
+#: src/overview.rs:51
+msgid "If Btrfs needs a new metadata chunk ({arg0} on disk) and there is no room, it will report “no space” even if there is space in data chunks. A balance (under “Maintenance”) can compact underused chunks and free space."
+msgstr "Ikiwa Btrfs inahitaji kipande kipya cha metadata ({arg0} kwenye diski) na hakuna nafasi, itaripoti “hakuna nafasi” hata kama kuna nafasi katika vipande vya data. Usawazishaji (katika “Matengenezo”) unaweza kubana vipande visivyotumika sana na kuachilia nafasi."
+
+#: src/window.rs:1208
+msgid "Include metadata"
+msgstr "Jumuisha metadata"
+
+#: src/overview.rs:450
+msgid "Information"
+msgstr "Taarifa"
+
+#: src/window.rs:725
+msgid "Interrupted; can be resumed"
+msgstr "Imekatizwa; inaweza kuendelezwa"
+
+#: src/window.rs:1006
+msgid "It currently has its own setting: {c}."
+msgstr "Kwa sasa ina mpangilio wake: {c}."
+
+#: src/window.rs:1005
+msgid "It currently uses the mount setting."
+msgstr "Kwa sasa inatumia mpangilio wa uwekaji."
+
+#: src/window.rs:1421 src/window.rs:94
+msgid "Keyboard shortcuts"
+msgstr "Njia za mkato za kibodi"
+
+#: src/overview.rs:452
+msgid "Label"
+msgstr "Lebo"
+
+#: src/window.rs:93 src/window.rs:97
+msgid "Language"
+msgstr "Lugha"
+
+#: src/i18n.rs:340
+msgid "Language saved. Restart the application to apply it."
+msgstr "Lugha imehifadhiwa. Anzisha upya programu ili itumike."
+
+#: src/scrub_ui.rs:290
+msgid "Last scrub completed"
+msgstr "Ukaguzi wa mwisho umekamilika"
+
+#: src/scrub_ui.rs:292
+msgid "Last scrub interrupted"
+msgstr "Ukaguzi wa mwisho ulikatizwa"
+
+#: src/scrub_ui.rs:291
+msgid "Last scrub stopped"
+msgstr "Ukaguzi wa mwisho ulisimamishwa"
+
+#: src/routines_ui.rs:41
+msgid "Last: {arg0}{result}"
+msgstr "Wa mwisho: {arg0}{result}"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Angavu"
+
+#: src/window.rs:100
+msgid "Main menu"
+msgstr "Menyu kuu"
+
+#: src/window.rs:131
+msgid "Maintenance"
+msgstr "Matengenezo"
+
+#: src/window.rs:228
+msgid "Maintenance requires administrator permissions"
+msgstr "Matengenezo yanahitaji ruhusa ya msimamizi"
+
+#: src/overview.rs:364
+msgid "Metadata"
+msgstr "Metadata"
+
+#: src/overview.rs:425
+msgid "Missing · {sub}"
+msgstr "Haipo · {sub}"
+
+#: src/balance_ui.rs:218
+msgid "Monitor progress"
+msgstr "Fuatilia maendeleo"
+
+#: src/balance_ui.rs:128 src/window.rs:1361 src/window.rs:712
+msgid "Monitoring stopped"
+msgstr "Ufuatiliaji umesimamishwa"
+
+#: src/storage_ui.rs:102
+msgid "Mount option"
+msgstr "Chaguo la uwekaji"
+
+#: src/overview.rs:454
+msgid "Mount point"
+msgid_plural "Mount points"
+msgstr[0] "Sehemu ya uwekaji"
+msgstr[1] "Sehemu za uwekaji"
+
+#: src/window.rs:987
+msgid "Mount setting"
+msgstr "Mpangilio wa uwekaji"
+
+#: src/overview.rs:330
+msgid "Needs attention"
+msgstr "Inahitaji uangalifu"
+
+#: src/routines_ui.rs:26
+msgid "Next: {arg0}"
+msgstr "Ijayo: {arg0}"
+
+#: src/session.rs:460
+msgid "No administrator session"
+msgstr "Hakuna kipindi cha msimamizi"
+
+#: src/balance_ui.rs:272
+msgid "No balance running"
+msgstr "Hakuna usawazishaji unaoendelea"
+
+#: src/balance_ui.rs:86
+msgid "No balance to cancel"
+msgstr "Hakuna usawazishaji wa kughairi"
+
+#: src/storage_ui.rs:105
+msgid "No compression (mount “compress” option)"
+msgstr "Hakuna ubanaji (chaguo la uwekaji “compress”)"
+
+#: src/overview.rs:423
+msgid "No data"
+msgstr "Hakuna data"
+
+#: src/overview.rs:265 src/scrub_ui.rs:38
+msgid "No errors"
+msgstr "Hakuna hitilafu"
+
+#: src/overview.rs:452
+msgid "No label"
+msgstr "Hakuna lebo"
+
+#: src/balance_ui.rs:116 src/balance_ui.rs:133 src/balance_ui.rs:142
+#: src/window.rs:727
+msgid "No longer running"
+msgstr "Haiendeshi tena"
+
+#: src/routines_ui.rs:137
+msgid "No maintenance timers"
+msgstr "Hakuna vipima muda vya matengenezo"
+
+#: src/window.rs:141
+msgid "No mounted Btrfs filesystems"
+msgstr "Hakuna mfumo wa faili wa Btrfs uliowekwa"
+
+#: src/balance_ui.rs:85
+msgid "No paused balance to resume"
+msgstr "Hakuna usawazishaji uliositishwa wa kuendeleza"
+
+#: src/overview.rs:462
+msgid "Node and sector size"
+msgstr "Ukubwa wa nodi na sekta"
+
+#: src/window.rs:987
+msgid "None"
+msgstr "Hakuna"
+
+#: src/session.rs:351
+msgid "Not authorized"
+msgstr "Hajaidhinishwa"
+
+#: src/storage_ui.rs:99
+msgid "Only affects future writes; existing data is unchanged."
+msgstr "Huathiri maandishi ya baadaye pekee; data iliyopo haibadiliki."
+
+#: src/overview.rs:343
+msgid "Operation in progress"
+msgstr "Operesheni inaendelea"
+
+#: src/balance_ui.rs:219
+msgid "Pause"
+msgstr "Sitisha"
+
+#: src/balance_ui.rs:136
+msgid "Pause not confirmed"
+msgstr "Usitishaji haujathibitishwa"
+
+#: src/balance_ui.rs:115 src/balance_ui.rs:127
+msgid "Paused; can be resumed"
+msgstr "Imesitishwa; inaweza kuendelezwa"
+
+#: src/balance_ui.rs:256
+msgid "Pausing…"
+msgstr "Inasitisha…"
+
+#: src/routines.rs:157 src/routines.rs:180
+msgid "Periodic balance"
+msgstr "Usawazishaji wa mara kwa mara"
+
+#: src/routines.rs:125 src/routines.rs:157 src/routines.rs:180
+msgid "Periodic scrub"
+msgstr "Ukaguzi wa mara kwa mara"
+
+#: src/scrub_ui.rs:283
+msgid "Press refresh to check"
+msgstr "Bonyeza onyesha upya ili kukagua"
+
+#: src/balance_ui.rs:262
+msgid "Press “Monitor progress” to see how much remains"
+msgstr "Bonyeza “Fuatilia maendeleo” ili kuona kiasi kilichobaki"
+
+#: src/window.rs:1373
+msgid "Previous balance of “{title}”: {message}"
+msgstr "Usawazishaji uliopita wa “{title}”: {message}"
+
+#: src/storage_ui.rs:127
+msgid "Quota group {l}/{id}"
+msgstr "Kikundi cha mgao {l}/{id}"
+
+#: src/storage_ui.rs:42
+msgid "Quotas"
+msgstr "Migao"
+
+#: src/overview.rs:44
+msgid "Quotas are out of date"
+msgstr "Migao imepitwa na wakati"
+
+#: src/storage_ui.rs:171 src/window.rs:800
+msgid "Quotas disabled"
+msgstr "Migao imezimwa"
+
+#: src/storage_ui.rs:170 src/window.rs:800
+msgid "Quotas enabled"
+msgstr "Migao imewashwa"
+
+#: src/subvol_ui.rs:196
+msgid "Reading the list…"
+msgstr "Inasoma orodha…"
+
+#: src/scrub_ui.rs:208
+msgid "Reads all data and metadata and verifies their checksums. With redundant copies (DUP, RAID1…), it repairs damaged data."
+msgstr "Husoma data na metadata yote na kuthibitisha checksum zake. Kukiwa na nakala za ziada (DUP, RAID1…), hurekebisha data iliyoharibika."
+
+#: src/window.rs:1421
+msgid "Refresh"
+msgstr "Onyesha upya"
+
+#: src/subvol_ui.rs:95
+msgid "Reload the list"
+msgstr "Pakia orodha upya"
+
+#: src/overview.rs:77
+msgid "Removing a device"
+msgstr "Inaondoa kifaa"
+
+#: src/overview.rs:78
+msgid "Replacing a device"
+msgstr "Inabadilisha kifaa"
+
+#: src/routines_ui.rs:83
+msgid "Reported by {arg0}. Check scrub status under “Maintenance” for details."
+msgstr "Imeripotiwa na {arg0}. Tazama hali ya ukaguzi katika “Matengenezo” kwa maelezo zaidi."
+
+#: src/storage_ui.rs:57
+msgid "Rescan"
+msgstr "Changanua upya"
+
+#: src/window.rs:783
+msgid "Rescanning quotas in the background"
+msgstr "Inachanganua migao upya chinichini"
+
+#: src/overview.rs:79
+msgid "Resizing"
+msgstr "Inabadilisha ukubwa"
+
+#: src/balance_ui.rs:220 src/scrub_ui.rs:224
+msgid "Resume"
+msgstr "Endelea"
+
+#: src/scrub_ui.rs:286
+msgid "Resumed on {when}"
+msgstr "Iliendelezwa {when}"
+
+#: src/subvol_ui.rs:197
+msgid "Retry"
+msgstr "Jaribu tena"
+
+#: src/routines_ui.rs:96
+msgid "Routines"
+msgstr "Kazi"
+
+#: src/scrub_ui.rs:207
+msgid "Scrub"
+msgstr "Ukaguzi"
+
+#: src/window.rs:686
+msgid "Scrub of “{title}”"
+msgstr "Ukaguzi wa “{title}”"
+
+#: src/scrub_ui.rs:289 src/window.rs:457
+msgid "Scrub running"
+msgstr "Ukaguzi unaendelea"
+
+#: src/subvol_ui.rs:101
+msgid "Show"
+msgstr "Onyesha"
+
+#: src/window.rs:216
+msgid "Simulated data: read-only"
+msgstr "Data ya kuigiza: kusoma pekee"
+
+#: src/subvol_ui.rs:244
+msgid "Snapshots without a source"
+msgstr "Nakala zisizo na chanzo"
+
+#: src/overview.rs:353
+msgid "Space"
+msgstr "Nafasi"
+
+#: src/window.rs:1218
+msgid "Start a balance on “{arg0}”?"
+msgstr "Anza usawazishaji kwenye “{arg0}”?"
+
+#: src/window.rs:627
+msgid "Start a scrub on “{arg0}”?"
+msgstr "Anza ukaguzi kwenye “{arg0}”?"
+
+#: src/scrub_ui.rs:286
+msgid "Started on {when}"
+msgstr "Ilianza {when}"
+
+#: src/balance_ui.rs:217 src/scrub_ui.rs:222
+msgid "Start…"
+msgstr "Anza…"
+
+#: src/window.rs:130 src/window.rs:153
+msgid "Status"
+msgstr "Hali"
+
+#: src/scrub_ui.rs:223
+msgid "Stop"
+msgstr "Simamisha"
+
+#: src/window.rs:724
+msgid "Stopped; can be resumed"
+msgstr "Imesimamishwa; inaweza kuendelezwa"
+
+#: src/window.rs:777
+msgid "Subvolume sizes are no longer tracked and limits that depend on quotas, such as Snapper space limits (SPACE_LIMIT), are lost."
+msgstr "Ukubwa wa sehemu ndogo hautafuatiliwa tena na mipaka inayotegemea migao, kama mipaka ya nafasi ya Snapper (SPACE_LIMIT), itapotea."
+
+#: src/subvol_ui.rs:100
+msgid "Subvolumes"
+msgstr "Sehemu ndogo"
+
+#: src/balance_ui.rs:138
+msgid "Successful completion not confirmed"
+msgstr "Ukamilishaji wenye mafanikio haujathibitishwa"
+
+#: src/overview.rs:365
+msgid "System"
+msgstr "Mfumo"
+
+#: src/i18n.rs:365
+msgid "System language"
+msgstr "Lugha ya mfumo"
+
+#: src/session.rs:274
+msgid "The administrator session has closed"
+msgstr "Kipindi cha msimamizi kimefungwa"
+
+#: src/window.rs:938
+msgid "The administrator session has closed: “Maintenance” is locked again"
+msgstr "Kipindi cha msimamizi kimefungwa: “Matengenezo” yamefungwa tena"
+
+#: src/session.rs:271
+msgid "The app is read-only with simulated data (BTRFS_GTK_ROOT)"
+msgstr "Programu iko katika hali ya kusoma pekee ikiwa na data ya kuigiza (BTRFS_GTK_ROOT)"
+
+#: src/window.rs:1362
+msgid "The balance continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "Usawazishaji unaendelea katika kerneli. Fungua “Matengenezo” ili kuufuatilia tena."
+
+#: src/routines_ui.rs:138
+msgid "The distribution does not provide any for Btrfs; the btrfsmaintenance package adds them. If you create a timer whose service runs btrfs scrub or btrfs balance on this filesystem, it will appear here."
+msgstr "Usambazaji hautoi kipima muda chochote cha Btrfs; kifurushi cha btrfsmaintenance huviongeza. Ukiunda kipima muda ambacho huduma yake huendesha btrfs scrub au btrfs balance kwenye mfumo huu wa faili, kitaonekana hapa."
+
+#: src/overview.rs:32
+msgid "The kernel cannot find it. Depending on the profile, the filesystem may continue operating in degraded mode or may not allow writes."
+msgstr "Kerneli haikipati. Kutegemea wasifu, mfumo wa faili unaweza kuendelea katika hali duni au usiruhusu kuandika."
+
+#: src/overview.rs:344
+msgid "The kernel performs this operation; it continues even if you close the window."
+msgstr "Kerneli ndiyo hufanya operesheni hii; huendelea hata ukifunga dirisha."
+
+#: src/routines_ui.rs:86
+msgid "The last run of “{arg0}” failed"
+msgstr "Uendeshaji wa mwisho wa “{arg0}” ulishindwa"
+
+#: src/routines_ui.rs:82
+msgid "The last scheduled scrub found uncorrectable errors"
+msgstr "Ukaguzi wa mwisho uliopangwa ulipata hitilafu zisizoweza kusahihishwa"
+
+#: src/overview.rs:27
+msgid "The last scrub found errors"
+msgstr "Ukaguzi wa mwisho ulipata hitilafu"
+
+#: src/session.rs:310
+msgid "The operation is no longer running"
+msgstr "Operesheni haiendeshi tena"
+
+#: src/balance_ui.rs:123
+msgid "The outcome is unknown"
+msgstr "Matokeo hayajulikani"
+
+#: src/balance_ui.rs:143
+msgid "The outcome is unknown: btrfs only reports it to the process that started it{freed}."
+msgstr "Matokeo hayajulikani: btrfs huyaripoti tu kwa mchakato ulioianzisha{freed}."
+
+#: src/window.rs:713
+msgid "The scrub continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "Ukaguzi unaendelea katika kerneli. Fungua “Matengenezo” ili kuufuatilia tena."
+
+#: src/window.rs:737
+msgid "The scrub is no longer running; check its status"
+msgstr "Ukaguzi hauendeshi tena; tazama hali yake"
+
+#: src/subvol_ui.rs:244
+msgid "The subvolume they were created from no longer exists"
+msgstr "Sehemu ndogo zilikotoka haipo tena"
+
+#: src/storage_ui.rs:81
+msgid "This kernel does not expose it in /sys, or it could not be read."
+msgstr "Kerneli hii haitoi hili katika /sys, au halikuweza kusomwa."
+
+#: src/storage_ui.rs:86
+msgid "Track the space used by each subvolume and snapshot, at a performance cost."
+msgstr "Hufuatilia nafasi inayotumiwa na kila sehemu ndogo na nakala, kwa gharama ya utendaji."
+
+#: src/overview.rs:372
+msgid "Unallocated"
+msgstr "Isiyogawiwa"
+
+#: src/overview.rs:50
+msgid "Unallocated space is low ({arg0})"
+msgstr "Nafasi isiyogawiwa ni chache ({arg0})"
+
+#: src/subvol.rs:124
+msgid "Unexpected response from btrfs subvolume list"
+msgstr "Jibu lisilotarajiwa kutoka btrfs subvolume list"
+
+#: src/session.rs:440
+msgid "Unexpected response from the administrator session"
+msgstr "Jibu lisilotarajiwa kutoka kipindi cha msimamizi"
+
+#: src/overview.rs:399
+msgid "Unknown size"
+msgstr "Ukubwa haujulikani"
+
+#: src/storage_ui.rs:128
+msgid "Unknown sizes"
+msgstr "Ukubwa haujulikani"
+
+#: src/balance_ui.rs:129 src/scrub_ui.rs:283
+msgid "Unknown status"
+msgstr "Hali haijulikani"
+
+#: src/overview.rs:375
+msgid "Unknown: a device size, chunk type or occupied space is missing"
+msgstr "Haijulikani: ukubwa wa kifaa, aina ya kipande au nafasi iliyotumika havipatikani"
+
+#: src/window.rs:221
+msgid "Unlock"
+msgstr "Fungua"
+
+#: src/window.rs:229
+msgid "Unlocking asks for your password once. It applies to this entire tab while the app is open."
+msgstr "Unapofungua, nenosiri lako huulizwa mara moja tu. Hutumika kwa kichupo hiki chote mradi programu iko wazi."
+
+#: src/scrub_ui.rs:294
+msgid "Unrecognized status"
+msgstr "Hali isiyotambulika"
+
+#: src/window.rs:1196
+msgid "Used < 10%"
+msgstr "Matumizi < 10%"
+
+#: src/window.rs:1197
+msgid "Used < 25%"
+msgstr "Matumizi < 25%"
+
+#: src/window.rs:1198
+msgid "Used < 50%"
+msgstr "Matumizi < 50%"
+
+#: src/window.rs:1209
+msgid "Usually unnecessary"
+msgstr "Kwa kawaida si lazima"
+
+#: src/storage_ui.rs:112
+msgid "View or change its own compression (btrfs property)"
+msgstr "Tazama au badilisha ubanaji wake (btrfs property)"
+
+#: src/ops.rs:201
+msgid "Waiting for authorization…"
+msgstr "Inasubiri idhini…"
+
+#: src/ops.rs:212
+msgid "Warnings"
+msgstr "Maonyo"
+
+#: src/ops.rs:403
+msgid "Warnings ({arg0})"
+msgstr "Maonyo ({arg0})"
+
+#: src/window.rs:142
+msgid "When you mount one, it will appear here."
+msgstr "Ukiweka mmoja, utaonekana hapa."
+
+#: src/storage_ui.rs:80
+msgid "Whether quotas are enabled is unknown"
+msgstr "Haijulikani kama migao imewashwa"
+
+#: src/window.rs:217
+msgid "With BTRFS_GTK_ROOT, the app displays data from that path, not the live system: it does not ask for a password or change anything."
+msgstr "Kwa BTRFS_GTK_ROOT, programu huonyesha data ya njia hiyo, si ya mfumo unaoendesha: haiulizi nenosiri wala haibadilishi chochote."
+
+#: src/window.rs:1012
+msgid "_Apply"
+msgstr "_Tumia"
+
+#: src/window.rs:1012 src/window.rs:1221 src/window.rs:630 src/window.rs:790
+msgid "_Cancel"
+msgstr "_Ghairi"
+
+#: src/window.rs:1242
+msgid "_Cancel balance"
+msgstr "_Ghairi usawazishaji"
+
+#: src/window.rs:1242
+msgid "_Continue"
+msgstr "_Endelea"
+
+#: src/window.rs:778
+msgid "_Disable"
+msgstr "_Zima"
+
+#: src/window.rs:767
+msgid "_Enable"
+msgstr "_Washa"
+
+#: src/window.rs:1221 src/window.rs:630
+msgid "_Start"
+msgstr "_Anza"
+
+#: src/main.rs:24
+msgid "btrfs Volumes"
+msgstr "Sehemu za hifadhi za btrfs"
+
+#: src/scrub_ui.rs:37
+msgid "btrfs did not report an error summary"
+msgstr "btrfs haikuripoti muhtasari wa hitilafu"
+
+#: src/scrub_ui.rs:75
+msgid "btrfs did not report an error summary: it is unknown whether errors were found. Check scrub status."
+msgstr "btrfs haikuripoti muhtasari wa hitilafu: haijulikani kama hitilafu zilipatikana. Tazama hali ya ukaguzi."
+
+#: src/storage_ui.rs:202
+msgid "btrfs did not report the resulting compression"
+msgstr "btrfs haikuripoti ubanaji wa mwisho"
+
+#: src/balance_ui.rs:139
+msgid "btrfs did not return its result{freed}."
+msgstr "btrfs haikurudisha matokeo yake{freed}."
+
+#: src/balance_ui.rs:136
+msgid "btrfs does not show it as paused."
+msgstr "btrfs haionyeshi kuwa imesitishwa."
+
+#: src/storage_ui.rs:149
+msgid "btrfs exited with code {arg0}"
+msgstr "btrfs imeisha kwa msimbo {arg0}"
+
+#: src/session.rs:438
+msgid "btrfs exited with code {code}"
+msgstr "btrfs imeisha kwa msimbo {code}"
+
+#: src/balance_ui.rs:121
+msgid "btrfs exited with code {c}."
+msgstr "btrfs imeisha kwa msimbo {c}."
+
+#: src/storage_ui.rs:172
+msgid "btrfs reported no error, but quotas are still disabled"
+msgstr "btrfs haikuripoti hitilafu, lakini migao bado imezimwa"
+
+#: src/storage_ui.rs:173
+msgid "btrfs reported no error, but quotas are still enabled"
+msgstr "btrfs haikuripoti hitilafu, lakini migao bado imewashwa"
+
+#: src/storage_ui.rs:209
+msgid "btrfs reported no error, but the path still uses the mount compression setting"
+msgstr "btrfs haikuripoti hitilafu, lakini njia bado inatumia mpangilio wa ubanaji wa uwekaji"
+
+#: src/storage_ui.rs:210
+msgid "btrfs reported no error, but the resulting compression is “{v}”"
+msgstr "btrfs haikuripoti hitilafu, lakini ubanaji wa mwisho ni “{v}”"
+
+#: src/balance_ui.rs:129
+msgid "btrfs returned an unrecognized response."
+msgstr "btrfs imerudisha jibu lisilotambulika."
+
+#: src/balance_ui.rs:116
+msgid "btrfs says it was paused, but it does not appear paused."
+msgstr "btrfs inasema imesitishwa, lakini haionekani hivyo."
+
+#: src/balance_ui.rs:128
+msgid "btrfs still reports that it is running."
+msgstr "btrfs bado inaripoti kuwa inaendesha."
+
+#: src/routines.rs:145
+msgid "btrfsmaintenance, for all filesystems it configures"
+msgstr "btrfsmaintenance, kwa mifumo yote ya faili inayoisanidi"
+
+#: src/scrub.rs:215
+msgid "checksum"
+msgstr "checksum"
+
+#: src/overview.rs:271
+msgid "corruption (checksum)"
+msgstr "uharibifu (checksum)"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression"
+msgstr "haikuweza kusoma ubanaji wa mwisho"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression ({err})"
+msgstr "haikuweza kusoma ubanaji wa mwisho ({err})"
+
+#: src/routines.rs:191
+msgid "daily"
+msgstr "kila siku"
+
+#: src/subvol_ui.rs:62
+msgid "default"
+msgstr "chaguomsingi"
+
+#: src/routines.rs:194
+msgid "disabled in its configuration"
+msgstr "imezimwa katika usanidi wake"
+
+#: src/overview.rs:270
+msgid "flush"
+msgstr "flush"
+
+#: src/overview.rs:272
+msgid "generation"
+msgstr "kizazi"
+
+#: src/routines.rs:193
+msgid "monthly"
+msgstr "kila mwezi"
+
+#: src/session.rs:341
+msgid "no input"
+msgstr "hakuna ingizo"
+
+#: src/session.rs:342
+msgid "no output"
+msgstr "hakuna matokeo"
+
+#: src/overview.rs:269 src/scrub.rs:216
+msgid "read"
+msgstr "kusoma"
+
+#: src/subvol_ui.rs:65
+msgid "read-only"
+msgstr "kusoma pekee"
+
+#: src/subvol_ui.rs:71
+msgid "snapshot of {arg0}"
+msgstr "nakala ya {arg0}"
+
+#: src/scrub.rs:218
+msgid "superblock"
+msgstr "superblock"
+
+#: src/routines_ui.rs:97
+msgid "systemd timers running btrfs scrub or btrfs balance on this filesystem: distribution timers and any you add."
+msgstr "vipima muda vya systemd vinavyoendesha btrfs scrub au btrfs balance kwenye mfumo huu wa faili: vya usambazaji na vyovyote unavyoongeza."
+
+#: src/scrub.rs:219
+msgid "total"
+msgstr "jumla"
+
+#: src/storage_ui.rs:186
+msgid "unrecognized btrfs response: “{arg0}”"
+msgstr "jibu lisilotambulika la btrfs: “{arg0}”"
+
+#: src/storage_ui.rs:185
+msgid "unrecognized btrfs response: “{line}”"
+msgstr "jibu lisilotambulika la btrfs: “{line}”"
+
+#: src/storage_ui.rs:193
+msgid "unrecognized compression: “{v}”"
+msgstr "ubanaji usiotambulika: “{v}”"
+
+#: src/scrub.rs:217
+msgid "verification"
+msgstr "uthibitishaji"
+
+#: src/routines.rs:192
+msgid "weekly"
+msgstr "kila wiki"
+
+#: src/overview.rs:268
+msgid "write"
+msgstr "kuandika"
+
+#: src/storage_ui.rs:17
+msgid "{alg}, level {level}"
+msgstr "{alg}, kiwango {level}"
+
+#: src/overview.rs:205
+msgid "{arg0} allocated; used space is unknown"
+msgstr "{arg0} imegawiwa; nafasi iliyotumika haijulikani"
+
+#: src/routines_ui.rs:87
+msgid "{arg0} ended with “{res}” (code {code}). See the system log (journalctl -u {arg1}) for details."
+msgstr "{arg0} imeisha kwa “{res}” (msimbo {code}). Angalia kumbukumbu ya mfumo (journalctl -u {arg1}) kwa maelezo."
+
+#: src/storage_ui.rs:160
+msgid "{arg0} exclusive"
+msgstr "{arg0} ya kipekee"
+
+#: src/overview.rs:374
+msgid "{arg0} free for new chunks of any type"
+msgstr "{arg0} tupu kwa vipande vipya vya aina yoyote"
+
+#: src/scrub_ui.rs:331
+msgid "{arg0} of {arg1}"
+msgstr "{arg0} kati ya {arg1}"
+
+#: src/storage_ui.rs:49
+msgid "{arg0} quota groups"
+msgstr "vikundi {arg0} vya mgao"
+
+#: src/storage_ui.rs:159
+msgid "{arg0} referenced"
+msgstr "{arg0} iliyorejelewa"
+
+#: src/storage_ui.rs:158
+msgid "{arg0} referenced, {arg1} exclusive"
+msgstr "{arg0} iliyorejelewa, {arg1} ya kipekee"
+
+#: src/overview.rs:203
+msgid "{arg0} used of {arg1} allocated"
+msgstr "{arg0} imetumika kati ya {arg1} iliyogawiwa"
+
+#: src/overview.rs:204
+msgid "{arg0} used; allocated space is unknown"
+msgstr "{arg0} imetumika; nafasi iliyogawiwa haijulikani"
+
+#: src/scrub_ui.rs:48
+msgid "{c} corrected"
+msgstr "{c} zimesahihishwa"
+
+#: src/balance_ui.rs:314
+msgid "{c} of about {e} chunks"
+msgstr "vipande {c} kati ya takriban {e}"
+
+#: src/balance_ui.rs:320
+msgid "{l}% remaining"
+msgstr "{l}% imesalia"
+
+#: src/window.rs:1010
+msgid "{now} The change only affects future writes. “None” disables compression even if the mount enables it."
+msgstr "{now} Badiliko huathiri maandishi ya baadaye pekee. “Hakuna” huzima ubanaji hata kama uwekaji umeuwasha."
+
+#: src/balance_ui.rs:317
+msgid "{n} considered"
+msgstr "{n} zimezingatiwa"
+
+#: src/overview.rs:38
+msgid "{n} disk error recorded"
+msgid_plural "{n} disk errors recorded"
+msgstr[0] "hitilafu {n} ya diski imerekodiwa"
+msgstr[1] "hitilafu {n} za diski zimerekodiwa"
+
+#: src/ops.rs:310
+msgid "{n} operations in progress"
+msgstr "operesheni {n} zinaendelea"
+
+#: src/subvol_ui.rs:226
+msgid "{n} snapshot"
+msgid_plural "{n} snapshots"
+msgstr[0] "nakala {n}"
+msgstr[1] "nakala {n}"
+
+#: src/subvol_ui.rs:201
+msgid "{n} subvolume"
+msgid_plural "{n} subvolumes"
+msgstr[0] "sehemu ndogo {n}"
+msgstr[1] "sehemu ndogo {n}"
+
+#: src/scrub_ui.rs:289
+msgid "{started} · continues even if you close the window"
+msgstr "{started} · huendelea hata ukifunga dirisha"
+
+#: src/scrub_ui.rs:291 src/scrub_ui.rs:292
+msgid "{started}{lasted} · can be resumed"
+msgstr "{started}{lasted} · inaweza kuendelezwa"
+
+#: src/overview.rs:65
+msgid "{summary}. Btrfs corrected them using another copy; if they recur, the device may be failing."
+msgstr "{summary}. Btrfs imezisahihisha kwa kutumia nakala nyingine; zikijirudia, huenda kifaa kinaharibika."
+
+#: src/overview.rs:67
+msgid "{summary}. Btrfs does not indicate that they were corrected. Check scrub status under “Maintenance”; if they recur, the device may be failing."
+msgstr "{summary}. Btrfs haisemi kama zimesahihishwa. Tazama hali ya ukaguzi katika “Matengenezo”; zikijirudia, huenda kifaa kinaharibika."
+
+#: src/overview.rs:63
+msgid "{summary}. Uncorrectable errors indicate damaged data without a good copy: recover those files from a backup."
+msgstr "{summary}. Hitilafu zisizoweza kusahihishwa zinamaanisha data iliyoharibika isiyo na nakala nzuri: rejesha faili hizo kutoka kwenye nakala rudufu."
+
+#: src/scrub_ui.rs:334
+msgid "{t} remaining"
+msgstr "{t} zimesalia"
+
+#: src/scrub_ui.rs:51
+msgid "{u} uncorrected"
+msgstr "{u} hazijasahihishwa"
+
+#: src/window.rs:1127
+msgid "“Maintenance” is locked"
+msgstr "“Matengenezo” yamefungwa"
+
+#: src/i18n.rs:372
+msgctxt "language autonym"
+msgid "English"
+msgstr "Kiswahili"
+
+# TODO: translate (English fallback)
+#: src/management.rs:152
+msgid "Add device"
+msgstr "Add device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:109
+msgid "Allow writing"
+msgstr "Allow writing"
+
+# TODO: translate (English fallback)
+#: src/management.rs:304
+msgid "Apply"
+msgstr "Apply"
+
+# TODO: translate (English fallback)
+#: src/management.rs:165
+msgid "Backups"
+msgstr "Backups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:119
+msgid "Change label"
+msgstr "Change label"
+
+# TODO: translate (English fallback)
+#: src/management.rs:141
+msgid "Clear stale quota groups"
+msgstr "Clear stale quota groups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:270
+msgid "Continue"
+msgstr "Continue"
+
+# TODO: translate (English fallback)
+#: src/management.rs:158
+msgid "Convert data profile"
+msgstr "Convert data profile"
+
+# TODO: translate (English fallback)
+#: src/management.rs:99
+msgid "Create read-only snapshot"
+msgstr "Create read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:94
+msgid "Create subvolume"
+msgstr "Create subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:131
+msgid "Create swap file"
+msgstr "Create swap file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:105
+msgid "Create writable snapshot"
+msgstr "Create writable snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:195
+msgid "Data on the new device may be lost. Check the device carefully."
+msgstr "Data on the new device may be lost. Check the device carefully."
+
+# TODO: translate (English fallback)
+#: src/management.rs:134
+msgid "Defragment folder"
+msgstr "Defragment folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:117
+msgid "Delete subvolume"
+msgstr "Delete subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:185
+msgid "Destination folder"
+msgstr "Destination folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:150
+msgid "Device ID"
+msgstr "Device ID"
+
+# TODO: translate (English fallback)
+#: src/management.rs:151
+msgid "Device IDs"
+msgstr "Device IDs"
+
+# TODO: translate (English fallback)
+#: src/management.rs:169
+msgid "Export snapshot"
+msgstr "Export snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:118
+msgid "Filesystem"
+msgstr "Filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:292
+msgid "Fill in the required fields and use absolute paths."
+msgstr "Fill in the required fields and use absolute paths."
+
+# TODO: translate (English fallback)
+#: src/management.rs:92
+msgid "Folder"
+msgstr "Folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:182
+msgid "Import snapshot"
+msgstr "Import snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:115
+msgid "Limit (10G, none)"
+msgstr "Limit (10G, none)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:145
+msgid "Limit scrub speed per device"
+msgstr "Limit scrub speed per device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:114
+msgid "Limit space"
+msgstr "Limit space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:108
+msgid "Make read-only"
+msgstr "Make read-only"
+
+# TODO: translate (English fallback)
+#: src/management.rs:37 src/window.rs:136
+msgid "Management"
+msgstr "Management"
+
+# TODO: translate (English fallback)
+#: src/management.rs:149
+msgid "New device (/dev/…)"
+msgstr "New device (/dev/…)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:91
+msgid "New path"
+msgstr "New path"
+
+# TODO: translate (English fallback)
+#: src/management.rs:172
+msgid "New stream file"
+msgstr "New stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:45
+msgid "No mount point"
+msgstr "No mount point"
+
+# TODO: translate (English fallback)
+#: src/management.rs:202
+msgid "Only import trusted streams. Untrusted streams can damage your files."
+msgstr "Only import trusted streams. Untrusted streams can damage your files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:346
+msgid "Operation failed"
+msgstr "Operation failed"
+
+# TODO: translate (English fallback)
+#: src/management.rs:175
+msgid "Parent for incremental export (optional)"
+msgstr "Parent for incremental export (optional)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:171
+msgid "Read-only snapshot"
+msgstr "Read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:138
+msgid "Recompress folder with Zstd"
+msgstr "Recompress folder with Zstd"
+
+# TODO: translate (English fallback)
+#: src/management.rs:200
+msgid "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+msgstr "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+
+# TODO: translate (English fallback)
+#: src/management.rs:153
+msgid "Remove device"
+msgstr "Remove device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:154
+msgid "Replace device"
+msgstr "Replace device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:164
+msgid "Reset error counters"
+msgstr "Reset error counters"
+
+# TODO: translate (English fallback)
+#: src/management.rs:124
+msgid "Resize filesystem"
+msgstr "Resize filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:110
+msgid "Set as default"
+msgstr "Set as default"
+
+# TODO: translate (English fallback)
+#: src/management.rs:120
+msgid "Shared and exclusive space"
+msgstr "Shared and exclusive space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:125
+msgid "Size (+10G, -2G, 1:max)"
+msgstr "Size (+10G, -2G, 1:max)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:132
+msgid "Size (2G)"
+msgstr "Size (2G)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:146
+msgid "Speed (50M, 0)"
+msgstr "Speed (50M, 0)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:90
+msgid "Subvolume"
+msgstr "Subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:95
+msgid "Subvolume properties"
+msgstr "Subvolume properties"
+
+# TODO: translate (English fallback)
+#: src/management.rs:127
+msgid "Sync pending writes"
+msgstr "Sync pending writes"
+
+# TODO: translate (English fallback)
+#: src/management.rs:204
+msgid "The export is private to root. A failed transfer may leave an incomplete file."
+msgstr "The export is private to root. A failed transfer may leave an incomplete file."
+
+# TODO: translate (English fallback)
+#: src/management.rs:206
+msgid "The recorded error counts will be lost."
+msgstr "The recorded error counts will be lost."
+
+# TODO: translate (English fallback)
+#: src/management.rs:194
+msgid "This changes future mounts and may affect startup."
+msgstr "This changes future mounts and may affect startup."
+
+# TODO: translate (English fallback)
+#: src/management.rs:197
+msgid "This may relocate data or reduce redundancy. Check your backup first."
+msgstr "This may relocate data or reduce redundancy. Check your backup first."
+
+# TODO: translate (English fallback)
+#: src/management.rs:193
+msgid "This permanently deletes the selected subvolume and its files."
+msgstr "This permanently deletes the selected subvolume and its files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:184
+msgid "Trusted stream file"
+msgstr "Trusted stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:220 src/management.rs:50
+msgid "Update the administrator helper before using these actions"
+msgstr "Update the administrator helper before using these actions"
+
+msgid "Check unmounted filesystem…"
+msgstr "Kagua mfumo wa faili ambao haujawekwa…"
+
+msgid "Check unmounted filesystem"
+msgstr "Kagua mfumo wa faili ambao haujawekwa"
+
+msgid "btrfs check --readonly reads the whole filesystem and reports any errors. It changes nothing. On large disks it can take a long time."
+msgstr "btrfs check --readonly husoma mfumo mzima wa faili na kuripoti hitilafu zozote. Haubadilishi chochote. Kwenye diski kubwa inaweza kuchukua muda mrefu."
+
+msgid "No unmounted Btrfs filesystems"
+msgstr "Hakuna mifumo ya faili ya Btrfs ambayo haijawekwa"
+
+msgid "Check"
+msgstr "Kagua"
+
+msgid "No errors found"
+msgstr "Hakuna hitilafu zilizopatikana"
+
+msgid "Errors found"
+msgstr "Hitilafu zimepatikana"
+
+msgid "Check cancelled"
+msgstr "Ukaguzi umeghairiwa"
+
+msgid "A check is already running on this filesystem"
+msgstr "Tayari kuna ukaguzi unaoendelea kwenye mfumo huu wa faili"

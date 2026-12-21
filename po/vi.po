@@ -1,0 +1,1620 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: btrfs-gtk 0.1.0\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/routines_ui.rs:33
+msgid " (completed successfully)"
+msgstr " (đã hoàn tất thành công)"
+
+#: src/routines.rs:150
+msgid " (configured in {path})"
+msgstr " (được cấu hình trong {path})"
+
+#: src/routines_ui.rs:36
+msgid " (failed with code {c})"
+msgstr " (thất bại với mã {c})"
+
+#: src/storage_ui.rs:21
+msgid " (forced: tries to compress everything)"
+msgstr " (bắt buộc: thử nén mọi thứ)"
+
+#: src/routines_ui.rs:35
+msgid " (found uncorrectable errors)"
+msgstr " (phát hiện lỗi không thể sửa)"
+
+#: src/routines_ui.rs:37
+msgid " (was interrupted)"
+msgstr " (đã bị gián đoạn)"
+
+#: src/routines.rs:150
+msgid " · Does not include this filesystem{arg0}"
+msgstr " · Không bao gồm hệ thống tập tin này{arg0}"
+
+#: src/storage_ui.rs:51
+msgid " · Out of date: rescan recommended"
+msgstr " · Đã cũ: nên quét lại"
+
+#: src/overview.rs:403
+msgid " · This kernel requires administrator permissions to report errors"
+msgstr " · Nhân này cần quyền quản trị viên để báo cáo lỗi"
+
+#: src/overview.rs:212
+msgid " · occupies {arg0} on disk"
+msgstr " · chiếm {arg0} trên đĩa"
+
+#: src/scrub_ui.rs:287
+msgid " · took {d}"
+msgstr " · mất {d}"
+
+#: src/subvol_ui.rs:203
+msgid ". Enable quotas to see how much space each one uses"
+msgstr ". Bật hạn ngạch để xem mỗi mục dùng bao nhiêu dung lượng"
+
+#: src/subvol_ui.rs:206
+msgid ". The default is the filesystem root (ID 5)"
+msgstr ". Mặc định là gốc của hệ thống tập tin (ID 5)"
+
+#: src/balance_ui.rs:109
+msgid ": unallocated space has not changed"
+msgstr ": dung lượng chưa cấp phát không thay đổi"
+
+#: src/balance_ui.rs:108
+msgid ": {arg0} more unallocated"
+msgstr ": thêm {arg0} chưa cấp phát"
+
+#: src/window.rs:1022
+msgid "A compression change is already in progress on this filesystem"
+msgstr "Đang có thay đổi về nén trên hệ thống tập tin này"
+
+#: src/storage_ui.rs:111
+msgid "A folder or file"
+msgstr "Một thư mục hoặc tập tin"
+
+#: src/window.rs:841
+msgid "A quota change is already in progress on this filesystem"
+msgstr "Đang có thay đổi về hạn ngạch trên hệ thống tập tin này"
+
+#: src/scrub_ui.rs:293
+msgid "A scrub has never been run"
+msgstr "Chưa từng chạy kiểm tra"
+
+#: src/scrub_ui.rs:85
+msgid "A scrub is already running"
+msgstr "Đang có một lượt kiểm tra chạy"
+
+#: src/window.rs:95
+msgid "About btrfs Volumes"
+msgstr "Giới thiệu về Ổ đĩa btrfs"
+
+#: src/overview.rs:80
+msgid "Activating a swap file"
+msgstr "Đang kích hoạt tập tin tráo đổi"
+
+#: src/overview.rs:76
+msgid "Adding a device"
+msgstr "Đang thêm thiết bị"
+
+#: src/routines.rs:173
+msgid "Additional timer: {timer}"
+msgstr "Bộ hẹn giờ bổ sung: {timer}"
+
+#: src/overview.rs:206
+msgid "Allocated and used space are unknown"
+msgstr "Không rõ dung lượng đã cấp phát và đã dùng"
+
+#: src/ops.rs:311
+msgid "An operation failed"
+msgstr "Một thao tác đã thất bại"
+
+#: src/balance_ui.rs:270
+msgid "Another operation is in progress: {arg0}"
+msgstr "Có thao tác khác đang diễn ra: {arg0}"
+
+#: src/window.rs:92
+msgid "Appearance"
+msgstr "Giao diện"
+
+#: src/session.rs:350
+msgid "Authentication cancelled"
+msgstr "Đã hủy xác thực"
+
+#: src/balance_ui.rs:196
+msgid "Balance"
+msgstr "Cân bằng"
+
+#: src/balance_ui.rs:120
+msgid "Balance failed"
+msgstr "Cân bằng thất bại"
+
+#: src/balance_ui.rs:63
+msgid "Balance is no longer being monitored"
+msgstr "Không còn theo dõi việc cân bằng"
+
+#: src/window.rs:1321
+msgid "Balance of “{title}”"
+msgstr "Cân bằng “{title}”"
+
+#: src/balance_ui.rs:265 src/overview.rs:75
+msgid "Balance paused"
+msgstr "Đã tạm dừng cân bằng"
+
+#: src/balance_ui.rs:258 src/balance_ui.rs:260 src/balance_ui.rs:262
+#: src/overview.rs:74
+msgid "Balance running"
+msgstr "Đang cân bằng"
+
+#: src/overview.rs:39
+msgid "Btrfs counts these since the filesystem was created or the counters were reset. See the error types in the device section below."
+msgstr "Btrfs đếm các lỗi này từ khi tạo hệ thống tập tin hoặc từ khi đặt lại bộ đếm. Xem các loại lỗi trong phần thiết bị bên dưới."
+
+#: src/window.rs:1413
+msgid "Btrfs status and maintenance"
+msgstr "Trạng thái và bảo trì Btrfs"
+
+#: src/window.rs:1219
+msgid "Btrfs will move the contents of underused chunks into other chunks and return their space to “unallocated”. It involves intensive disk access and may take a while. The kernel performs it: it continues even if you close the window, and can be paused or cancelled."
+msgstr "Btrfs sẽ chuyển nội dung của các khối ít dùng sang khối khác và trả dung lượng của chúng về “chưa cấp phát”. Việc này truy cập đĩa nhiều và có thể mất một lúc. Nhân thực hiện việc này: nó vẫn tiếp tục khi bạn đóng cửa sổ, và có thể tạm dừng hoặc hủy."
+
+#: src/window.rs:628
+msgid "Btrfs will read all data and metadata on the devices. This may take hours and involves intensive disk access. The kernel performs it: it continues even if you close the window, and can be stopped and resumed."
+msgstr "Btrfs sẽ đọc toàn bộ dữ liệu và siêu dữ liệu trên các thiết bị. Việc này có thể mất nhiều giờ và truy cập đĩa nhiều. Nhân thực hiện việc này: nó vẫn tiếp tục khi bạn đóng cửa sổ, và có thể dừng rồi tiếp tục."
+
+#: src/window.rs:766
+msgid "Btrfs will track the space used by every subvolume and snapshot. This has a performance cost, especially with many snapshots. Snapper uses quotas if QGROUP is configured."
+msgstr "Btrfs sẽ theo dõi dung lượng của từng ổ đĩa con và bản chụp nhanh. Việc này làm giảm hiệu năng, nhất là khi có nhiều bản chụp nhanh. Snapper dùng hạn ngạch nếu QGROUP được cấu hình."
+
+#: src/overview.rs:418
+msgid "By Btrfs device number, as in “btrfs device stats”."
+msgstr "Theo số thiết bị Btrfs, như trong “btrfs device stats”."
+
+#: src/balance_ui.rs:265
+msgid "Can be resumed or cancelled"
+msgstr "Có thể tiếp tục hoặc hủy"
+
+#: src/balance_ui.rs:221
+msgid "Cancel"
+msgstr "Hủy"
+
+#: src/window.rs:1239
+msgid "Cancel balance?"
+msgstr "Hủy cân bằng?"
+
+#: src/balance_ui.rs:134
+msgid "Cancellation requested, but btrfs did not report the outcome{freed}."
+msgstr "Đã yêu cầu hủy, nhưng btrfs không báo kết quả{freed}."
+
+#: src/balance_ui.rs:117 src/balance_ui.rs:131
+msgid "Cancelled"
+msgstr "Đã hủy"
+
+#: src/balance_ui.rs:254
+msgid "Cancelling…"
+msgstr "Đang hủy…"
+
+#: src/scrub_ui.rs:87
+msgid "Cannot scrub while a device is being replaced"
+msgstr "Không thể kiểm tra khi đang thay thế thiết bị"
+
+#: src/balance_ui.rs:84
+msgid "Cannot start a balance: {arg0}"
+msgstr "Không thể bắt đầu cân bằng: {arg0}"
+
+#: src/balance_ui.rs:269
+msgid "Cannot start now"
+msgstr "Hiện không thể bắt đầu"
+
+#: src/window.rs:618
+msgid "Check only"
+msgstr "Chỉ kiểm tra"
+
+#: src/scrub_ui.rs:221
+msgid "Check scrub status"
+msgstr "Xem trạng thái kiểm tra"
+
+#: src/scrub_ui.rs:217
+msgid "Check status"
+msgstr "Xem trạng thái"
+
+#: src/balance_ui.rs:260 src/balance_ui.rs:266 src/routines_ui.rs:111
+#: src/scrub_ui.rs:282
+msgid "Checking…"
+msgstr "Đang kiểm tra…"
+
+#: src/overview.rs:459
+msgid "Checksum"
+msgstr "Tổng kiểm"
+
+#: src/window.rs:977
+msgid "Choose a folder"
+msgstr "Chọn thư mục"
+
+#: src/window.rs:1421
+msgid "Close"
+msgstr "Đóng"
+
+#: src/balance_ui.rs:197
+msgid "Compacts underused chunks and returns their space to “unallocated”. This is not routine maintenance: it is useful when unallocated space is low."
+msgstr "Dồn các khối ít dùng và trả dung lượng của chúng về “chưa cấp phát”. Đây không phải bảo trì thường xuyên: nó hữu ích khi dung lượng chưa cấp phát còn ít."
+
+#: src/ops.rs:313
+msgid "Completed"
+msgstr "Đã hoàn tất"
+
+#: src/scrub_ui.rs:72
+msgid "Completed with errors"
+msgstr "Đã hoàn tất kèm lỗi"
+
+#: src/ops.rs:312
+msgid "Completed with warnings"
+msgstr "Đã hoàn tất kèm cảnh báo"
+
+#: src/scrub_ui.rs:74
+msgid "Completed without an error summary"
+msgstr "Đã hoàn tất, không có tóm tắt lỗi"
+
+#: src/scrub_ui.rs:71
+msgid "Completed without errors"
+msgstr "Đã hoàn tất, không có lỗi"
+
+#: src/balance_ui.rs:118
+msgid "Completed{freed}"
+msgstr "Đã hoàn tất{freed}"
+
+#: src/storage_ui.rs:98 src/window.rs:994
+msgid "Compression"
+msgstr "Nén"
+
+#: src/window.rs:1009
+msgid "Compression of “{path}”"
+msgstr "Nén “{path}”"
+
+#: src/window.rs:1037
+msgid "Compression of “{path}”: {arg0}"
+msgstr "Nén “{path}”: {arg0}"
+
+#: src/balance_ui.rs:258
+msgid "Continues even if you close the window"
+msgstr "Vẫn tiếp tục khi bạn đóng cửa sổ"
+
+#: src/window.rs:1256
+msgid "Could not cancel balance: {e}"
+msgstr "Không thể hủy cân bằng: {e}"
+
+#: src/window.rs:1035
+msgid "Could not change compression of “{path}”: {e}"
+msgstr "Không thể thay đổi kiểu nén của “{path}”: {e}"
+
+#: src/window.rs:1130
+msgid "Could not change {timer}: {e}"
+msgstr "Không thể thay đổi {timer}: {e}"
+
+#: src/session.rs:352
+msgid "Could not open the administrator session (code {c})"
+msgstr "Không thể mở phiên quản trị viên (mã {c})"
+
+#: src/window.rs:1177
+msgid "Could not pause balance: {e}"
+msgstr "Không thể tạm dừng cân bằng: {e}"
+
+#: src/window.rs:1100
+msgid "Could not query systemd"
+msgstr "Không thể truy vấn systemd"
+
+#: src/overview.rs:248
+msgid "Could not read"
+msgstr "Không thể đọc"
+
+#: src/balance_ui.rs:123
+msgid "Could not read the btrfs result."
+msgstr "Không thể đọc kết quả của btrfs."
+
+#: src/window.rs:1004
+msgid "Could not read the current setting ({e})."
+msgstr "Không thể đọc cài đặt hiện tại ({e})."
+
+#: src/subvol_ui.rs:197
+msgid "Could not read the list"
+msgstr "Không thể đọc danh sách"
+
+#: src/window.rs:727
+msgid "Could not read the outcome. Check scrub status."
+msgstr "Không thể đọc kết quả. Hãy xem trạng thái kiểm tra."
+
+#: src/window.rs:901
+msgid "Could not reload the subvolume list: {e}"
+msgstr "Không thể tải lại danh sách ổ đĩa con: {e}"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Không thể lưu giao diện"
+
+#: src/i18n.rs:343
+msgid "Could not save language: {error}"
+msgstr "Không thể lưu ngôn ngữ: {error}"
+
+#: src/session.rs:402
+msgid "Could not send the command to the administrator session: {e}"
+msgstr "Không thể gửi lệnh đến phiên quản trị viên: {e}"
+
+#: src/window.rs:604
+msgid "Could not stop scrub: {e}"
+msgstr "Không thể dừng kiểm tra: {e}"
+
+#: src/window.rs:1038
+msgid "Could not verify compression of “{path}”: {e}"
+msgstr "Không thể xác minh kiểu nén của “{path}”: {e}"
+
+#: src/storage_ui.rs:174
+msgid "Could not verify quota status"
+msgstr "Không thể xác minh trạng thái hạn ngạch"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Tối"
+
+#: src/overview.rs:362
+msgid "Data"
+msgstr "Dữ liệu"
+
+#: src/window.rs:1240
+msgid "Data already moved stays where it is; the remaining work will not be done. If it is running, the current chunk finishes before stopping."
+msgstr "Dữ liệu đã chuyển sẽ giữ nguyên vị trí; phần việc còn lại sẽ không được thực hiện. Nếu đang chạy, khối hiện tại sẽ hoàn tất trước khi dừng."
+
+#: src/overview.rs:363
+msgid "Data and metadata"
+msgstr "Dữ liệu và siêu dữ liệu"
+
+#: src/window.rs:1202
+msgid "Data chunks to compact"
+msgstr "Các khối dữ liệu cần dồn"
+
+#: src/overview.rs:427
+msgid "Device no. {id}"
+msgstr "Thiết bị số {id}"
+
+#: src/overview.rs:31
+msgid "Device no. {id} is missing"
+msgstr "Thiếu thiết bị số {id}"
+
+#: src/overview.rs:381
+msgid "Device sizes"
+msgstr "Kích cỡ thiết bị"
+
+#: src/overview.rs:394
+msgid "Devices"
+msgstr "Thiết bị"
+
+#: src/window.rs:776
+msgid "Disable quotas?"
+msgstr "Tắt hạn ngạch?"
+
+#: src/storage_ui.rs:85
+msgid "Disabled"
+msgstr "Đã tắt"
+
+#: src/storage_ui.rs:58
+msgid "Disable…"
+msgstr "Tắt…"
+
+#: src/overview.rs:358
+msgid "Disk space distribution"
+msgstr "Phân bố dung lượng đĩa"
+
+#: src/ops.rs:215
+msgid "Dismiss"
+msgstr "Bỏ qua"
+
+#: src/routines.rs:126
+msgid "Distribution timer for {mount}"
+msgstr "Bộ hẹn giờ của bản phân phối cho {mount}"
+
+#: src/window.rs:619
+msgid "Does not try to repair damaged data"
+msgstr "Không cố sửa dữ liệu bị hỏng"
+
+#: src/window.rs:1195
+msgid "Empty only"
+msgstr "Chỉ khối trống"
+
+#: src/window.rs:765
+msgid "Enable quotas?"
+msgstr "Bật hạn ngạch?"
+
+#: src/storage_ui.rs:48
+msgid "Enabled"
+msgstr "Đã bật"
+
+#: src/storage_ui.rs:48
+msgid "Enabled (simple)"
+msgstr "Đã bật (đơn giản)"
+
+#: src/routines_ui.rs:27
+msgid "Enabled, but the timer is not running"
+msgstr "Đã bật, nhưng bộ hẹn giờ không chạy"
+
+#: src/storage_ui.rs:87
+msgid "Enable…"
+msgstr "Bật…"
+
+#: src/scrub_ui.rs:259
+msgid "Errors"
+msgstr "Lỗi"
+
+#: src/overview.rs:417
+msgid "Errors per device"
+msgstr "Lỗi theo thiết bị"
+
+#: src/overview.rs:465
+msgid "Features"
+msgstr "Tính năng"
+
+#: src/balance_ui.rs:254 src/balance_ui.rs:256
+msgid "Finishing the current chunk"
+msgstr "Đang hoàn tất khối hiện tại"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Theo hệ thống"
+
+#: src/window.rs:1421
+msgid "General"
+msgstr "Chung"
+
+#: src/routines_ui.rs:43
+msgid "Has not run yet"
+msgstr "Chưa chạy lần nào"
+
+#: src/window.rs:1203
+msgid "Higher: frees more space and takes longer"
+msgstr "Cao hơn: giải phóng nhiều dung lượng hơn và mất nhiều thời gian hơn"
+
+#: src/overview.rs:51
+msgid "If Btrfs needs a new metadata chunk ({arg0} on disk) and there is no room, it will report “no space” even if there is space in data chunks. A balance (under “Maintenance”) can compact underused chunks and free space."
+msgstr "Nếu Btrfs cần một khối siêu dữ liệu mới ({arg0} trên đĩa) mà không còn chỗ, nó sẽ báo “hết dung lượng” dù vẫn còn chỗ trong các khối dữ liệu. Cân bằng (trong “Bảo trì”) có thể dồn các khối ít dùng và giải phóng dung lượng."
+
+#: src/window.rs:1208
+msgid "Include metadata"
+msgstr "Bao gồm siêu dữ liệu"
+
+#: src/overview.rs:450
+msgid "Information"
+msgstr "Thông tin"
+
+#: src/window.rs:725
+msgid "Interrupted; can be resumed"
+msgstr "Bị gián đoạn; có thể tiếp tục"
+
+#: src/window.rs:1006
+msgid "It currently has its own setting: {c}."
+msgstr "Hiện có cài đặt riêng: {c}."
+
+#: src/window.rs:1005
+msgid "It currently uses the mount setting."
+msgstr "Hiện dùng cài đặt gắn kết."
+
+#: src/window.rs:1421 src/window.rs:94
+msgid "Keyboard shortcuts"
+msgstr "Phím tắt"
+
+#: src/overview.rs:452
+msgid "Label"
+msgstr "Nhãn"
+
+#: src/window.rs:93 src/window.rs:97
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+#: src/i18n.rs:340
+msgid "Language saved. Restart the application to apply it."
+msgstr "Đã lưu ngôn ngữ. Khởi động lại ứng dụng để áp dụng."
+
+#: src/scrub_ui.rs:290
+msgid "Last scrub completed"
+msgstr "Lần kiểm tra trước đã hoàn tất"
+
+#: src/scrub_ui.rs:292
+msgid "Last scrub interrupted"
+msgstr "Lần kiểm tra trước bị gián đoạn"
+
+#: src/scrub_ui.rs:291
+msgid "Last scrub stopped"
+msgstr "Lần kiểm tra trước đã dừng"
+
+#: src/routines_ui.rs:41
+msgid "Last: {arg0}{result}"
+msgstr "Lần trước: {arg0}{result}"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Sáng"
+
+#: src/window.rs:100
+msgid "Main menu"
+msgstr "Trình đơn chính"
+
+#: src/window.rs:131
+msgid "Maintenance"
+msgstr "Bảo trì"
+
+#: src/window.rs:228
+msgid "Maintenance requires administrator permissions"
+msgstr "Bảo trì cần quyền quản trị viên"
+
+#: src/overview.rs:364
+msgid "Metadata"
+msgstr "Siêu dữ liệu"
+
+#: src/overview.rs:425
+msgid "Missing · {sub}"
+msgstr "Thiếu · {sub}"
+
+#: src/balance_ui.rs:218
+msgid "Monitor progress"
+msgstr "Theo dõi tiến độ"
+
+#: src/balance_ui.rs:128 src/window.rs:1361 src/window.rs:712
+msgid "Monitoring stopped"
+msgstr "Đã dừng theo dõi"
+
+#: src/storage_ui.rs:102
+msgid "Mount option"
+msgstr "Tùy chọn gắn kết"
+
+#: src/overview.rs:454
+msgid "Mount point"
+msgid_plural "Mount points"
+msgstr[0] "Điểm gắn kết"
+
+#: src/window.rs:987
+msgid "Mount setting"
+msgstr "Cài đặt gắn kết"
+
+#: src/overview.rs:330
+msgid "Needs attention"
+msgstr "Cần chú ý"
+
+#: src/routines_ui.rs:26
+msgid "Next: {arg0}"
+msgstr "Lần tới: {arg0}"
+
+#: src/session.rs:460
+msgid "No administrator session"
+msgstr "Không có phiên quản trị viên"
+
+#: src/balance_ui.rs:272
+msgid "No balance running"
+msgstr "Không có cân bằng nào đang chạy"
+
+#: src/balance_ui.rs:86
+msgid "No balance to cancel"
+msgstr "Không có cân bằng nào để hủy"
+
+#: src/storage_ui.rs:105
+msgid "No compression (mount “compress” option)"
+msgstr "Không nén (tùy chọn gắn kết “compress”)"
+
+#: src/overview.rs:423
+msgid "No data"
+msgstr "Không có dữ liệu"
+
+#: src/overview.rs:265 src/scrub_ui.rs:38
+msgid "No errors"
+msgstr "Không có lỗi"
+
+#: src/overview.rs:452
+msgid "No label"
+msgstr "Không có nhãn"
+
+#: src/balance_ui.rs:116 src/balance_ui.rs:133 src/balance_ui.rs:142
+#: src/window.rs:727
+msgid "No longer running"
+msgstr "Không còn chạy"
+
+#: src/routines_ui.rs:137
+msgid "No maintenance timers"
+msgstr "Không có bộ hẹn giờ bảo trì"
+
+#: src/window.rs:141
+msgid "No mounted Btrfs filesystems"
+msgstr "Không có hệ thống tập tin Btrfs nào được gắn kết"
+
+#: src/balance_ui.rs:85
+msgid "No paused balance to resume"
+msgstr "Không có cân bằng nào đang tạm dừng để tiếp tục"
+
+#: src/overview.rs:462
+msgid "Node and sector size"
+msgstr "Kích cỡ nút và cung từ"
+
+#: src/window.rs:987
+msgid "None"
+msgstr "Không"
+
+#: src/session.rs:351
+msgid "Not authorized"
+msgstr "Không được phép"
+
+#: src/storage_ui.rs:99
+msgid "Only affects future writes; existing data is unchanged."
+msgstr "Chỉ ảnh hưởng đến các lần ghi sau này; dữ liệu hiện có không thay đổi."
+
+#: src/overview.rs:343
+msgid "Operation in progress"
+msgstr "Thao tác đang diễn ra"
+
+#: src/balance_ui.rs:219
+msgid "Pause"
+msgstr "Tạm dừng"
+
+#: src/balance_ui.rs:136
+msgid "Pause not confirmed"
+msgstr "Chưa xác nhận được việc tạm dừng"
+
+#: src/balance_ui.rs:115 src/balance_ui.rs:127
+msgid "Paused; can be resumed"
+msgstr "Đã tạm dừng; có thể tiếp tục"
+
+#: src/balance_ui.rs:256
+msgid "Pausing…"
+msgstr "Đang tạm dừng…"
+
+#: src/routines.rs:157 src/routines.rs:180
+msgid "Periodic balance"
+msgstr "Cân bằng định kỳ"
+
+#: src/routines.rs:125 src/routines.rs:157 src/routines.rs:180
+msgid "Periodic scrub"
+msgstr "Kiểm tra định kỳ"
+
+#: src/scrub_ui.rs:283
+msgid "Press refresh to check"
+msgstr "Nhấn làm mới để kiểm tra"
+
+#: src/balance_ui.rs:262
+msgid "Press “Monitor progress” to see how much remains"
+msgstr "Nhấn “Theo dõi tiến độ” để xem còn lại bao nhiêu"
+
+#: src/window.rs:1373
+msgid "Previous balance of “{title}”: {message}"
+msgstr "Lần cân bằng trước của “{title}”: {message}"
+
+#: src/storage_ui.rs:127
+msgid "Quota group {l}/{id}"
+msgstr "Nhóm hạn ngạch {l}/{id}"
+
+#: src/storage_ui.rs:42
+msgid "Quotas"
+msgstr "Hạn ngạch"
+
+#: src/overview.rs:44
+msgid "Quotas are out of date"
+msgstr "Hạn ngạch đã cũ"
+
+#: src/storage_ui.rs:171 src/window.rs:800
+msgid "Quotas disabled"
+msgstr "Đã tắt hạn ngạch"
+
+#: src/storage_ui.rs:170 src/window.rs:800
+msgid "Quotas enabled"
+msgstr "Đã bật hạn ngạch"
+
+#: src/subvol_ui.rs:196
+msgid "Reading the list…"
+msgstr "Đang đọc danh sách…"
+
+#: src/scrub_ui.rs:208
+msgid "Reads all data and metadata and verifies their checksums. With redundant copies (DUP, RAID1…), it repairs damaged data."
+msgstr "Đọc toàn bộ dữ liệu và siêu dữ liệu rồi xác minh tổng kiểm. Nếu có bản sao dự phòng (DUP, RAID1…), dữ liệu hỏng sẽ được sửa."
+
+#: src/window.rs:1421
+msgid "Refresh"
+msgstr "Làm mới"
+
+#: src/subvol_ui.rs:95
+msgid "Reload the list"
+msgstr "Tải lại danh sách"
+
+#: src/overview.rs:77
+msgid "Removing a device"
+msgstr "Đang gỡ thiết bị"
+
+#: src/overview.rs:78
+msgid "Replacing a device"
+msgstr "Đang thay thế thiết bị"
+
+#: src/routines_ui.rs:83
+msgid "Reported by {arg0}. Check scrub status under “Maintenance” for details."
+msgstr "Do {arg0} báo cáo. Xem trạng thái kiểm tra trong “Bảo trì” để biết chi tiết."
+
+#: src/storage_ui.rs:57
+msgid "Rescan"
+msgstr "Quét lại"
+
+#: src/window.rs:783
+msgid "Rescanning quotas in the background"
+msgstr "Đang quét lại hạn ngạch trong nền"
+
+#: src/overview.rs:79
+msgid "Resizing"
+msgstr "Đang đổi kích cỡ"
+
+#: src/balance_ui.rs:220 src/scrub_ui.rs:224
+msgid "Resume"
+msgstr "Tiếp tục"
+
+#: src/scrub_ui.rs:286
+msgid "Resumed on {when}"
+msgstr "Đã tiếp tục vào {when}"
+
+#: src/subvol_ui.rs:197
+msgid "Retry"
+msgstr "Thử lại"
+
+#: src/routines_ui.rs:96
+msgid "Routines"
+msgstr "Tác vụ"
+
+#: src/scrub_ui.rs:207
+msgid "Scrub"
+msgstr "Kiểm tra"
+
+#: src/window.rs:686
+msgid "Scrub of “{title}”"
+msgstr "Kiểm tra “{title}”"
+
+#: src/scrub_ui.rs:289 src/window.rs:457
+msgid "Scrub running"
+msgstr "Đang kiểm tra"
+
+#: src/subvol_ui.rs:101
+msgid "Show"
+msgstr "Hiện"
+
+#: src/window.rs:216
+msgid "Simulated data: read-only"
+msgstr "Dữ liệu mô phỏng: chỉ đọc"
+
+#: src/subvol_ui.rs:244
+msgid "Snapshots without a source"
+msgstr "Bản chụp nhanh không có nguồn"
+
+#: src/overview.rs:353
+msgid "Space"
+msgstr "Dung lượng"
+
+#: src/window.rs:1218
+msgid "Start a balance on “{arg0}”?"
+msgstr "Bắt đầu cân bằng trên “{arg0}”?"
+
+#: src/window.rs:627
+msgid "Start a scrub on “{arg0}”?"
+msgstr "Bắt đầu kiểm tra trên “{arg0}”?"
+
+#: src/scrub_ui.rs:286
+msgid "Started on {when}"
+msgstr "Đã bắt đầu vào {when}"
+
+#: src/balance_ui.rs:217 src/scrub_ui.rs:222
+msgid "Start…"
+msgstr "Bắt đầu…"
+
+#: src/window.rs:130 src/window.rs:153
+msgid "Status"
+msgstr "Trạng thái"
+
+#: src/scrub_ui.rs:223
+msgid "Stop"
+msgstr "Dừng"
+
+#: src/window.rs:724
+msgid "Stopped; can be resumed"
+msgstr "Đã dừng; có thể tiếp tục"
+
+#: src/window.rs:777
+msgid "Subvolume sizes are no longer tracked and limits that depend on quotas, such as Snapper space limits (SPACE_LIMIT), are lost."
+msgstr "Kích cỡ ổ đĩa con không còn được theo dõi và các giới hạn dựa vào hạn ngạch, như giới hạn dung lượng của Snapper (SPACE_LIMIT), sẽ mất."
+
+#: src/subvol_ui.rs:100
+msgid "Subvolumes"
+msgstr "Ổ đĩa con"
+
+#: src/balance_ui.rs:138
+msgid "Successful completion not confirmed"
+msgstr "Chưa xác nhận được việc hoàn tất thành công"
+
+#: src/overview.rs:365
+msgid "System"
+msgstr "Hệ thống"
+
+#: src/i18n.rs:365
+msgid "System language"
+msgstr "Ngôn ngữ hệ thống"
+
+#: src/session.rs:274
+msgid "The administrator session has closed"
+msgstr "Phiên quản trị viên đã đóng"
+
+#: src/window.rs:938
+msgid "The administrator session has closed: “Maintenance” is locked again"
+msgstr "Phiên quản trị viên đã đóng: “Bảo trì” lại bị khóa"
+
+#: src/session.rs:271
+msgid "The app is read-only with simulated data (BTRFS_GTK_ROOT)"
+msgstr "Ứng dụng ở chế độ chỉ đọc với dữ liệu mô phỏng (BTRFS_GTK_ROOT)"
+
+#: src/window.rs:1362
+msgid "The balance continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "Việc cân bằng vẫn tiếp tục trong nhân. Mở khóa “Bảo trì” để theo dõi lại."
+
+#: src/routines_ui.rs:138
+msgid "The distribution does not provide any for Btrfs; the btrfsmaintenance package adds them. If you create a timer whose service runs btrfs scrub or btrfs balance on this filesystem, it will appear here."
+msgstr "Bản phân phối không cung cấp bộ hẹn giờ nào cho Btrfs; gói btrfsmaintenance sẽ thêm chúng. Nếu bạn tạo một bộ hẹn giờ có dịch vụ chạy btrfs scrub hoặc btrfs balance trên hệ thống tập tin này, nó sẽ xuất hiện ở đây."
+
+#: src/overview.rs:32
+msgid "The kernel cannot find it. Depending on the profile, the filesystem may continue operating in degraded mode or may not allow writes."
+msgstr "Nhân không tìm thấy thiết bị. Tùy theo cấu hình, hệ thống tập tin có thể tiếp tục hoạt động ở chế độ suy giảm hoặc không cho phép ghi."
+
+#: src/overview.rs:344
+msgid "The kernel performs this operation; it continues even if you close the window."
+msgstr "Nhân thực hiện thao tác này; nó vẫn tiếp tục khi bạn đóng cửa sổ."
+
+#: src/routines_ui.rs:86
+msgid "The last run of “{arg0}” failed"
+msgstr "Lần chạy trước của “{arg0}” đã thất bại"
+
+#: src/routines_ui.rs:82
+msgid "The last scheduled scrub found uncorrectable errors"
+msgstr "Lần kiểm tra theo lịch gần nhất phát hiện lỗi không thể sửa"
+
+#: src/overview.rs:27
+msgid "The last scrub found errors"
+msgstr "Lần kiểm tra gần nhất phát hiện lỗi"
+
+#: src/session.rs:310
+msgid "The operation is no longer running"
+msgstr "Thao tác không còn chạy"
+
+#: src/balance_ui.rs:123
+msgid "The outcome is unknown"
+msgstr "Không rõ kết quả"
+
+#: src/balance_ui.rs:143
+msgid "The outcome is unknown: btrfs only reports it to the process that started it{freed}."
+msgstr "Không rõ kết quả: btrfs chỉ báo cho tiến trình đã khởi chạy nó{freed}."
+
+#: src/window.rs:713
+msgid "The scrub continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "Việc kiểm tra vẫn tiếp tục trong nhân. Mở khóa “Bảo trì” để theo dõi lại."
+
+#: src/window.rs:737
+msgid "The scrub is no longer running; check its status"
+msgstr "Việc kiểm tra không còn chạy; hãy xem trạng thái"
+
+#: src/subvol_ui.rs:244
+msgid "The subvolume they were created from no longer exists"
+msgstr "Ổ đĩa con dùng để tạo chúng không còn tồn tại"
+
+#: src/storage_ui.rs:81
+msgid "This kernel does not expose it in /sys, or it could not be read."
+msgstr "Nhân này không cung cấp thông tin đó trong /sys, hoặc không thể đọc được."
+
+#: src/storage_ui.rs:86
+msgid "Track the space used by each subvolume and snapshot, at a performance cost."
+msgstr "Theo dõi dung lượng của từng ổ đĩa con và bản chụp nhanh, đổi lại hiệu năng giảm."
+
+#: src/overview.rs:372
+msgid "Unallocated"
+msgstr "Chưa cấp phát"
+
+#: src/overview.rs:50
+msgid "Unallocated space is low ({arg0})"
+msgstr "Dung lượng chưa cấp phát còn ít ({arg0})"
+
+#: src/subvol.rs:124
+msgid "Unexpected response from btrfs subvolume list"
+msgstr "Phản hồi không mong đợi từ btrfs subvolume list"
+
+#: src/session.rs:440
+msgid "Unexpected response from the administrator session"
+msgstr "Phản hồi không mong đợi từ phiên quản trị viên"
+
+#: src/overview.rs:399
+msgid "Unknown size"
+msgstr "Không rõ kích cỡ"
+
+#: src/storage_ui.rs:128
+msgid "Unknown sizes"
+msgstr "Không rõ kích cỡ"
+
+#: src/balance_ui.rs:129 src/scrub_ui.rs:283
+msgid "Unknown status"
+msgstr "Không rõ trạng thái"
+
+#: src/overview.rs:375
+msgid "Unknown: a device size, chunk type or occupied space is missing"
+msgstr "Không rõ: thiếu kích cỡ thiết bị, loại khối hoặc dung lượng đã chiếm"
+
+#: src/window.rs:221
+msgid "Unlock"
+msgstr "Mở khóa"
+
+#: src/window.rs:229
+msgid "Unlocking asks for your password once. It applies to this entire tab while the app is open."
+msgstr "Khi mở khóa, mật khẩu chỉ được hỏi một lần. Việc này áp dụng cho toàn bộ thẻ này trong khi ứng dụng đang mở."
+
+#: src/scrub_ui.rs:294
+msgid "Unrecognized status"
+msgstr "Không nhận ra trạng thái"
+
+#: src/window.rs:1196
+msgid "Used < 10%"
+msgstr "Đã dùng < 10%"
+
+#: src/window.rs:1197
+msgid "Used < 25%"
+msgstr "Đã dùng < 25%"
+
+#: src/window.rs:1198
+msgid "Used < 50%"
+msgstr "Đã dùng < 50%"
+
+#: src/window.rs:1209
+msgid "Usually unnecessary"
+msgstr "Thường không cần thiết"
+
+#: src/storage_ui.rs:112
+msgid "View or change its own compression (btrfs property)"
+msgstr "Xem hoặc thay đổi kiểu nén riêng (btrfs property)"
+
+#: src/ops.rs:201
+msgid "Waiting for authorization…"
+msgstr "Đang chờ cấp quyền…"
+
+#: src/ops.rs:212
+msgid "Warnings"
+msgstr "Cảnh báo"
+
+#: src/ops.rs:403
+msgid "Warnings ({arg0})"
+msgstr "Cảnh báo ({arg0})"
+
+#: src/window.rs:142
+msgid "When you mount one, it will appear here."
+msgstr "Khi bạn gắn kết một hệ thống, nó sẽ xuất hiện ở đây."
+
+#: src/storage_ui.rs:80
+msgid "Whether quotas are enabled is unknown"
+msgstr "Không rõ hạn ngạch có được bật hay không"
+
+#: src/window.rs:217
+msgid "With BTRFS_GTK_ROOT, the app displays data from that path, not the live system: it does not ask for a password or change anything."
+msgstr "Với BTRFS_GTK_ROOT, ứng dụng hiển thị dữ liệu từ đường dẫn đó, không phải hệ thống đang chạy: ứng dụng không hỏi mật khẩu và không thay đổi gì."
+
+#: src/window.rs:1012
+msgid "_Apply"
+msgstr "_Áp dụng"
+
+#: src/window.rs:1012 src/window.rs:1221 src/window.rs:630 src/window.rs:790
+msgid "_Cancel"
+msgstr "_Hủy"
+
+#: src/window.rs:1242
+msgid "_Cancel balance"
+msgstr "_Hủy cân bằng"
+
+#: src/window.rs:1242
+msgid "_Continue"
+msgstr "_Tiếp tục"
+
+#: src/window.rs:778
+msgid "_Disable"
+msgstr "_Tắt"
+
+#: src/window.rs:767
+msgid "_Enable"
+msgstr "_Bật"
+
+#: src/window.rs:1221 src/window.rs:630
+msgid "_Start"
+msgstr "_Bắt đầu"
+
+#: src/main.rs:24
+msgid "btrfs Volumes"
+msgstr "Ổ đĩa btrfs"
+
+#: src/scrub_ui.rs:37
+msgid "btrfs did not report an error summary"
+msgstr "btrfs không báo tóm tắt lỗi"
+
+#: src/scrub_ui.rs:75
+msgid "btrfs did not report an error summary: it is unknown whether errors were found. Check scrub status."
+msgstr "btrfs không báo tóm tắt lỗi: không rõ có phát hiện lỗi hay không. Hãy xem trạng thái kiểm tra."
+
+#: src/storage_ui.rs:202
+msgid "btrfs did not report the resulting compression"
+msgstr "btrfs không báo kiểu nén kết quả"
+
+#: src/balance_ui.rs:139
+msgid "btrfs did not return its result{freed}."
+msgstr "btrfs không trả về kết quả{freed}."
+
+#: src/balance_ui.rs:136
+msgid "btrfs does not show it as paused."
+msgstr "btrfs không hiển thị là đang tạm dừng."
+
+#: src/storage_ui.rs:149
+msgid "btrfs exited with code {arg0}"
+msgstr "btrfs đã thoát với mã {arg0}"
+
+#: src/session.rs:438
+msgid "btrfs exited with code {code}"
+msgstr "btrfs đã thoát với mã {code}"
+
+#: src/balance_ui.rs:121
+msgid "btrfs exited with code {c}."
+msgstr "btrfs đã thoát với mã {c}."
+
+#: src/storage_ui.rs:172
+msgid "btrfs reported no error, but quotas are still disabled"
+msgstr "btrfs không báo lỗi, nhưng hạn ngạch vẫn đang tắt"
+
+#: src/storage_ui.rs:173
+msgid "btrfs reported no error, but quotas are still enabled"
+msgstr "btrfs không báo lỗi, nhưng hạn ngạch vẫn đang bật"
+
+#: src/storage_ui.rs:209
+msgid "btrfs reported no error, but the path still uses the mount compression setting"
+msgstr "btrfs không báo lỗi, nhưng đường dẫn vẫn dùng cài đặt nén của điểm gắn kết"
+
+#: src/storage_ui.rs:210
+msgid "btrfs reported no error, but the resulting compression is “{v}”"
+msgstr "btrfs không báo lỗi, nhưng kiểu nén kết quả là “{v}”"
+
+#: src/balance_ui.rs:129
+msgid "btrfs returned an unrecognized response."
+msgstr "btrfs trả về phản hồi không nhận ra được."
+
+#: src/balance_ui.rs:116
+msgid "btrfs says it was paused, but it does not appear paused."
+msgstr "btrfs cho biết đã tạm dừng, nhưng có vẻ không phải vậy."
+
+#: src/balance_ui.rs:128
+msgid "btrfs still reports that it is running."
+msgstr "btrfs vẫn báo là đang chạy."
+
+#: src/routines.rs:145
+msgid "btrfsmaintenance, for all filesystems it configures"
+msgstr "btrfsmaintenance, cho mọi hệ thống tập tin mà nó được cấu hình"
+
+#: src/scrub.rs:215
+msgid "checksum"
+msgstr "tổng kiểm"
+
+#: src/overview.rs:271
+msgid "corruption (checksum)"
+msgstr "hỏng dữ liệu (tổng kiểm)"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression"
+msgstr "không thể đọc kiểu nén kết quả"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression ({err})"
+msgstr "không thể đọc kiểu nén kết quả ({err})"
+
+#: src/routines.rs:191
+msgid "daily"
+msgstr "hằng ngày"
+
+#: src/subvol_ui.rs:62
+msgid "default"
+msgstr "mặc định"
+
+#: src/routines.rs:194
+msgid "disabled in its configuration"
+msgstr "đã tắt trong cấu hình của nó"
+
+#: src/overview.rs:270
+msgid "flush"
+msgstr "đẩy bộ nhớ đệm"
+
+#: src/overview.rs:272
+msgid "generation"
+msgstr "thế hệ"
+
+#: src/routines.rs:193
+msgid "monthly"
+msgstr "hằng tháng"
+
+#: src/session.rs:341
+msgid "no input"
+msgstr "không có đầu vào"
+
+#: src/session.rs:342
+msgid "no output"
+msgstr "không có đầu ra"
+
+#: src/overview.rs:269 src/scrub.rs:216
+msgid "read"
+msgstr "đọc"
+
+#: src/subvol_ui.rs:65
+msgid "read-only"
+msgstr "chỉ đọc"
+
+#: src/subvol_ui.rs:71
+msgid "snapshot of {arg0}"
+msgstr "bản chụp nhanh của {arg0}"
+
+#: src/scrub.rs:218
+msgid "superblock"
+msgstr "siêu khối"
+
+#: src/routines_ui.rs:97
+msgid "systemd timers running btrfs scrub or btrfs balance on this filesystem: distribution timers and any you add."
+msgstr "các bộ hẹn giờ systemd chạy btrfs scrub hoặc btrfs balance trên hệ thống tập tin này: của bản phân phối và do bạn thêm."
+
+#: src/scrub.rs:219
+msgid "total"
+msgstr "tổng cộng"
+
+#: src/storage_ui.rs:186
+msgid "unrecognized btrfs response: “{arg0}”"
+msgstr "không nhận ra phản hồi của btrfs: “{arg0}”"
+
+#: src/storage_ui.rs:185
+msgid "unrecognized btrfs response: “{line}”"
+msgstr "không nhận ra phản hồi của btrfs: “{line}”"
+
+#: src/storage_ui.rs:193
+msgid "unrecognized compression: “{v}”"
+msgstr "không nhận ra kiểu nén: “{v}”"
+
+#: src/scrub.rs:217
+msgid "verification"
+msgstr "xác minh"
+
+#: src/routines.rs:192
+msgid "weekly"
+msgstr "hằng tuần"
+
+#: src/overview.rs:268
+msgid "write"
+msgstr "ghi"
+
+#: src/storage_ui.rs:17
+msgid "{alg}, level {level}"
+msgstr "{alg}, mức {level}"
+
+#: src/overview.rs:205
+msgid "{arg0} allocated; used space is unknown"
+msgstr "Đã cấp phát {arg0}; không rõ dung lượng đã dùng"
+
+#: src/routines_ui.rs:87
+msgid "{arg0} ended with “{res}” (code {code}). See the system log (journalctl -u {arg1}) for details."
+msgstr "{arg0} kết thúc với “{res}” (mã {code}). Xem nhật ký hệ thống (journalctl -u {arg1}) để biết chi tiết."
+
+#: src/storage_ui.rs:160
+msgid "{arg0} exclusive"
+msgstr "{arg0} riêng"
+
+#: src/overview.rs:374
+msgid "{arg0} free for new chunks of any type"
+msgstr "{arg0} trống cho khối mới thuộc mọi loại"
+
+#: src/scrub_ui.rs:331
+msgid "{arg0} of {arg1}"
+msgstr "{arg0} trên {arg1}"
+
+#: src/storage_ui.rs:49
+msgid "{arg0} quota groups"
+msgstr "{arg0} nhóm hạn ngạch"
+
+#: src/storage_ui.rs:159
+msgid "{arg0} referenced"
+msgstr "{arg0} được tham chiếu"
+
+#: src/storage_ui.rs:158
+msgid "{arg0} referenced, {arg1} exclusive"
+msgstr "{arg0} được tham chiếu, {arg1} riêng"
+
+#: src/overview.rs:203
+msgid "{arg0} used of {arg1} allocated"
+msgstr "Đã dùng {arg0} trên {arg1} đã cấp phát"
+
+#: src/overview.rs:204
+msgid "{arg0} used; allocated space is unknown"
+msgstr "Đã dùng {arg0}; không rõ dung lượng đã cấp phát"
+
+#: src/scrub_ui.rs:48
+msgid "{c} corrected"
+msgstr "đã sửa {c}"
+
+#: src/balance_ui.rs:314
+msgid "{c} of about {e} chunks"
+msgstr "{c} trên khoảng {e} khối"
+
+#: src/balance_ui.rs:320
+msgid "{l}% remaining"
+msgstr "Còn lại {l}%"
+
+#: src/window.rs:1010
+msgid "{now} The change only affects future writes. “None” disables compression even if the mount enables it."
+msgstr "{now} Thay đổi chỉ ảnh hưởng đến các lần ghi sau này. “Không” sẽ tắt nén ngay cả khi điểm gắn kết bật nén."
+
+#: src/balance_ui.rs:317
+msgid "{n} considered"
+msgstr "đã xét {n}"
+
+#: src/overview.rs:38
+msgid "{n} disk error recorded"
+msgid_plural "{n} disk errors recorded"
+msgstr[0] "Đã ghi nhận {n} lỗi đĩa"
+
+#: src/ops.rs:310
+msgid "{n} operations in progress"
+msgstr "{n} thao tác đang diễn ra"
+
+#: src/subvol_ui.rs:226
+msgid "{n} snapshot"
+msgid_plural "{n} snapshots"
+msgstr[0] "{n} bản chụp nhanh"
+
+#: src/subvol_ui.rs:201
+msgid "{n} subvolume"
+msgid_plural "{n} subvolumes"
+msgstr[0] "{n} ổ đĩa con"
+
+#: src/scrub_ui.rs:289
+msgid "{started} · continues even if you close the window"
+msgstr "{started} · vẫn tiếp tục khi bạn đóng cửa sổ"
+
+#: src/scrub_ui.rs:291 src/scrub_ui.rs:292
+msgid "{started}{lasted} · can be resumed"
+msgstr "{started}{lasted} · có thể tiếp tục"
+
+#: src/overview.rs:65
+msgid "{summary}. Btrfs corrected them using another copy; if they recur, the device may be failing."
+msgstr "{summary}. Btrfs đã sửa các lỗi này bằng một bản sao khác; nếu lỗi tái diễn, thiết bị có thể sắp hỏng."
+
+#: src/overview.rs:67
+msgid "{summary}. Btrfs does not indicate that they were corrected. Check scrub status under “Maintenance”; if they recur, the device may be failing."
+msgstr "{summary}. Btrfs không cho biết các lỗi này đã được sửa. Hãy xem trạng thái kiểm tra trong “Bảo trì”; nếu lỗi tái diễn, thiết bị có thể sắp hỏng."
+
+#: src/overview.rs:63
+msgid "{summary}. Uncorrectable errors indicate damaged data without a good copy: recover those files from a backup."
+msgstr "{summary}. Lỗi không thể sửa cho thấy dữ liệu bị hỏng mà không còn bản sao tốt: hãy khôi phục các tập tin đó từ bản sao lưu."
+
+#: src/scrub_ui.rs:334
+msgid "{t} remaining"
+msgstr "còn {t}"
+
+#: src/scrub_ui.rs:51
+msgid "{u} uncorrected"
+msgstr "chưa sửa {u}"
+
+#: src/window.rs:1127
+msgid "“Maintenance” is locked"
+msgstr "“Bảo trì” đang bị khóa"
+
+#: src/i18n.rs:372
+msgctxt "language autonym"
+msgid "English"
+msgstr "Tiếng Việt"
+
+# TODO: translate (English fallback)
+#: src/management.rs:152
+msgid "Add device"
+msgstr "Add device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:109
+msgid "Allow writing"
+msgstr "Allow writing"
+
+# TODO: translate (English fallback)
+#: src/management.rs:304
+msgid "Apply"
+msgstr "Apply"
+
+# TODO: translate (English fallback)
+#: src/management.rs:165
+msgid "Backups"
+msgstr "Backups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:119
+msgid "Change label"
+msgstr "Change label"
+
+# TODO: translate (English fallback)
+#: src/management.rs:141
+msgid "Clear stale quota groups"
+msgstr "Clear stale quota groups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:270
+msgid "Continue"
+msgstr "Continue"
+
+# TODO: translate (English fallback)
+#: src/management.rs:158
+msgid "Convert data profile"
+msgstr "Convert data profile"
+
+# TODO: translate (English fallback)
+#: src/management.rs:99
+msgid "Create read-only snapshot"
+msgstr "Create read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:94
+msgid "Create subvolume"
+msgstr "Create subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:131
+msgid "Create swap file"
+msgstr "Create swap file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:105
+msgid "Create writable snapshot"
+msgstr "Create writable snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:195
+msgid "Data on the new device may be lost. Check the device carefully."
+msgstr "Data on the new device may be lost. Check the device carefully."
+
+# TODO: translate (English fallback)
+#: src/management.rs:134
+msgid "Defragment folder"
+msgstr "Defragment folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:117
+msgid "Delete subvolume"
+msgstr "Delete subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:185
+msgid "Destination folder"
+msgstr "Destination folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:150
+msgid "Device ID"
+msgstr "Device ID"
+
+# TODO: translate (English fallback)
+#: src/management.rs:151
+msgid "Device IDs"
+msgstr "Device IDs"
+
+# TODO: translate (English fallback)
+#: src/management.rs:169
+msgid "Export snapshot"
+msgstr "Export snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:118
+msgid "Filesystem"
+msgstr "Filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:292
+msgid "Fill in the required fields and use absolute paths."
+msgstr "Fill in the required fields and use absolute paths."
+
+# TODO: translate (English fallback)
+#: src/management.rs:92
+msgid "Folder"
+msgstr "Folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:182
+msgid "Import snapshot"
+msgstr "Import snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:115
+msgid "Limit (10G, none)"
+msgstr "Limit (10G, none)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:145
+msgid "Limit scrub speed per device"
+msgstr "Limit scrub speed per device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:114
+msgid "Limit space"
+msgstr "Limit space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:108
+msgid "Make read-only"
+msgstr "Make read-only"
+
+# TODO: translate (English fallback)
+#: src/management.rs:37 src/window.rs:136
+msgid "Management"
+msgstr "Management"
+
+# TODO: translate (English fallback)
+#: src/management.rs:149
+msgid "New device (/dev/…)"
+msgstr "New device (/dev/…)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:91
+msgid "New path"
+msgstr "New path"
+
+# TODO: translate (English fallback)
+#: src/management.rs:172
+msgid "New stream file"
+msgstr "New stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:45
+msgid "No mount point"
+msgstr "No mount point"
+
+# TODO: translate (English fallback)
+#: src/management.rs:202
+msgid "Only import trusted streams. Untrusted streams can damage your files."
+msgstr "Only import trusted streams. Untrusted streams can damage your files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:346
+msgid "Operation failed"
+msgstr "Operation failed"
+
+# TODO: translate (English fallback)
+#: src/management.rs:175
+msgid "Parent for incremental export (optional)"
+msgstr "Parent for incremental export (optional)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:171
+msgid "Read-only snapshot"
+msgstr "Read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:138
+msgid "Recompress folder with Zstd"
+msgstr "Recompress folder with Zstd"
+
+# TODO: translate (English fallback)
+#: src/management.rs:200
+msgid "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+msgstr "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+
+# TODO: translate (English fallback)
+#: src/management.rs:153
+msgid "Remove device"
+msgstr "Remove device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:154
+msgid "Replace device"
+msgstr "Replace device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:164
+msgid "Reset error counters"
+msgstr "Reset error counters"
+
+# TODO: translate (English fallback)
+#: src/management.rs:124
+msgid "Resize filesystem"
+msgstr "Resize filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:110
+msgid "Set as default"
+msgstr "Set as default"
+
+# TODO: translate (English fallback)
+#: src/management.rs:120
+msgid "Shared and exclusive space"
+msgstr "Shared and exclusive space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:125
+msgid "Size (+10G, -2G, 1:max)"
+msgstr "Size (+10G, -2G, 1:max)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:132
+msgid "Size (2G)"
+msgstr "Size (2G)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:146
+msgid "Speed (50M, 0)"
+msgstr "Speed (50M, 0)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:90
+msgid "Subvolume"
+msgstr "Subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:95
+msgid "Subvolume properties"
+msgstr "Subvolume properties"
+
+# TODO: translate (English fallback)
+#: src/management.rs:127
+msgid "Sync pending writes"
+msgstr "Sync pending writes"
+
+# TODO: translate (English fallback)
+#: src/management.rs:204
+msgid "The export is private to root. A failed transfer may leave an incomplete file."
+msgstr "The export is private to root. A failed transfer may leave an incomplete file."
+
+# TODO: translate (English fallback)
+#: src/management.rs:206
+msgid "The recorded error counts will be lost."
+msgstr "The recorded error counts will be lost."
+
+# TODO: translate (English fallback)
+#: src/management.rs:194
+msgid "This changes future mounts and may affect startup."
+msgstr "This changes future mounts and may affect startup."
+
+# TODO: translate (English fallback)
+#: src/management.rs:197
+msgid "This may relocate data or reduce redundancy. Check your backup first."
+msgstr "This may relocate data or reduce redundancy. Check your backup first."
+
+# TODO: translate (English fallback)
+#: src/management.rs:193
+msgid "This permanently deletes the selected subvolume and its files."
+msgstr "This permanently deletes the selected subvolume and its files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:184
+msgid "Trusted stream file"
+msgstr "Trusted stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:220 src/management.rs:50
+msgid "Update the administrator helper before using these actions"
+msgstr "Update the administrator helper before using these actions"
+
+msgid "Check unmounted filesystem…"
+msgstr "Kiểm tra hệ thống tập tin chưa gắn…"
+
+msgid "Check unmounted filesystem"
+msgstr "Kiểm tra hệ thống tập tin chưa gắn"
+
+msgid "btrfs check --readonly reads the whole filesystem and reports any errors. It changes nothing. On large disks it can take a long time."
+msgstr "btrfs check --readonly đọc toàn bộ hệ thống tập tin và báo mọi lỗi. Nó không thay đổi gì. Trên ổ đĩa lớn có thể mất nhiều thời gian."
+
+msgid "No unmounted Btrfs filesystems"
+msgstr "Không có hệ thống tập tin Btrfs nào chưa gắn"
+
+msgid "Check"
+msgstr "Kiểm tra"
+
+msgid "No errors found"
+msgstr "Không tìm thấy lỗi"
+
+msgid "Errors found"
+msgstr "Đã tìm thấy lỗi"
+
+msgid "Check cancelled"
+msgstr "Đã hủy kiểm tra"
+
+msgid "A check is already running on this filesystem"
+msgstr "Đang có một lượt kiểm tra trên hệ thống tập tin này"

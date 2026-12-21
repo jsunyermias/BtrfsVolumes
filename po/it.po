@@ -1,0 +1,1624 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: btrfs-gtk 0.1.0\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/routines_ui.rs:33
+msgid " (completed successfully)"
+msgstr " (completato correttamente)"
+
+#: src/routines.rs:150
+msgid " (configured in {path})"
+msgstr " (configurato in {path})"
+
+#: src/routines_ui.rs:36
+msgid " (failed with code {c})"
+msgstr " (non riuscito, codice {c})"
+
+#: src/storage_ui.rs:21
+msgid " (forced: tries to compress everything)"
+msgstr " (forzata: tenta di comprimere tutto)"
+
+#: src/routines_ui.rs:35
+msgid " (found uncorrectable errors)"
+msgstr " (trovati errori non correggibili)"
+
+#: src/routines_ui.rs:37
+msgid " (was interrupted)"
+msgstr " (è stato interrotto)"
+
+#: src/routines.rs:150
+msgid " · Does not include this filesystem{arg0}"
+msgstr " · Non include questo file system{arg0}"
+
+#: src/storage_ui.rs:51
+msgid " · Out of date: rescan recommended"
+msgstr " · Non aggiornato: si consiglia una nuova scansione"
+
+#: src/overview.rs:403
+msgid " · This kernel requires administrator permissions to report errors"
+msgstr " · Questo kernel richiede i permessi di amministratore per segnalare gli errori"
+
+#: src/overview.rs:212
+msgid " · occupies {arg0} on disk"
+msgstr " · occupa {arg0} su disco"
+
+#: src/scrub_ui.rs:287
+msgid " · took {d}"
+msgstr " · durata: {d}"
+
+#: src/subvol_ui.rs:203
+msgid ". Enable quotas to see how much space each one uses"
+msgstr ". Attiva le quote per vedere quanto spazio usa ciascuno"
+
+#: src/subvol_ui.rs:206
+msgid ". The default is the filesystem root (ID 5)"
+msgstr ". Il valore predefinito è la radice del file system (ID 5)"
+
+#: src/balance_ui.rs:109
+msgid ": unallocated space has not changed"
+msgstr ": lo spazio non allocato non è cambiato"
+
+#: src/balance_ui.rs:108
+msgid ": {arg0} more unallocated"
+msgstr ": {arg0} non allocati in più"
+
+#: src/window.rs:1022
+msgid "A compression change is already in progress on this filesystem"
+msgstr "È già in corso una modifica della compressione su questo file system"
+
+#: src/storage_ui.rs:111
+msgid "A folder or file"
+msgstr "Una cartella o un file"
+
+#: src/window.rs:841
+msgid "A quota change is already in progress on this filesystem"
+msgstr "È già in corso una modifica delle quote su questo file system"
+
+#: src/scrub_ui.rs:293
+msgid "A scrub has never been run"
+msgstr "Non è mai stata eseguita una verifica"
+
+#: src/scrub_ui.rs:85
+msgid "A scrub is already running"
+msgstr "Una verifica è già in esecuzione"
+
+#: src/window.rs:95
+msgid "About btrfs Volumes"
+msgstr "Informazioni su Volumi btrfs"
+
+#: src/overview.rs:80
+msgid "Activating a swap file"
+msgstr "Attivazione di un file di swap"
+
+#: src/overview.rs:76
+msgid "Adding a device"
+msgstr "Aggiunta di un dispositivo"
+
+#: src/routines.rs:173
+msgid "Additional timer: {timer}"
+msgstr "Timer aggiuntivo: {timer}"
+
+#: src/overview.rs:206
+msgid "Allocated and used space are unknown"
+msgstr "Lo spazio allocato e quello usato sono sconosciuti"
+
+#: src/ops.rs:311
+msgid "An operation failed"
+msgstr "Un’operazione non è riuscita"
+
+#: src/balance_ui.rs:270
+msgid "Another operation is in progress: {arg0}"
+msgstr "È in corso un’altra operazione: {arg0}"
+
+#: src/window.rs:92
+msgid "Appearance"
+msgstr "Aspetto"
+
+#: src/session.rs:350
+msgid "Authentication cancelled"
+msgstr "Autenticazione annullata"
+
+#: src/balance_ui.rs:196
+msgid "Balance"
+msgstr "Bilanciamento"
+
+#: src/balance_ui.rs:120
+msgid "Balance failed"
+msgstr "Bilanciamento non riuscito"
+
+#: src/balance_ui.rs:63
+msgid "Balance is no longer being monitored"
+msgstr "Il bilanciamento non è più monitorato"
+
+#: src/window.rs:1321
+msgid "Balance of “{title}”"
+msgstr "Bilanciamento di “{title}”"
+
+#: src/balance_ui.rs:265 src/overview.rs:75
+msgid "Balance paused"
+msgstr "Bilanciamento in pausa"
+
+#: src/balance_ui.rs:258 src/balance_ui.rs:260 src/balance_ui.rs:262
+#: src/overview.rs:74
+msgid "Balance running"
+msgstr "Bilanciamento in esecuzione"
+
+#: src/overview.rs:39
+msgid "Btrfs counts these since the filesystem was created or the counters were reset. See the error types in the device section below."
+msgstr "Btrfs li conta dalla creazione del file system o dall’azzeramento dei contatori. Vedi i tipi di errore nella sezione del dispositivo qui sotto."
+
+#: src/window.rs:1413
+msgid "Btrfs status and maintenance"
+msgstr "Stato e manutenzione di Btrfs"
+
+#: src/window.rs:1219
+msgid "Btrfs will move the contents of underused chunks into other chunks and return their space to “unallocated”. It involves intensive disk access and may take a while. The kernel performs it: it continues even if you close the window, and can be paused or cancelled."
+msgstr "Btrfs sposterà il contenuto dei blocchi poco usati in altri blocchi e ne restituirà lo spazio a “non allocato”. Comporta un uso intenso del disco e può richiedere tempo. È eseguito dal kernel: continua anche se chiudi la finestra e può essere messo in pausa o annullato."
+
+#: src/window.rs:628
+msgid "Btrfs will read all data and metadata on the devices. This may take hours and involves intensive disk access. The kernel performs it: it continues even if you close the window, and can be stopped and resumed."
+msgstr "Btrfs leggerà tutti i dati e i metadati dei dispositivi. Può richiedere ore e comporta un uso intenso del disco. È eseguita dal kernel: continua anche se chiudi la finestra e può essere fermata e ripresa."
+
+#: src/window.rs:766
+msgid "Btrfs will track the space used by every subvolume and snapshot. This has a performance cost, especially with many snapshots. Snapper uses quotas if QGROUP is configured."
+msgstr "Btrfs terrà traccia dello spazio usato da ogni sottovolume e istantanea. Questo incide sulle prestazioni, soprattutto con molte istantanee. Snapper usa le quote se QGROUP è configurato."
+
+#: src/overview.rs:418
+msgid "By Btrfs device number, as in “btrfs device stats”."
+msgstr "Per numero di dispositivo Btrfs, come in “btrfs device stats”."
+
+#: src/balance_ui.rs:265
+msgid "Can be resumed or cancelled"
+msgstr "Può essere ripreso o annullato"
+
+#: src/balance_ui.rs:221
+msgid "Cancel"
+msgstr "Annulla"
+
+#: src/window.rs:1239
+msgid "Cancel balance?"
+msgstr "Annullare il bilanciamento?"
+
+#: src/balance_ui.rs:134
+msgid "Cancellation requested, but btrfs did not report the outcome{freed}."
+msgstr "Annullamento richiesto, ma btrfs non ha comunicato il risultato{freed}."
+
+#: src/balance_ui.rs:117 src/balance_ui.rs:131
+msgid "Cancelled"
+msgstr "Annullato"
+
+#: src/balance_ui.rs:254
+msgid "Cancelling…"
+msgstr "Annullamento…"
+
+#: src/scrub_ui.rs:87
+msgid "Cannot scrub while a device is being replaced"
+msgstr "Impossibile eseguire la verifica durante la sostituzione di un dispositivo"
+
+#: src/balance_ui.rs:84
+msgid "Cannot start a balance: {arg0}"
+msgstr "Impossibile avviare un bilanciamento: {arg0}"
+
+#: src/balance_ui.rs:269
+msgid "Cannot start now"
+msgstr "Impossibile avviare ora"
+
+#: src/window.rs:618
+msgid "Check only"
+msgstr "Solo controllo"
+
+#: src/scrub_ui.rs:221
+msgid "Check scrub status"
+msgstr "Controlla lo stato della verifica"
+
+#: src/scrub_ui.rs:217
+msgid "Check status"
+msgstr "Controlla lo stato"
+
+#: src/balance_ui.rs:260 src/balance_ui.rs:266 src/routines_ui.rs:111
+#: src/scrub_ui.rs:282
+msgid "Checking…"
+msgstr "Controllo…"
+
+#: src/overview.rs:459
+msgid "Checksum"
+msgstr "Somma di controllo"
+
+#: src/window.rs:977
+msgid "Choose a folder"
+msgstr "Scegli una cartella"
+
+#: src/window.rs:1421
+msgid "Close"
+msgstr "Chiudi"
+
+#: src/balance_ui.rs:197
+msgid "Compacts underused chunks and returns their space to “unallocated”. This is not routine maintenance: it is useful when unallocated space is low."
+msgstr "Compatta i blocchi poco usati e ne restituisce lo spazio a “non allocato”. Non è manutenzione ordinaria: è utile quando lo spazio non allocato è scarso."
+
+#: src/ops.rs:313
+msgid "Completed"
+msgstr "Completato"
+
+#: src/scrub_ui.rs:72
+msgid "Completed with errors"
+msgstr "Completato con errori"
+
+#: src/ops.rs:312
+msgid "Completed with warnings"
+msgstr "Completato con avvisi"
+
+#: src/scrub_ui.rs:74
+msgid "Completed without an error summary"
+msgstr "Completato senza riepilogo degli errori"
+
+#: src/scrub_ui.rs:71
+msgid "Completed without errors"
+msgstr "Completato senza errori"
+
+#: src/balance_ui.rs:118
+msgid "Completed{freed}"
+msgstr "Completato{freed}"
+
+#: src/storage_ui.rs:98 src/window.rs:994
+msgid "Compression"
+msgstr "Compressione"
+
+#: src/window.rs:1009
+msgid "Compression of “{path}”"
+msgstr "Compressione di “{path}”"
+
+#: src/window.rs:1037
+msgid "Compression of “{path}”: {arg0}"
+msgstr "Compressione di “{path}”: {arg0}"
+
+#: src/balance_ui.rs:258
+msgid "Continues even if you close the window"
+msgstr "Continua anche se chiudi la finestra"
+
+#: src/window.rs:1256
+msgid "Could not cancel balance: {e}"
+msgstr "Impossibile annullare il bilanciamento: {e}"
+
+#: src/window.rs:1035
+msgid "Could not change compression of “{path}”: {e}"
+msgstr "Impossibile modificare la compressione di “{path}”: {e}"
+
+#: src/window.rs:1130
+msgid "Could not change {timer}: {e}"
+msgstr "Impossibile modificare {timer}: {e}"
+
+#: src/session.rs:352
+msgid "Could not open the administrator session (code {c})"
+msgstr "Impossibile aprire la sessione di amministratore (codice {c})"
+
+#: src/window.rs:1177
+msgid "Could not pause balance: {e}"
+msgstr "Impossibile mettere in pausa il bilanciamento: {e}"
+
+#: src/window.rs:1100
+msgid "Could not query systemd"
+msgstr "Impossibile interrogare systemd"
+
+#: src/overview.rs:248
+msgid "Could not read"
+msgstr "Impossibile leggere"
+
+#: src/balance_ui.rs:123
+msgid "Could not read the btrfs result."
+msgstr "Impossibile leggere il risultato di btrfs."
+
+#: src/window.rs:1004
+msgid "Could not read the current setting ({e})."
+msgstr "Impossibile leggere l’impostazione attuale ({e})."
+
+#: src/subvol_ui.rs:197
+msgid "Could not read the list"
+msgstr "Impossibile leggere l’elenco"
+
+#: src/window.rs:727
+msgid "Could not read the outcome. Check scrub status."
+msgstr "Impossibile leggere il risultato. Controlla lo stato della verifica."
+
+#: src/window.rs:901
+msgid "Could not reload the subvolume list: {e}"
+msgstr "Impossibile ricaricare l’elenco dei sottovolumi: {e}"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Impossibile salvare l’aspetto"
+
+#: src/i18n.rs:343
+msgid "Could not save language: {error}"
+msgstr "Impossibile salvare la lingua: {error}"
+
+#: src/session.rs:402
+msgid "Could not send the command to the administrator session: {e}"
+msgstr "Impossibile inviare il comando alla sessione di amministratore: {e}"
+
+#: src/window.rs:604
+msgid "Could not stop scrub: {e}"
+msgstr "Impossibile fermare la verifica: {e}"
+
+#: src/window.rs:1038
+msgid "Could not verify compression of “{path}”: {e}"
+msgstr "Impossibile verificare la compressione di “{path}”: {e}"
+
+#: src/storage_ui.rs:174
+msgid "Could not verify quota status"
+msgstr "Impossibile verificare lo stato delle quote"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Scuro"
+
+#: src/overview.rs:362
+msgid "Data"
+msgstr "Dati"
+
+#: src/window.rs:1240
+msgid "Data already moved stays where it is; the remaining work will not be done. If it is running, the current chunk finishes before stopping."
+msgstr "I dati già spostati restano dove sono; il lavoro rimanente non verrà eseguito. Se è in esecuzione, il blocco attuale termina prima dell’arresto."
+
+#: src/overview.rs:363
+msgid "Data and metadata"
+msgstr "Dati e metadati"
+
+#: src/window.rs:1202
+msgid "Data chunks to compact"
+msgstr "Blocchi di dati da compattare"
+
+#: src/overview.rs:427
+msgid "Device no. {id}"
+msgstr "Dispositivo n. {id}"
+
+#: src/overview.rs:31
+msgid "Device no. {id} is missing"
+msgstr "Manca il dispositivo n. {id}"
+
+#: src/overview.rs:381
+msgid "Device sizes"
+msgstr "Dimensioni dei dispositivi"
+
+#: src/overview.rs:394
+msgid "Devices"
+msgstr "Dispositivi"
+
+#: src/window.rs:776
+msgid "Disable quotas?"
+msgstr "Disattivare le quote?"
+
+#: src/storage_ui.rs:85
+msgid "Disabled"
+msgstr "Disattivato"
+
+#: src/storage_ui.rs:58
+msgid "Disable…"
+msgstr "Disattiva…"
+
+#: src/overview.rs:358
+msgid "Disk space distribution"
+msgstr "Distribuzione dello spazio su disco"
+
+#: src/ops.rs:215
+msgid "Dismiss"
+msgstr "Ignora"
+
+#: src/routines.rs:126
+msgid "Distribution timer for {mount}"
+msgstr "Timer della distribuzione per {mount}"
+
+#: src/window.rs:619
+msgid "Does not try to repair damaged data"
+msgstr "Non tenta di riparare i dati danneggiati"
+
+#: src/window.rs:1195
+msgid "Empty only"
+msgstr "Solo vuoti"
+
+#: src/window.rs:765
+msgid "Enable quotas?"
+msgstr "Attivare le quote?"
+
+#: src/storage_ui.rs:48
+msgid "Enabled"
+msgstr "Attivate"
+
+#: src/storage_ui.rs:48
+msgid "Enabled (simple)"
+msgstr "Attivate (semplici)"
+
+#: src/routines_ui.rs:27
+msgid "Enabled, but the timer is not running"
+msgstr "Attivato, ma il timer non è in esecuzione"
+
+#: src/storage_ui.rs:87
+msgid "Enable…"
+msgstr "Attiva…"
+
+#: src/scrub_ui.rs:259
+msgid "Errors"
+msgstr "Errori"
+
+#: src/overview.rs:417
+msgid "Errors per device"
+msgstr "Errori per dispositivo"
+
+#: src/overview.rs:465
+msgid "Features"
+msgstr "Funzionalità"
+
+#: src/balance_ui.rs:254 src/balance_ui.rs:256
+msgid "Finishing the current chunk"
+msgstr "Completamento del blocco attuale"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Segui il sistema"
+
+#: src/window.rs:1421
+msgid "General"
+msgstr "Generale"
+
+#: src/routines_ui.rs:43
+msgid "Has not run yet"
+msgstr "Non ancora eseguito"
+
+#: src/window.rs:1203
+msgid "Higher: frees more space and takes longer"
+msgstr "Più alto: libera più spazio e richiede più tempo"
+
+#: src/overview.rs:51
+msgid "If Btrfs needs a new metadata chunk ({arg0} on disk) and there is no room, it will report “no space” even if there is space in data chunks. A balance (under “Maintenance”) can compact underused chunks and free space."
+msgstr "Se Btrfs ha bisogno di un nuovo blocco di metadati ({arg0} su disco) e non c’è posto, segnalerà “spazio esaurito” anche se c’è spazio nei blocchi di dati. Un bilanciamento (in “Manutenzione”) può compattare i blocchi poco usati e liberare spazio."
+
+#: src/window.rs:1208
+msgid "Include metadata"
+msgstr "Includi i metadati"
+
+#: src/overview.rs:450
+msgid "Information"
+msgstr "Informazioni"
+
+#: src/window.rs:725
+msgid "Interrupted; can be resumed"
+msgstr "Interrotto; può essere ripreso"
+
+#: src/window.rs:1006
+msgid "It currently has its own setting: {c}."
+msgstr "Attualmente ha un’impostazione propria: {c}."
+
+#: src/window.rs:1005
+msgid "It currently uses the mount setting."
+msgstr "Attualmente usa l’impostazione del montaggio."
+
+#: src/window.rs:1421 src/window.rs:94
+msgid "Keyboard shortcuts"
+msgstr "Scorciatoie da tastiera"
+
+#: src/overview.rs:452
+msgid "Label"
+msgstr "Etichetta"
+
+#: src/window.rs:93 src/window.rs:97
+msgid "Language"
+msgstr "Lingua"
+
+#: src/i18n.rs:340
+msgid "Language saved. Restart the application to apply it."
+msgstr "Lingua salvata. Riavvia l’applicazione per applicarla."
+
+#: src/scrub_ui.rs:290
+msgid "Last scrub completed"
+msgstr "Ultima verifica completata"
+
+#: src/scrub_ui.rs:292
+msgid "Last scrub interrupted"
+msgstr "Ultima verifica interrotta"
+
+#: src/scrub_ui.rs:291
+msgid "Last scrub stopped"
+msgstr "Ultima verifica fermata"
+
+#: src/routines_ui.rs:41
+msgid "Last: {arg0}{result}"
+msgstr "Ultima: {arg0}{result}"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Chiaro"
+
+#: src/window.rs:100
+msgid "Main menu"
+msgstr "Menu principale"
+
+#: src/window.rs:131
+msgid "Maintenance"
+msgstr "Manutenzione"
+
+#: src/window.rs:228
+msgid "Maintenance requires administrator permissions"
+msgstr "La manutenzione richiede i permessi di amministratore"
+
+#: src/overview.rs:364
+msgid "Metadata"
+msgstr "Metadati"
+
+#: src/overview.rs:425
+msgid "Missing · {sub}"
+msgstr "Mancante · {sub}"
+
+#: src/balance_ui.rs:218
+msgid "Monitor progress"
+msgstr "Monitora l’avanzamento"
+
+#: src/balance_ui.rs:128 src/window.rs:1361 src/window.rs:712
+msgid "Monitoring stopped"
+msgstr "Monitoraggio fermato"
+
+#: src/storage_ui.rs:102
+msgid "Mount option"
+msgstr "Opzione di montaggio"
+
+#: src/overview.rs:454
+msgid "Mount point"
+msgid_plural "Mount points"
+msgstr[0] "Punto di montaggio"
+msgstr[1] "Punti di montaggio"
+
+#: src/window.rs:987
+msgid "Mount setting"
+msgstr "Impostazione del montaggio"
+
+#: src/overview.rs:330
+msgid "Needs attention"
+msgstr "Richiede attenzione"
+
+#: src/routines_ui.rs:26
+msgid "Next: {arg0}"
+msgstr "Prossima: {arg0}"
+
+#: src/session.rs:460
+msgid "No administrator session"
+msgstr "Nessuna sessione di amministratore"
+
+#: src/balance_ui.rs:272
+msgid "No balance running"
+msgstr "Nessun bilanciamento in esecuzione"
+
+#: src/balance_ui.rs:86
+msgid "No balance to cancel"
+msgstr "Nessun bilanciamento da annullare"
+
+#: src/storage_ui.rs:105
+msgid "No compression (mount “compress” option)"
+msgstr "Nessuna compressione (opzione di montaggio “compress”)"
+
+#: src/overview.rs:423
+msgid "No data"
+msgstr "Nessun dato"
+
+#: src/overview.rs:265 src/scrub_ui.rs:38
+msgid "No errors"
+msgstr "Nessun errore"
+
+#: src/overview.rs:452
+msgid "No label"
+msgstr "Nessuna etichetta"
+
+#: src/balance_ui.rs:116 src/balance_ui.rs:133 src/balance_ui.rs:142
+#: src/window.rs:727
+msgid "No longer running"
+msgstr "Non più in esecuzione"
+
+#: src/routines_ui.rs:137
+msgid "No maintenance timers"
+msgstr "Nessun timer di manutenzione"
+
+#: src/window.rs:141
+msgid "No mounted Btrfs filesystems"
+msgstr "Nessun file system Btrfs montato"
+
+#: src/balance_ui.rs:85
+msgid "No paused balance to resume"
+msgstr "Nessun bilanciamento in pausa da riprendere"
+
+#: src/overview.rs:462
+msgid "Node and sector size"
+msgstr "Dimensione di nodi e settori"
+
+#: src/window.rs:987
+msgid "None"
+msgstr "Nessuna"
+
+#: src/session.rs:351
+msgid "Not authorized"
+msgstr "Non autorizzato"
+
+#: src/storage_ui.rs:99
+msgid "Only affects future writes; existing data is unchanged."
+msgstr "Riguarda solo le scritture future; i dati esistenti non cambiano."
+
+#: src/overview.rs:343
+msgid "Operation in progress"
+msgstr "Operazione in corso"
+
+#: src/balance_ui.rs:219
+msgid "Pause"
+msgstr "Metti in pausa"
+
+#: src/balance_ui.rs:136
+msgid "Pause not confirmed"
+msgstr "Pausa non confermata"
+
+#: src/balance_ui.rs:115 src/balance_ui.rs:127
+msgid "Paused; can be resumed"
+msgstr "In pausa; può essere ripreso"
+
+#: src/balance_ui.rs:256
+msgid "Pausing…"
+msgstr "Messa in pausa…"
+
+#: src/routines.rs:157 src/routines.rs:180
+msgid "Periodic balance"
+msgstr "Bilanciamento periodico"
+
+#: src/routines.rs:125 src/routines.rs:157 src/routines.rs:180
+msgid "Periodic scrub"
+msgstr "Verifica periodica"
+
+#: src/scrub_ui.rs:283
+msgid "Press refresh to check"
+msgstr "Premi Aggiorna per controllare"
+
+#: src/balance_ui.rs:262
+msgid "Press “Monitor progress” to see how much remains"
+msgstr "Premi “Monitora l’avanzamento” per vedere quanto manca"
+
+#: src/window.rs:1373
+msgid "Previous balance of “{title}”: {message}"
+msgstr "Bilanciamento precedente di “{title}”: {message}"
+
+#: src/storage_ui.rs:127
+msgid "Quota group {l}/{id}"
+msgstr "Gruppo di quote {l}/{id}"
+
+#: src/storage_ui.rs:42
+msgid "Quotas"
+msgstr "Quote"
+
+#: src/overview.rs:44
+msgid "Quotas are out of date"
+msgstr "Le quote non sono aggiornate"
+
+#: src/storage_ui.rs:171 src/window.rs:800
+msgid "Quotas disabled"
+msgstr "Quote disattivate"
+
+#: src/storage_ui.rs:170 src/window.rs:800
+msgid "Quotas enabled"
+msgstr "Quote attivate"
+
+#: src/subvol_ui.rs:196
+msgid "Reading the list…"
+msgstr "Lettura dell’elenco…"
+
+#: src/scrub_ui.rs:208
+msgid "Reads all data and metadata and verifies their checksums. With redundant copies (DUP, RAID1…), it repairs damaged data."
+msgstr "Legge tutti i dati e i metadati e ne verifica le somme di controllo. Con copie ridondanti (DUP, RAID1…), ripara i dati danneggiati."
+
+#: src/window.rs:1421
+msgid "Refresh"
+msgstr "Aggiorna"
+
+#: src/subvol_ui.rs:95
+msgid "Reload the list"
+msgstr "Ricarica l’elenco"
+
+#: src/overview.rs:77
+msgid "Removing a device"
+msgstr "Rimozione di un dispositivo"
+
+#: src/overview.rs:78
+msgid "Replacing a device"
+msgstr "Sostituzione di un dispositivo"
+
+#: src/routines_ui.rs:83
+msgid "Reported by {arg0}. Check scrub status under “Maintenance” for details."
+msgstr "Segnalati da {arg0}. Per i dettagli, controlla lo stato della verifica in “Manutenzione”."
+
+#: src/storage_ui.rs:57
+msgid "Rescan"
+msgstr "Nuova scansione"
+
+#: src/window.rs:783
+msgid "Rescanning quotas in the background"
+msgstr "Nuova scansione delle quote in background"
+
+#: src/overview.rs:79
+msgid "Resizing"
+msgstr "Ridimensionamento"
+
+#: src/balance_ui.rs:220 src/scrub_ui.rs:224
+msgid "Resume"
+msgstr "Riprendi"
+
+#: src/scrub_ui.rs:286
+msgid "Resumed on {when}"
+msgstr "Ripreso il {when}"
+
+#: src/subvol_ui.rs:197
+msgid "Retry"
+msgstr "Riprova"
+
+#: src/routines_ui.rs:96
+msgid "Routines"
+msgstr "Operazioni"
+
+#: src/scrub_ui.rs:207
+msgid "Scrub"
+msgstr "Verifica"
+
+#: src/window.rs:686
+msgid "Scrub of “{title}”"
+msgstr "Verifica di “{title}”"
+
+#: src/scrub_ui.rs:289 src/window.rs:457
+msgid "Scrub running"
+msgstr "Verifica in esecuzione"
+
+#: src/subvol_ui.rs:101
+msgid "Show"
+msgstr "Mostra"
+
+#: src/window.rs:216
+msgid "Simulated data: read-only"
+msgstr "Dati simulati: sola lettura"
+
+#: src/subvol_ui.rs:244
+msgid "Snapshots without a source"
+msgstr "Istantanee senza origine"
+
+#: src/overview.rs:353
+msgid "Space"
+msgstr "Spazio"
+
+#: src/window.rs:1218
+msgid "Start a balance on “{arg0}”?"
+msgstr "Avviare un bilanciamento su “{arg0}”?"
+
+#: src/window.rs:627
+msgid "Start a scrub on “{arg0}”?"
+msgstr "Avviare una verifica su “{arg0}”?"
+
+#: src/scrub_ui.rs:286
+msgid "Started on {when}"
+msgstr "Avviato il {when}"
+
+#: src/balance_ui.rs:217 src/scrub_ui.rs:222
+msgid "Start…"
+msgstr "Avvia…"
+
+#: src/window.rs:130 src/window.rs:153
+msgid "Status"
+msgstr "Stato"
+
+#: src/scrub_ui.rs:223
+msgid "Stop"
+msgstr "Ferma"
+
+#: src/window.rs:724
+msgid "Stopped; can be resumed"
+msgstr "Fermato; può essere ripreso"
+
+#: src/window.rs:777
+msgid "Subvolume sizes are no longer tracked and limits that depend on quotas, such as Snapper space limits (SPACE_LIMIT), are lost."
+msgstr "Le dimensioni dei sottovolumi non vengono più tracciate e si perdono i limiti che dipendono dalle quote, come i limiti di spazio di Snapper (SPACE_LIMIT)."
+
+#: src/subvol_ui.rs:100
+msgid "Subvolumes"
+msgstr "Sottovolumi"
+
+#: src/balance_ui.rs:138
+msgid "Successful completion not confirmed"
+msgstr "Completamento corretto non confermato"
+
+#: src/overview.rs:365
+msgid "System"
+msgstr "Sistema"
+
+#: src/i18n.rs:365
+msgid "System language"
+msgstr "Lingua di sistema"
+
+#: src/session.rs:274
+msgid "The administrator session has closed"
+msgstr "La sessione di amministratore è stata chiusa"
+
+#: src/window.rs:938
+msgid "The administrator session has closed: “Maintenance” is locked again"
+msgstr "La sessione di amministratore è stata chiusa: “Manutenzione” è di nuovo bloccata"
+
+#: src/session.rs:271
+msgid "The app is read-only with simulated data (BTRFS_GTK_ROOT)"
+msgstr "L’applicazione è in sola lettura con dati simulati (BTRFS_GTK_ROOT)"
+
+#: src/window.rs:1362
+msgid "The balance continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "Il bilanciamento continua nel kernel. Sblocca “Manutenzione” per riprendere il monitoraggio."
+
+#: src/routines_ui.rs:138
+msgid "The distribution does not provide any for Btrfs; the btrfsmaintenance package adds them. If you create a timer whose service runs btrfs scrub or btrfs balance on this filesystem, it will appear here."
+msgstr "La distribuzione non ne fornisce per Btrfs; il pacchetto btrfsmaintenance li aggiunge. Se crei un timer il cui servizio esegue btrfs scrub o btrfs balance su questo file system, comparirà qui."
+
+#: src/overview.rs:32
+msgid "The kernel cannot find it. Depending on the profile, the filesystem may continue operating in degraded mode or may not allow writes."
+msgstr "Il kernel non lo trova. A seconda del profilo, il file system può continuare a funzionare in modalità degradata o non consentire scritture."
+
+#: src/overview.rs:344
+msgid "The kernel performs this operation; it continues even if you close the window."
+msgstr "Questa operazione è eseguita dal kernel; continua anche se chiudi la finestra."
+
+#: src/routines_ui.rs:86
+msgid "The last run of “{arg0}” failed"
+msgstr "L’ultima esecuzione di “{arg0}” non è riuscita"
+
+#: src/routines_ui.rs:82
+msgid "The last scheduled scrub found uncorrectable errors"
+msgstr "L’ultima verifica pianificata ha trovato errori non correggibili"
+
+#: src/overview.rs:27
+msgid "The last scrub found errors"
+msgstr "L’ultima verifica ha trovato errori"
+
+#: src/session.rs:310
+msgid "The operation is no longer running"
+msgstr "L’operazione non è più in esecuzione"
+
+#: src/balance_ui.rs:123
+msgid "The outcome is unknown"
+msgstr "Il risultato è sconosciuto"
+
+#: src/balance_ui.rs:143
+msgid "The outcome is unknown: btrfs only reports it to the process that started it{freed}."
+msgstr "Il risultato è sconosciuto: btrfs lo comunica solo al processo che ha avviato l’operazione{freed}."
+
+#: src/window.rs:713
+msgid "The scrub continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "La verifica continua nel kernel. Sblocca “Manutenzione” per riprendere il monitoraggio."
+
+#: src/window.rs:737
+msgid "The scrub is no longer running; check its status"
+msgstr "La verifica non è più in esecuzione; controllane lo stato"
+
+#: src/subvol_ui.rs:244
+msgid "The subvolume they were created from no longer exists"
+msgstr "Il sottovolume da cui sono state create non esiste più"
+
+#: src/storage_ui.rs:81
+msgid "This kernel does not expose it in /sys, or it could not be read."
+msgstr "Questo kernel non lo espone in /sys, oppure non è stato possibile leggerlo."
+
+#: src/storage_ui.rs:86
+msgid "Track the space used by each subvolume and snapshot, at a performance cost."
+msgstr "Tiene traccia dello spazio usato da ogni sottovolume e istantanea, con un costo in prestazioni."
+
+#: src/overview.rs:372
+msgid "Unallocated"
+msgstr "Non allocato"
+
+#: src/overview.rs:50
+msgid "Unallocated space is low ({arg0})"
+msgstr "Lo spazio non allocato è scarso ({arg0})"
+
+#: src/subvol.rs:124
+msgid "Unexpected response from btrfs subvolume list"
+msgstr "Risposta imprevista da btrfs subvolume list"
+
+#: src/session.rs:440
+msgid "Unexpected response from the administrator session"
+msgstr "Risposta imprevista dalla sessione di amministratore"
+
+#: src/overview.rs:399
+msgid "Unknown size"
+msgstr "Dimensione sconosciuta"
+
+#: src/storage_ui.rs:128
+msgid "Unknown sizes"
+msgstr "Dimensioni sconosciute"
+
+#: src/balance_ui.rs:129 src/scrub_ui.rs:283
+msgid "Unknown status"
+msgstr "Stato sconosciuto"
+
+#: src/overview.rs:375
+msgid "Unknown: a device size, chunk type or occupied space is missing"
+msgstr "Sconosciuto: manca la dimensione di un dispositivo, un tipo di blocco o lo spazio occupato"
+
+#: src/window.rs:221
+msgid "Unlock"
+msgstr "Sblocca"
+
+#: src/window.rs:229
+msgid "Unlocking asks for your password once. It applies to this entire tab while the app is open."
+msgstr "Lo sblocco chiede la password una sola volta. Vale per tutta questa scheda finché l’applicazione è aperta."
+
+#: src/scrub_ui.rs:294
+msgid "Unrecognized status"
+msgstr "Stato non riconosciuto"
+
+#: src/window.rs:1196
+msgid "Used < 10%"
+msgstr "Usati < 10%"
+
+#: src/window.rs:1197
+msgid "Used < 25%"
+msgstr "Usati < 25%"
+
+#: src/window.rs:1198
+msgid "Used < 50%"
+msgstr "Usati < 50%"
+
+#: src/window.rs:1209
+msgid "Usually unnecessary"
+msgstr "Di solito non necessario"
+
+#: src/storage_ui.rs:112
+msgid "View or change its own compression (btrfs property)"
+msgstr "Mostra o modifica la compressione propria (btrfs property)"
+
+#: src/ops.rs:201
+msgid "Waiting for authorization…"
+msgstr "In attesa di autorizzazione…"
+
+#: src/ops.rs:212
+msgid "Warnings"
+msgstr "Avvisi"
+
+#: src/ops.rs:403
+msgid "Warnings ({arg0})"
+msgstr "Avvisi ({arg0})"
+
+#: src/window.rs:142
+msgid "When you mount one, it will appear here."
+msgstr "Quando ne monterai uno, comparirà qui."
+
+#: src/storage_ui.rs:80
+msgid "Whether quotas are enabled is unknown"
+msgstr "Non è noto se le quote siano attivate"
+
+#: src/window.rs:217
+msgid "With BTRFS_GTK_ROOT, the app displays data from that path, not the live system: it does not ask for a password or change anything."
+msgstr "Con BTRFS_GTK_ROOT l’applicazione mostra i dati di quel percorso, non del sistema reale: non chiede la password e non modifica nulla."
+
+#: src/window.rs:1012
+msgid "_Apply"
+msgstr "_Applica"
+
+#: src/window.rs:1012 src/window.rs:1221 src/window.rs:630 src/window.rs:790
+msgid "_Cancel"
+msgstr "_Annulla"
+
+#: src/window.rs:1242
+msgid "_Cancel balance"
+msgstr "_Annulla bilanciamento"
+
+#: src/window.rs:1242
+msgid "_Continue"
+msgstr "_Continua"
+
+#: src/window.rs:778
+msgid "_Disable"
+msgstr "_Disattiva"
+
+#: src/window.rs:767
+msgid "_Enable"
+msgstr "_Attiva"
+
+#: src/window.rs:1221 src/window.rs:630
+msgid "_Start"
+msgstr "_Avvia"
+
+#: src/main.rs:24
+msgid "btrfs Volumes"
+msgstr "Volumi btrfs"
+
+#: src/scrub_ui.rs:37
+msgid "btrfs did not report an error summary"
+msgstr "btrfs non ha fornito un riepilogo degli errori"
+
+#: src/scrub_ui.rs:75
+msgid "btrfs did not report an error summary: it is unknown whether errors were found. Check scrub status."
+msgstr "btrfs non ha fornito un riepilogo degli errori: non è noto se ne siano stati trovati. Controlla lo stato della verifica."
+
+#: src/storage_ui.rs:202
+msgid "btrfs did not report the resulting compression"
+msgstr "btrfs non ha comunicato la compressione risultante"
+
+#: src/balance_ui.rs:139
+msgid "btrfs did not return its result{freed}."
+msgstr "btrfs non ha restituito il risultato{freed}."
+
+#: src/balance_ui.rs:136
+msgid "btrfs does not show it as paused."
+msgstr "btrfs non lo indica come in pausa."
+
+#: src/storage_ui.rs:149
+msgid "btrfs exited with code {arg0}"
+msgstr "btrfs è terminato con codice {arg0}"
+
+#: src/session.rs:438
+msgid "btrfs exited with code {code}"
+msgstr "btrfs è terminato con codice {code}"
+
+#: src/balance_ui.rs:121
+msgid "btrfs exited with code {c}."
+msgstr "btrfs è terminato con codice {c}."
+
+#: src/storage_ui.rs:172
+msgid "btrfs reported no error, but quotas are still disabled"
+msgstr "btrfs non ha segnalato errori, ma le quote sono ancora disattivate"
+
+#: src/storage_ui.rs:173
+msgid "btrfs reported no error, but quotas are still enabled"
+msgstr "btrfs non ha segnalato errori, ma le quote sono ancora attivate"
+
+#: src/storage_ui.rs:209
+msgid "btrfs reported no error, but the path still uses the mount compression setting"
+msgstr "btrfs non ha segnalato errori, ma il percorso usa ancora la compressione impostata nel montaggio"
+
+#: src/storage_ui.rs:210
+msgid "btrfs reported no error, but the resulting compression is “{v}”"
+msgstr "btrfs non ha segnalato errori, ma la compressione risultante è “{v}”"
+
+#: src/balance_ui.rs:129
+msgid "btrfs returned an unrecognized response."
+msgstr "btrfs ha restituito una risposta non riconosciuta."
+
+#: src/balance_ui.rs:116
+msgid "btrfs says it was paused, but it does not appear paused."
+msgstr "btrfs indica che è stato messo in pausa, ma non sembra in pausa."
+
+#: src/balance_ui.rs:128
+msgid "btrfs still reports that it is running."
+msgstr "btrfs indica che è ancora in esecuzione."
+
+#: src/routines.rs:145
+msgid "btrfsmaintenance, for all filesystems it configures"
+msgstr "btrfsmaintenance, per tutti i file system che configura"
+
+#: src/scrub.rs:215
+msgid "checksum"
+msgstr "somma di controllo"
+
+#: src/overview.rs:271
+msgid "corruption (checksum)"
+msgstr "danneggiamento (somma di controllo)"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression"
+msgstr "impossibile leggere la compressione risultante"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression ({err})"
+msgstr "impossibile leggere la compressione risultante ({err})"
+
+#: src/routines.rs:191
+msgid "daily"
+msgstr "giornaliero"
+
+#: src/subvol_ui.rs:62
+msgid "default"
+msgstr "predefinito"
+
+#: src/routines.rs:194
+msgid "disabled in its configuration"
+msgstr "disattivato nella sua configurazione"
+
+#: src/overview.rs:270
+msgid "flush"
+msgstr "svuotamento della cache"
+
+#: src/overview.rs:272
+msgid "generation"
+msgstr "generazione"
+
+#: src/routines.rs:193
+msgid "monthly"
+msgstr "mensile"
+
+#: src/session.rs:341
+msgid "no input"
+msgstr "nessun input"
+
+#: src/session.rs:342
+msgid "no output"
+msgstr "nessun output"
+
+#: src/overview.rs:269 src/scrub.rs:216
+msgid "read"
+msgstr "lettura"
+
+#: src/subvol_ui.rs:65
+msgid "read-only"
+msgstr "sola lettura"
+
+#: src/subvol_ui.rs:71
+msgid "snapshot of {arg0}"
+msgstr "istantanea di {arg0}"
+
+#: src/scrub.rs:218
+msgid "superblock"
+msgstr "superblocco"
+
+#: src/routines_ui.rs:97
+msgid "systemd timers running btrfs scrub or btrfs balance on this filesystem: distribution timers and any you add."
+msgstr "timer di systemd che eseguono btrfs scrub o btrfs balance su questo file system: quelli della distribuzione e quelli che aggiungi."
+
+#: src/scrub.rs:219
+msgid "total"
+msgstr "totale"
+
+#: src/storage_ui.rs:186
+msgid "unrecognized btrfs response: “{arg0}”"
+msgstr "risposta di btrfs non riconosciuta: “{arg0}”"
+
+#: src/storage_ui.rs:185
+msgid "unrecognized btrfs response: “{line}”"
+msgstr "risposta di btrfs non riconosciuta: “{line}”"
+
+#: src/storage_ui.rs:193
+msgid "unrecognized compression: “{v}”"
+msgstr "compressione non riconosciuta: “{v}”"
+
+#: src/scrub.rs:217
+msgid "verification"
+msgstr "verifica"
+
+#: src/routines.rs:192
+msgid "weekly"
+msgstr "settimanale"
+
+#: src/overview.rs:268
+msgid "write"
+msgstr "scrittura"
+
+#: src/storage_ui.rs:17
+msgid "{alg}, level {level}"
+msgstr "{alg}, livello {level}"
+
+#: src/overview.rs:205
+msgid "{arg0} allocated; used space is unknown"
+msgstr "{arg0} allocati; spazio usato sconosciuto"
+
+#: src/routines_ui.rs:87
+msgid "{arg0} ended with “{res}” (code {code}). See the system log (journalctl -u {arg1}) for details."
+msgstr "{arg0} è terminato con “{res}” (codice {code}). Per i dettagli, consulta il registro di sistema (journalctl -u {arg1})."
+
+#: src/storage_ui.rs:160
+msgid "{arg0} exclusive"
+msgstr "{arg0} esclusivi"
+
+#: src/overview.rs:374
+msgid "{arg0} free for new chunks of any type"
+msgstr "{arg0} liberi per nuovi blocchi di qualsiasi tipo"
+
+#: src/scrub_ui.rs:331
+msgid "{arg0} of {arg1}"
+msgstr "{arg0} di {arg1}"
+
+#: src/storage_ui.rs:49
+msgid "{arg0} quota groups"
+msgstr "{arg0} gruppi di quote"
+
+#: src/storage_ui.rs:159
+msgid "{arg0} referenced"
+msgstr "{arg0} referenziati"
+
+#: src/storage_ui.rs:158
+msgid "{arg0} referenced, {arg1} exclusive"
+msgstr "{arg0} referenziati, {arg1} esclusivi"
+
+#: src/overview.rs:203
+msgid "{arg0} used of {arg1} allocated"
+msgstr "{arg0} usati di {arg1} allocati"
+
+#: src/overview.rs:204
+msgid "{arg0} used; allocated space is unknown"
+msgstr "{arg0} usati; spazio allocato sconosciuto"
+
+#: src/scrub_ui.rs:48
+msgid "{c} corrected"
+msgstr "{c} corretti"
+
+#: src/balance_ui.rs:314
+msgid "{c} of about {e} chunks"
+msgstr "{c} di circa {e} blocchi"
+
+#: src/balance_ui.rs:320
+msgid "{l}% remaining"
+msgstr "{l}% rimanente"
+
+#: src/window.rs:1010
+msgid "{now} The change only affects future writes. “None” disables compression even if the mount enables it."
+msgstr "{now} La modifica riguarda solo le scritture future. “Nessuna” disattiva la compressione anche se il montaggio la attiva."
+
+#: src/balance_ui.rs:317
+msgid "{n} considered"
+msgstr "{n} esaminati"
+
+#: src/overview.rs:38
+msgid "{n} disk error recorded"
+msgid_plural "{n} disk errors recorded"
+msgstr[0] "{n} errore del disco registrato"
+msgstr[1] "{n} errori del disco registrati"
+
+#: src/ops.rs:310
+msgid "{n} operations in progress"
+msgstr "{n} operazioni in corso"
+
+#: src/subvol_ui.rs:226
+msgid "{n} snapshot"
+msgid_plural "{n} snapshots"
+msgstr[0] "{n} istantanea"
+msgstr[1] "{n} istantanee"
+
+#: src/subvol_ui.rs:201
+msgid "{n} subvolume"
+msgid_plural "{n} subvolumes"
+msgstr[0] "{n} sottovolume"
+msgstr[1] "{n} sottovolumi"
+
+#: src/scrub_ui.rs:289
+msgid "{started} · continues even if you close the window"
+msgstr "{started} · continua anche se chiudi la finestra"
+
+#: src/scrub_ui.rs:291 src/scrub_ui.rs:292
+msgid "{started}{lasted} · can be resumed"
+msgstr "{started}{lasted} · può essere ripreso"
+
+#: src/overview.rs:65
+msgid "{summary}. Btrfs corrected them using another copy; if they recur, the device may be failing."
+msgstr "{summary}. Btrfs li ha corretti usando un’altra copia; se si ripresentano, il dispositivo potrebbe essere in avaria."
+
+#: src/overview.rs:67
+msgid "{summary}. Btrfs does not indicate that they were corrected. Check scrub status under “Maintenance”; if they recur, the device may be failing."
+msgstr "{summary}. Btrfs non indica che siano stati corretti. Controlla lo stato della verifica in “Manutenzione”; se si ripresentano, il dispositivo potrebbe essere in avaria."
+
+#: src/overview.rs:63
+msgid "{summary}. Uncorrectable errors indicate damaged data without a good copy: recover those files from a backup."
+msgstr "{summary}. Gli errori non correggibili indicano dati danneggiati senza una copia valida: recupera quei file da un backup."
+
+#: src/scrub_ui.rs:334
+msgid "{t} remaining"
+msgstr "{t} rimanenti"
+
+#: src/scrub_ui.rs:51
+msgid "{u} uncorrected"
+msgstr "{u} non corretti"
+
+#: src/window.rs:1127
+msgid "“Maintenance” is locked"
+msgstr "“Manutenzione” è bloccata"
+
+#: src/i18n.rs:372
+msgctxt "language autonym"
+msgid "English"
+msgstr "Italiano"
+
+# TODO: translate (English fallback)
+#: src/management.rs:152
+msgid "Add device"
+msgstr "Add device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:109
+msgid "Allow writing"
+msgstr "Allow writing"
+
+# TODO: translate (English fallback)
+#: src/management.rs:304
+msgid "Apply"
+msgstr "Apply"
+
+# TODO: translate (English fallback)
+#: src/management.rs:165
+msgid "Backups"
+msgstr "Backups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:119
+msgid "Change label"
+msgstr "Change label"
+
+# TODO: translate (English fallback)
+#: src/management.rs:141
+msgid "Clear stale quota groups"
+msgstr "Clear stale quota groups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:270
+msgid "Continue"
+msgstr "Continue"
+
+# TODO: translate (English fallback)
+#: src/management.rs:158
+msgid "Convert data profile"
+msgstr "Convert data profile"
+
+# TODO: translate (English fallback)
+#: src/management.rs:99
+msgid "Create read-only snapshot"
+msgstr "Create read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:94
+msgid "Create subvolume"
+msgstr "Create subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:131
+msgid "Create swap file"
+msgstr "Create swap file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:105
+msgid "Create writable snapshot"
+msgstr "Create writable snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:195
+msgid "Data on the new device may be lost. Check the device carefully."
+msgstr "Data on the new device may be lost. Check the device carefully."
+
+# TODO: translate (English fallback)
+#: src/management.rs:134
+msgid "Defragment folder"
+msgstr "Defragment folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:117
+msgid "Delete subvolume"
+msgstr "Delete subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:185
+msgid "Destination folder"
+msgstr "Destination folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:150
+msgid "Device ID"
+msgstr "Device ID"
+
+# TODO: translate (English fallback)
+#: src/management.rs:151
+msgid "Device IDs"
+msgstr "Device IDs"
+
+# TODO: translate (English fallback)
+#: src/management.rs:169
+msgid "Export snapshot"
+msgstr "Export snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:118
+msgid "Filesystem"
+msgstr "Filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:292
+msgid "Fill in the required fields and use absolute paths."
+msgstr "Fill in the required fields and use absolute paths."
+
+# TODO: translate (English fallback)
+#: src/management.rs:92
+msgid "Folder"
+msgstr "Folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:182
+msgid "Import snapshot"
+msgstr "Import snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:115
+msgid "Limit (10G, none)"
+msgstr "Limit (10G, none)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:145
+msgid "Limit scrub speed per device"
+msgstr "Limit scrub speed per device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:114
+msgid "Limit space"
+msgstr "Limit space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:108
+msgid "Make read-only"
+msgstr "Make read-only"
+
+# TODO: translate (English fallback)
+#: src/management.rs:37 src/window.rs:136
+msgid "Management"
+msgstr "Management"
+
+# TODO: translate (English fallback)
+#: src/management.rs:149
+msgid "New device (/dev/…)"
+msgstr "New device (/dev/…)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:91
+msgid "New path"
+msgstr "New path"
+
+# TODO: translate (English fallback)
+#: src/management.rs:172
+msgid "New stream file"
+msgstr "New stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:45
+msgid "No mount point"
+msgstr "No mount point"
+
+# TODO: translate (English fallback)
+#: src/management.rs:202
+msgid "Only import trusted streams. Untrusted streams can damage your files."
+msgstr "Only import trusted streams. Untrusted streams can damage your files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:346
+msgid "Operation failed"
+msgstr "Operation failed"
+
+# TODO: translate (English fallback)
+#: src/management.rs:175
+msgid "Parent for incremental export (optional)"
+msgstr "Parent for incremental export (optional)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:171
+msgid "Read-only snapshot"
+msgstr "Read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:138
+msgid "Recompress folder with Zstd"
+msgstr "Recompress folder with Zstd"
+
+# TODO: translate (English fallback)
+#: src/management.rs:200
+msgid "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+msgstr "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+
+# TODO: translate (English fallback)
+#: src/management.rs:153
+msgid "Remove device"
+msgstr "Remove device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:154
+msgid "Replace device"
+msgstr "Replace device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:164
+msgid "Reset error counters"
+msgstr "Reset error counters"
+
+# TODO: translate (English fallback)
+#: src/management.rs:124
+msgid "Resize filesystem"
+msgstr "Resize filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:110
+msgid "Set as default"
+msgstr "Set as default"
+
+# TODO: translate (English fallback)
+#: src/management.rs:120
+msgid "Shared and exclusive space"
+msgstr "Shared and exclusive space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:125
+msgid "Size (+10G, -2G, 1:max)"
+msgstr "Size (+10G, -2G, 1:max)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:132
+msgid "Size (2G)"
+msgstr "Size (2G)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:146
+msgid "Speed (50M, 0)"
+msgstr "Speed (50M, 0)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:90
+msgid "Subvolume"
+msgstr "Subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:95
+msgid "Subvolume properties"
+msgstr "Subvolume properties"
+
+# TODO: translate (English fallback)
+#: src/management.rs:127
+msgid "Sync pending writes"
+msgstr "Sync pending writes"
+
+# TODO: translate (English fallback)
+#: src/management.rs:204
+msgid "The export is private to root. A failed transfer may leave an incomplete file."
+msgstr "The export is private to root. A failed transfer may leave an incomplete file."
+
+# TODO: translate (English fallback)
+#: src/management.rs:206
+msgid "The recorded error counts will be lost."
+msgstr "The recorded error counts will be lost."
+
+# TODO: translate (English fallback)
+#: src/management.rs:194
+msgid "This changes future mounts and may affect startup."
+msgstr "This changes future mounts and may affect startup."
+
+# TODO: translate (English fallback)
+#: src/management.rs:197
+msgid "This may relocate data or reduce redundancy. Check your backup first."
+msgstr "This may relocate data or reduce redundancy. Check your backup first."
+
+# TODO: translate (English fallback)
+#: src/management.rs:193
+msgid "This permanently deletes the selected subvolume and its files."
+msgstr "This permanently deletes the selected subvolume and its files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:184
+msgid "Trusted stream file"
+msgstr "Trusted stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:220 src/management.rs:50
+msgid "Update the administrator helper before using these actions"
+msgstr "Update the administrator helper before using these actions"
+
+msgid "Check unmounted filesystem…"
+msgstr "Controlla un file system non montato…"
+
+msgid "Check unmounted filesystem"
+msgstr "Controlla un file system non montato"
+
+msgid "btrfs check --readonly reads the whole filesystem and reports any errors. It changes nothing. On large disks it can take a long time."
+msgstr "btrfs check --readonly legge l’intero file system e segnala eventuali errori. Non modifica nulla. Sui dischi grandi può richiedere molto tempo."
+
+msgid "No unmounted Btrfs filesystems"
+msgstr "Nessun file system Btrfs non montato"
+
+msgid "Check"
+msgstr "Controlla"
+
+msgid "No errors found"
+msgstr "Nessun errore trovato"
+
+msgid "Errors found"
+msgstr "Errori trovati"
+
+msgid "Check cancelled"
+msgstr "Controllo annullato"
+
+msgid "A check is already running on this filesystem"
+msgstr "È già in corso un controllo su questo file system"

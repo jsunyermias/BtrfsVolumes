@@ -1,0 +1,1624 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: btrfs-gtk 0.1.0\n"
+"Language: bho\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/routines_ui.rs:33
+msgid " (completed successfully)"
+msgstr " (सफलता से पूरा)"
+
+#: src/routines.rs:150
+msgid " (configured in {path})"
+msgstr " ({path} में विन्यस्त)"
+
+#: src/routines_ui.rs:36
+msgid " (failed with code {c})"
+msgstr " (कोड {c} के साथे फेल)"
+
+#: src/storage_ui.rs:21
+msgid " (forced: tries to compress everything)"
+msgstr " (जबरन: सब कुछ संकुचित करे के कोसिस करेला)"
+
+#: src/routines_ui.rs:35
+msgid " (found uncorrectable errors)"
+msgstr " (ना सुधरे वाला गड़बड़ी मिलल)"
+
+#: src/routines_ui.rs:37
+msgid " (was interrupted)"
+msgstr " (रुकावट आइल)"
+
+#: src/routines.rs:150
+msgid " · Does not include this filesystem{arg0}"
+msgstr " · ई फाइल सिस्टम शामिल नइखे{arg0}"
+
+#: src/storage_ui.rs:51
+msgid " · Out of date: rescan recommended"
+msgstr " · पुरान: फेर से स्कैन के सलाह"
+
+#: src/overview.rs:403
+msgid " · This kernel requires administrator permissions to report errors"
+msgstr " · गड़बड़ी बतावे खातिर एह कर्नेल के प्रशासक के इजाजत चाहीं"
+
+#: src/overview.rs:212
+msgid " · occupies {arg0} on disk"
+msgstr " · डिस्क पर {arg0} लेला"
+
+#: src/scrub_ui.rs:287
+msgid " · took {d}"
+msgstr " · {d} लागल"
+
+#: src/subvol_ui.rs:203
+msgid ". Enable quotas to see how much space each one uses"
+msgstr "। हर एक के इस्तेमाल कइल जगह देखे खातिर कोटा चालू करीं"
+
+#: src/subvol_ui.rs:206
+msgid ". The default is the filesystem root (ID 5)"
+msgstr "। डिफॉल्ट फाइल सिस्टम के जड़ ह (ID 5)"
+
+#: src/balance_ui.rs:109
+msgid ": unallocated space has not changed"
+msgstr ": बिना बाँटल जगह ना बदलल"
+
+#: src/balance_ui.rs:108
+msgid ": {arg0} more unallocated"
+msgstr ": {arg0} अउरी बिना बाँटल"
+
+#: src/window.rs:1022
+msgid "A compression change is already in progress on this filesystem"
+msgstr "एह फाइल सिस्टम पर संकुचन के बदलाव पहिलहीं से चल रहल बा"
+
+#: src/storage_ui.rs:111
+msgid "A folder or file"
+msgstr "कवनो फोल्डर भा फाइल"
+
+#: src/window.rs:841
+msgid "A quota change is already in progress on this filesystem"
+msgstr "एह फाइल सिस्टम पर कोटा के बदलाव पहिलहीं से चल रहल बा"
+
+#: src/scrub_ui.rs:293
+msgid "A scrub has never been run"
+msgstr "जाँच कबो ना चलावल गइल"
+
+#: src/scrub_ui.rs:85
+msgid "A scrub is already running"
+msgstr "एगो जाँच पहिलहीं से चल रहल बा"
+
+#: src/window.rs:95
+msgid "About btrfs Volumes"
+msgstr "btrfs वॉल्यूम के बारे में"
+
+#: src/overview.rs:80
+msgid "Activating a swap file"
+msgstr "स्वैप फाइल चालू हो रहल बा"
+
+#: src/overview.rs:76
+msgid "Adding a device"
+msgstr "उपकरण जोड़ल जा रहल बा"
+
+#: src/routines.rs:173
+msgid "Additional timer: {timer}"
+msgstr "अतिरिक्त टाइमर: {timer}"
+
+#: src/overview.rs:206
+msgid "Allocated and used space are unknown"
+msgstr "बाँटल आ इस्तेमाल भइल जगह के पता नइखे"
+
+#: src/ops.rs:311
+msgid "An operation failed"
+msgstr "एगो काम फेल हो गइल"
+
+#: src/balance_ui.rs:270
+msgid "Another operation is in progress: {arg0}"
+msgstr "दोसर काम चल रहल बा: {arg0}"
+
+#: src/window.rs:92
+msgid "Appearance"
+msgstr "रूप"
+
+#: src/session.rs:350
+msgid "Authentication cancelled"
+msgstr "प्रमाणीकरण रद्द हो गइल"
+
+#: src/balance_ui.rs:196
+msgid "Balance"
+msgstr "संतुलन"
+
+#: src/balance_ui.rs:120
+msgid "Balance failed"
+msgstr "संतुलन फेल हो गइल"
+
+#: src/balance_ui.rs:63
+msgid "Balance is no longer being monitored"
+msgstr "संतुलन पर अब निगरानी नइखे"
+
+#: src/window.rs:1321
+msgid "Balance of “{title}”"
+msgstr "“{title}” के संतुलन"
+
+#: src/balance_ui.rs:265 src/overview.rs:75
+msgid "Balance paused"
+msgstr "संतुलन रुकल बा"
+
+#: src/balance_ui.rs:258 src/balance_ui.rs:260 src/balance_ui.rs:262
+#: src/overview.rs:74
+msgid "Balance running"
+msgstr "संतुलन चल रहल बा"
+
+#: src/overview.rs:39
+msgid "Btrfs counts these since the filesystem was created or the counters were reset. See the error types in the device section below."
+msgstr "Btrfs एकनी के फाइल सिस्टम बनला भा गिनती रीसेट भइला से गिनेला। गड़बड़ी के प्रकार नीचे उपकरण वाला हिस्सा में देखीं।"
+
+#: src/window.rs:1413
+msgid "Btrfs status and maintenance"
+msgstr "Btrfs के स्थिति आ देखभाल"
+
+#: src/window.rs:1219
+msgid "Btrfs will move the contents of underused chunks into other chunks and return their space to “unallocated”. It involves intensive disk access and may take a while. The kernel performs it: it continues even if you close the window, and can be paused or cancelled."
+msgstr "Btrfs कम इस्तेमाल भइल टुकड़न के सामग्री दोसर टुकड़न में ले जाई आ ओकनी के जगह “बिना बाँटल” में लवटा दी। एह में डिस्क के भारी इस्तेमाल होला आ समय लाग सकेला। ई काम कर्नेल करेला: खिड़की बंद कइलो पर चलत रहेला, आ एकरा के रोकल भा रद्द कइल जा सकेला।"
+
+#: src/window.rs:628
+msgid "Btrfs will read all data and metadata on the devices. This may take hours and involves intensive disk access. The kernel performs it: it continues even if you close the window, and can be stopped and resumed."
+msgstr "Btrfs उपकरणन पर के सगरी डेटा आ मेटाडेटा पढ़ी। एह में घंटन लाग सकेला आ डिस्क के भारी इस्तेमाल होला। ई काम कर्नेल करेला: खिड़की बंद कइलो पर चलत रहेला, आ रोक के फेर चलावल जा सकेला।"
+
+#: src/window.rs:766
+msgid "Btrfs will track the space used by every subvolume and snapshot. This has a performance cost, especially with many snapshots. Snapper uses quotas if QGROUP is configured."
+msgstr "Btrfs हर सबवॉल्यूम आ स्नैपशॉट के इस्तेमाल कइल जगह के हिसाब रखी। एह से रफ्तार घटेला, खास करके ढेर स्नैपशॉट रहला पर। QGROUP विन्यस्त होखे त Snapper कोटा इस्तेमाल करेला।"
+
+#: src/overview.rs:418
+msgid "By Btrfs device number, as in “btrfs device stats”."
+msgstr "Btrfs उपकरण नंबर के हिसाब से, जइसे “btrfs device stats” में।"
+
+#: src/balance_ui.rs:265
+msgid "Can be resumed or cancelled"
+msgstr "फेर चलावल भा रद्द कइल जा सकेला"
+
+#: src/balance_ui.rs:221
+msgid "Cancel"
+msgstr "रद्द करीं"
+
+#: src/window.rs:1239
+msgid "Cancel balance?"
+msgstr "संतुलन रद्द करे के बा?"
+
+#: src/balance_ui.rs:134
+msgid "Cancellation requested, but btrfs did not report the outcome{freed}."
+msgstr "रद्द करे के माँग भइल, बाकिर btrfs नतीजा ना बतवलस{freed}।"
+
+#: src/balance_ui.rs:117 src/balance_ui.rs:131
+msgid "Cancelled"
+msgstr "रद्द भइल"
+
+#: src/balance_ui.rs:254
+msgid "Cancelling…"
+msgstr "रद्द हो रहल बा…"
+
+#: src/scrub_ui.rs:87
+msgid "Cannot scrub while a device is being replaced"
+msgstr "उपकरण बदलात घरी जाँच ना हो सके"
+
+#: src/balance_ui.rs:84
+msgid "Cannot start a balance: {arg0}"
+msgstr "संतुलन शुरू ना हो सके: {arg0}"
+
+#: src/balance_ui.rs:269
+msgid "Cannot start now"
+msgstr "अबहीं शुरू ना हो सके"
+
+#: src/window.rs:618
+msgid "Check only"
+msgstr "खाली जाँच"
+
+#: src/scrub_ui.rs:221
+msgid "Check scrub status"
+msgstr "जाँच के स्थिति देखीं"
+
+#: src/scrub_ui.rs:217
+msgid "Check status"
+msgstr "स्थिति देखीं"
+
+#: src/balance_ui.rs:260 src/balance_ui.rs:266 src/routines_ui.rs:111
+#: src/scrub_ui.rs:282
+msgid "Checking…"
+msgstr "जाँच हो रहल बा…"
+
+#: src/overview.rs:459
+msgid "Checksum"
+msgstr "चेकसम"
+
+#: src/window.rs:977
+msgid "Choose a folder"
+msgstr "फोल्डर चुनीं"
+
+#: src/window.rs:1421
+msgid "Close"
+msgstr "बंद करीं"
+
+#: src/balance_ui.rs:197
+msgid "Compacts underused chunks and returns their space to “unallocated”. This is not routine maintenance: it is useful when unallocated space is low."
+msgstr "कम इस्तेमाल भइल टुकड़न के एक साथ करके ओकनी के जगह “बिना बाँटल” में लवटावेला। ई रोज के देखभाल ना ह: जब बिना बाँटल जगह कम होखे तब काम के बा।"
+
+#: src/ops.rs:313
+msgid "Completed"
+msgstr "पूरा भइल"
+
+#: src/scrub_ui.rs:72
+msgid "Completed with errors"
+msgstr "गड़बड़ी के साथे पूरा भइल"
+
+#: src/ops.rs:312
+msgid "Completed with warnings"
+msgstr "चेतावनी के साथे पूरा भइल"
+
+#: src/scrub_ui.rs:74
+msgid "Completed without an error summary"
+msgstr "गड़बड़ी के सारांश बिना पूरा भइल"
+
+#: src/scrub_ui.rs:71
+msgid "Completed without errors"
+msgstr "बिना गड़बड़ी पूरा भइल"
+
+#: src/balance_ui.rs:118
+msgid "Completed{freed}"
+msgstr "पूरा भइल{freed}"
+
+#: src/storage_ui.rs:98 src/window.rs:994
+msgid "Compression"
+msgstr "संकुचन"
+
+#: src/window.rs:1009
+msgid "Compression of “{path}”"
+msgstr "“{path}” के संकुचन"
+
+#: src/window.rs:1037
+msgid "Compression of “{path}”: {arg0}"
+msgstr "“{path}” के संकुचन: {arg0}"
+
+#: src/balance_ui.rs:258
+msgid "Continues even if you close the window"
+msgstr "खिड़की बंद कइलो पर चलत रहेला"
+
+#: src/window.rs:1256
+msgid "Could not cancel balance: {e}"
+msgstr "संतुलन रद्द ना हो पाइल: {e}"
+
+#: src/window.rs:1035
+msgid "Could not change compression of “{path}”: {e}"
+msgstr "“{path}” के संकुचन ना बदल पाइल: {e}"
+
+#: src/window.rs:1130
+msgid "Could not change {timer}: {e}"
+msgstr "{timer} ना बदल पाइल: {e}"
+
+#: src/session.rs:352
+msgid "Could not open the administrator session (code {c})"
+msgstr "प्रशासक सत्र ना खुल पाइल (कोड {c})"
+
+#: src/window.rs:1177
+msgid "Could not pause balance: {e}"
+msgstr "संतुलन रोकल ना जा सकल: {e}"
+
+#: src/window.rs:1100
+msgid "Could not query systemd"
+msgstr "systemd से पूछल ना जा सकल"
+
+#: src/overview.rs:248
+msgid "Could not read"
+msgstr "पढ़ाइल ना"
+
+#: src/balance_ui.rs:123
+msgid "Could not read the btrfs result."
+msgstr "btrfs के नतीजा ना पढ़ाइल।"
+
+#: src/window.rs:1004
+msgid "Could not read the current setting ({e})."
+msgstr "अबके सेटिंग ना पढ़ाइल ({e})।"
+
+#: src/subvol_ui.rs:197
+msgid "Could not read the list"
+msgstr "सूची ना पढ़ाइल"
+
+#: src/window.rs:727
+msgid "Could not read the outcome. Check scrub status."
+msgstr "नतीजा ना पढ़ाइल। जाँच के स्थिति देखीं।"
+
+#: src/window.rs:901
+msgid "Could not reload the subvolume list: {e}"
+msgstr "सबवॉल्यूम के सूची फेर से लोड ना हो पाइल: {e}"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "रूप सहेज ना पाइल"
+
+#: src/i18n.rs:343
+msgid "Could not save language: {error}"
+msgstr "भाषा सहेज ना पाइल: {error}"
+
+#: src/session.rs:402
+msgid "Could not send the command to the administrator session: {e}"
+msgstr "प्रशासक सत्र के आदेश ना भेजाइल: {e}"
+
+#: src/window.rs:604
+msgid "Could not stop scrub: {e}"
+msgstr "जाँच रोकल ना जा सकल: {e}"
+
+#: src/window.rs:1038
+msgid "Could not verify compression of “{path}”: {e}"
+msgstr "“{path}” के संकुचन के जाँच ना हो पाइल: {e}"
+
+#: src/storage_ui.rs:174
+msgid "Could not verify quota status"
+msgstr "कोटा के स्थिति के जाँच ना हो पाइल"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "गहिरा"
+
+#: src/overview.rs:362
+msgid "Data"
+msgstr "डेटा"
+
+#: src/window.rs:1240
+msgid "Data already moved stays where it is; the remaining work will not be done. If it is running, the current chunk finishes before stopping."
+msgstr "ले जाइल डेटा जहाँ बा उहें रही; बाकी काम ना होई। अगर चल रहल बा, त रुके से पहिले अबके टुकड़ा पूरा होई।"
+
+#: src/overview.rs:363
+msgid "Data and metadata"
+msgstr "डेटा आ मेटाडेटा"
+
+#: src/window.rs:1202
+msgid "Data chunks to compact"
+msgstr "एक साथ करे वाला डेटा टुकड़ा"
+
+#: src/overview.rs:427
+msgid "Device no. {id}"
+msgstr "उपकरण नं. {id}"
+
+#: src/overview.rs:31
+msgid "Device no. {id} is missing"
+msgstr "उपकरण नं. {id} गायब बा"
+
+#: src/overview.rs:381
+msgid "Device sizes"
+msgstr "उपकरणन के आकार"
+
+#: src/overview.rs:394
+msgid "Devices"
+msgstr "उपकरण"
+
+#: src/window.rs:776
+msgid "Disable quotas?"
+msgstr "कोटा बंद करे के बा?"
+
+#: src/storage_ui.rs:85
+msgid "Disabled"
+msgstr "बंद"
+
+#: src/storage_ui.rs:58
+msgid "Disable…"
+msgstr "बंद करीं…"
+
+#: src/overview.rs:358
+msgid "Disk space distribution"
+msgstr "डिस्क के जगह के बँटवारा"
+
+#: src/ops.rs:215
+msgid "Dismiss"
+msgstr "हटाईं"
+
+#: src/routines.rs:126
+msgid "Distribution timer for {mount}"
+msgstr "{mount} खातिर डिस्ट्रीब्यूशन के टाइमर"
+
+#: src/window.rs:619
+msgid "Does not try to repair damaged data"
+msgstr "खराब डेटा सुधारे के कोसिस ना करेला"
+
+#: src/window.rs:1195
+msgid "Empty only"
+msgstr "खाली वाला"
+
+#: src/window.rs:765
+msgid "Enable quotas?"
+msgstr "कोटा चालू करे के बा?"
+
+#: src/storage_ui.rs:48
+msgid "Enabled"
+msgstr "चालू"
+
+#: src/storage_ui.rs:48
+msgid "Enabled (simple)"
+msgstr "चालू (सरल)"
+
+#: src/routines_ui.rs:27
+msgid "Enabled, but the timer is not running"
+msgstr "चालू बा, बाकिर टाइमर नइखे चलत"
+
+#: src/storage_ui.rs:87
+msgid "Enable…"
+msgstr "चालू करीं…"
+
+#: src/scrub_ui.rs:259
+msgid "Errors"
+msgstr "गड़बड़ी"
+
+#: src/overview.rs:417
+msgid "Errors per device"
+msgstr "हर उपकरण के गड़बड़ी"
+
+#: src/overview.rs:465
+msgid "Features"
+msgstr "खूबी"
+
+#: src/balance_ui.rs:254 src/balance_ui.rs:256
+msgid "Finishing the current chunk"
+msgstr "अबके टुकड़ा पूरा हो रहल बा"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "सिस्टम के हिसाब से"
+
+#: src/window.rs:1421
+msgid "General"
+msgstr "सामान्य"
+
+#: src/routines_ui.rs:43
+msgid "Has not run yet"
+msgstr "अबहीं ले ना चलल"
+
+#: src/window.rs:1203
+msgid "Higher: frees more space and takes longer"
+msgstr "ढेर: ढेर जगह खाली करेला आ ढेर समय लेला"
+
+#: src/overview.rs:51
+msgid "If Btrfs needs a new metadata chunk ({arg0} on disk) and there is no room, it will report “no space” even if there is space in data chunks. A balance (under “Maintenance”) can compact underused chunks and free space."
+msgstr "अगर Btrfs के नया मेटाडेटा टुकड़ा (डिस्क पर {arg0}) चाहीं आ जगह ना होखे, त डेटा टुकड़न में जगह रहलो पर “जगह नइखे” बताई। संतुलन (“देखभाल” में) कम इस्तेमाल भइल टुकड़न के एक साथ करके जगह खाली कर सकेला।"
+
+#: src/window.rs:1208
+msgid "Include metadata"
+msgstr "मेटाडेटा शामिल करीं"
+
+#: src/overview.rs:450
+msgid "Information"
+msgstr "जानकारी"
+
+#: src/window.rs:725
+msgid "Interrupted; can be resumed"
+msgstr "रुकावट आइल; फेर चलावल जा सकेला"
+
+#: src/window.rs:1006
+msgid "It currently has its own setting: {c}."
+msgstr "अबहीं एकर आपन सेटिंग बा: {c}।"
+
+#: src/window.rs:1005
+msgid "It currently uses the mount setting."
+msgstr "ई अबहीं माउंट के सेटिंग इस्तेमाल करेला।"
+
+#: src/window.rs:1421 src/window.rs:94
+msgid "Keyboard shortcuts"
+msgstr "कीबोर्ड शॉर्टकट"
+
+#: src/overview.rs:452
+msgid "Label"
+msgstr "लेबल"
+
+#: src/window.rs:93 src/window.rs:97
+msgid "Language"
+msgstr "भाषा"
+
+#: src/i18n.rs:340
+msgid "Language saved. Restart the application to apply it."
+msgstr "भाषा सहेजा गइल। लागू करे खातिर ऐप फेर से शुरू करीं।"
+
+#: src/scrub_ui.rs:290
+msgid "Last scrub completed"
+msgstr "आखिरी जाँच पूरा भइल"
+
+#: src/scrub_ui.rs:292
+msgid "Last scrub interrupted"
+msgstr "आखिरी जाँच में रुकावट आइल"
+
+#: src/scrub_ui.rs:291
+msgid "Last scrub stopped"
+msgstr "आखिरी जाँच रोक दिहल गइल"
+
+#: src/routines_ui.rs:41
+msgid "Last: {arg0}{result}"
+msgstr "आखिरी: {arg0}{result}"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "हलुक"
+
+#: src/window.rs:100
+msgid "Main menu"
+msgstr "मुख्य मेनू"
+
+#: src/window.rs:131
+msgid "Maintenance"
+msgstr "देखभाल"
+
+#: src/window.rs:228
+msgid "Maintenance requires administrator permissions"
+msgstr "देखभाल खातिर प्रशासक के इजाजत चाहीं"
+
+#: src/overview.rs:364
+msgid "Metadata"
+msgstr "मेटाडेटा"
+
+#: src/overview.rs:425
+msgid "Missing · {sub}"
+msgstr "गायब · {sub}"
+
+#: src/balance_ui.rs:218
+msgid "Monitor progress"
+msgstr "प्रगति पर निगरानी रखीं"
+
+#: src/balance_ui.rs:128 src/window.rs:1361 src/window.rs:712
+msgid "Monitoring stopped"
+msgstr "निगरानी रुक गइल"
+
+#: src/storage_ui.rs:102
+msgid "Mount option"
+msgstr "माउंट विकल्प"
+
+#: src/overview.rs:454
+msgid "Mount point"
+msgid_plural "Mount points"
+msgstr[0] "माउंट पॉइंट"
+msgstr[1] "माउंट पॉइंट"
+
+#: src/window.rs:987
+msgid "Mount setting"
+msgstr "माउंट के सेटिंग"
+
+#: src/overview.rs:330
+msgid "Needs attention"
+msgstr "ध्यान देवे के जरूरत बा"
+
+#: src/routines_ui.rs:26
+msgid "Next: {arg0}"
+msgstr "अगिला: {arg0}"
+
+#: src/session.rs:460
+msgid "No administrator session"
+msgstr "कवनो प्रशासक सत्र नइखे"
+
+#: src/balance_ui.rs:272
+msgid "No balance running"
+msgstr "कवनो संतुलन नइखे चलत"
+
+#: src/balance_ui.rs:86
+msgid "No balance to cancel"
+msgstr "रद्द करे खातिर कवनो संतुलन नइखे"
+
+#: src/storage_ui.rs:105
+msgid "No compression (mount “compress” option)"
+msgstr "संकुचन नइखे (माउंट के “compress” विकल्प)"
+
+#: src/overview.rs:423
+msgid "No data"
+msgstr "कवनो डेटा नइखे"
+
+#: src/overview.rs:265 src/scrub_ui.rs:38
+msgid "No errors"
+msgstr "कवनो गड़बड़ी नइखे"
+
+#: src/overview.rs:452
+msgid "No label"
+msgstr "कवनो लेबल नइखे"
+
+#: src/balance_ui.rs:116 src/balance_ui.rs:133 src/balance_ui.rs:142
+#: src/window.rs:727
+msgid "No longer running"
+msgstr "अब नइखे चलत"
+
+#: src/routines_ui.rs:137
+msgid "No maintenance timers"
+msgstr "देखभाल के कवनो टाइमर नइखे"
+
+#: src/window.rs:141
+msgid "No mounted Btrfs filesystems"
+msgstr "कवनो माउंट कइल Btrfs फाइल सिस्टम नइखे"
+
+#: src/balance_ui.rs:85
+msgid "No paused balance to resume"
+msgstr "फेर चलावे खातिर कवनो रुकल संतुलन नइखे"
+
+#: src/overview.rs:462
+msgid "Node and sector size"
+msgstr "नोड आ सेक्टर के आकार"
+
+#: src/window.rs:987
+msgid "None"
+msgstr "कवनो ना"
+
+#: src/session.rs:351
+msgid "Not authorized"
+msgstr "अधिकार नइखे"
+
+#: src/storage_ui.rs:99
+msgid "Only affects future writes; existing data is unchanged."
+msgstr "खाली आगे के लिखाई पर असर करेला; मौजूदा डेटा ना बदलेला।"
+
+#: src/overview.rs:343
+msgid "Operation in progress"
+msgstr "काम चल रहल बा"
+
+#: src/balance_ui.rs:219
+msgid "Pause"
+msgstr "रोकीं"
+
+#: src/balance_ui.rs:136
+msgid "Pause not confirmed"
+msgstr "रुकला के पुष्टि ना भइल"
+
+#: src/balance_ui.rs:115 src/balance_ui.rs:127
+msgid "Paused; can be resumed"
+msgstr "रुकल बा; फेर चलावल जा सकेला"
+
+#: src/balance_ui.rs:256
+msgid "Pausing…"
+msgstr "रोकल जा रहल बा…"
+
+#: src/routines.rs:157 src/routines.rs:180
+msgid "Periodic balance"
+msgstr "नियमित संतुलन"
+
+#: src/routines.rs:125 src/routines.rs:157 src/routines.rs:180
+msgid "Periodic scrub"
+msgstr "नियमित जाँच"
+
+#: src/scrub_ui.rs:283
+msgid "Press refresh to check"
+msgstr "देखे खातिर ताजा करीं दबाईं"
+
+#: src/balance_ui.rs:262
+msgid "Press “Monitor progress” to see how much remains"
+msgstr "कतना बाकी बा देखे खातिर “प्रगति पर निगरानी रखीं” दबाईं"
+
+#: src/window.rs:1373
+msgid "Previous balance of “{title}”: {message}"
+msgstr "“{title}” के पिछला संतुलन: {message}"
+
+#: src/storage_ui.rs:127
+msgid "Quota group {l}/{id}"
+msgstr "कोटा समूह {l}/{id}"
+
+#: src/storage_ui.rs:42
+msgid "Quotas"
+msgstr "कोटा"
+
+#: src/overview.rs:44
+msgid "Quotas are out of date"
+msgstr "कोटा पुरान हो गइल बा"
+
+#: src/storage_ui.rs:171 src/window.rs:800
+msgid "Quotas disabled"
+msgstr "कोटा बंद हो गइल"
+
+#: src/storage_ui.rs:170 src/window.rs:800
+msgid "Quotas enabled"
+msgstr "कोटा चालू हो गइल"
+
+#: src/subvol_ui.rs:196
+msgid "Reading the list…"
+msgstr "सूची पढ़ल जा रहल बा…"
+
+#: src/scrub_ui.rs:208
+msgid "Reads all data and metadata and verifies their checksums. With redundant copies (DUP, RAID1…), it repairs damaged data."
+msgstr "सगरी डेटा आ मेटाडेटा पढ़ के ओकर चेकसम जाँचेला। अगर अतिरिक्त कॉपी (DUP, RAID1…) होखे, त खराब डेटा सुधारेला।"
+
+#: src/window.rs:1421
+msgid "Refresh"
+msgstr "ताजा करीं"
+
+#: src/subvol_ui.rs:95
+msgid "Reload the list"
+msgstr "सूची फेर से लोड करीं"
+
+#: src/overview.rs:77
+msgid "Removing a device"
+msgstr "उपकरण हटावल जा रहल बा"
+
+#: src/overview.rs:78
+msgid "Replacing a device"
+msgstr "उपकरण बदलल जा रहल बा"
+
+#: src/routines_ui.rs:83
+msgid "Reported by {arg0}. Check scrub status under “Maintenance” for details."
+msgstr "{arg0} बतवलस। विस्तार खातिर “देखभाल” में जाँच के स्थिति देखीं।"
+
+#: src/storage_ui.rs:57
+msgid "Rescan"
+msgstr "फेर से स्कैन करीं"
+
+#: src/window.rs:783
+msgid "Rescanning quotas in the background"
+msgstr "पृष्ठभूमि में कोटा फेर से स्कैन हो रहल बा"
+
+#: src/overview.rs:79
+msgid "Resizing"
+msgstr "आकार बदलल जा रहल बा"
+
+#: src/balance_ui.rs:220 src/scrub_ui.rs:224
+msgid "Resume"
+msgstr "फेर चलाईं"
+
+#: src/scrub_ui.rs:286
+msgid "Resumed on {when}"
+msgstr "{when} के फेर चलल"
+
+#: src/subvol_ui.rs:197
+msgid "Retry"
+msgstr "फेर कोसिस करीं"
+
+#: src/routines_ui.rs:96
+msgid "Routines"
+msgstr "काम"
+
+#: src/scrub_ui.rs:207
+msgid "Scrub"
+msgstr "जाँच"
+
+#: src/window.rs:686
+msgid "Scrub of “{title}”"
+msgstr "“{title}” के जाँच"
+
+#: src/scrub_ui.rs:289 src/window.rs:457
+msgid "Scrub running"
+msgstr "जाँच चल रहल बा"
+
+#: src/subvol_ui.rs:101
+msgid "Show"
+msgstr "देखाईं"
+
+#: src/window.rs:216
+msgid "Simulated data: read-only"
+msgstr "नकली डेटा: खाली पढ़े खातिर"
+
+#: src/subvol_ui.rs:244
+msgid "Snapshots without a source"
+msgstr "बिना स्रोत वाला स्नैपशॉट"
+
+#: src/overview.rs:353
+msgid "Space"
+msgstr "जगह"
+
+#: src/window.rs:1218
+msgid "Start a balance on “{arg0}”?"
+msgstr "“{arg0}” पर संतुलन शुरू करे के बा?"
+
+#: src/window.rs:627
+msgid "Start a scrub on “{arg0}”?"
+msgstr "“{arg0}” पर जाँच शुरू करे के बा?"
+
+#: src/scrub_ui.rs:286
+msgid "Started on {when}"
+msgstr "{when} के शुरू भइल"
+
+#: src/balance_ui.rs:217 src/scrub_ui.rs:222
+msgid "Start…"
+msgstr "शुरू करीं…"
+
+#: src/window.rs:130 src/window.rs:153
+msgid "Status"
+msgstr "स्थिति"
+
+#: src/scrub_ui.rs:223
+msgid "Stop"
+msgstr "रोकीं"
+
+#: src/window.rs:724
+msgid "Stopped; can be resumed"
+msgstr "रुकल बा; फेर चलावल जा सकेला"
+
+#: src/window.rs:777
+msgid "Subvolume sizes are no longer tracked and limits that depend on quotas, such as Snapper space limits (SPACE_LIMIT), are lost."
+msgstr "सबवॉल्यूम के आकार के हिसाब अब ना रखल जाई आ कोटा पर टिकल सीमा, जइसे Snapper के जगह के सीमा (SPACE_LIMIT), खतम हो जाई।"
+
+#: src/subvol_ui.rs:100
+msgid "Subvolumes"
+msgstr "सबवॉल्यूम"
+
+#: src/balance_ui.rs:138
+msgid "Successful completion not confirmed"
+msgstr "सफल पूरा होखे के पुष्टि ना भइल"
+
+#: src/overview.rs:365
+msgid "System"
+msgstr "सिस्टम"
+
+#: src/i18n.rs:365
+msgid "System language"
+msgstr "सिस्टम के भाषा"
+
+#: src/session.rs:274
+msgid "The administrator session has closed"
+msgstr "प्रशासक सत्र बंद हो गइल बा"
+
+#: src/window.rs:938
+msgid "The administrator session has closed: “Maintenance” is locked again"
+msgstr "प्रशासक सत्र बंद हो गइल: “देखभाल” फेर से ताला बंद बा"
+
+#: src/session.rs:271
+msgid "The app is read-only with simulated data (BTRFS_GTK_ROOT)"
+msgstr "ऐप नकली डेटा के साथे खाली पढ़े खातिर बा (BTRFS_GTK_ROOT)"
+
+#: src/window.rs:1362
+msgid "The balance continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "संतुलन कर्नेल में चल रहल बा। फेर से निगरानी खातिर “देखभाल” के ताला खोलीं।"
+
+#: src/routines_ui.rs:138
+msgid "The distribution does not provide any for Btrfs; the btrfsmaintenance package adds them. If you create a timer whose service runs btrfs scrub or btrfs balance on this filesystem, it will appear here."
+msgstr "डिस्ट्रीब्यूशन Btrfs खातिर कवनो टाइमर ना देला; btrfsmaintenance पैकेज ओकनी के जोड़ेला। अगर रउआ अइसन टाइमर बनाईं जेकर सेवा एह फाइल सिस्टम पर btrfs scrub भा btrfs balance चलावे, त ऊ इहाँ लउकी।"
+
+#: src/overview.rs:32
+msgid "The kernel cannot find it. Depending on the profile, the filesystem may continue operating in degraded mode or may not allow writes."
+msgstr "कर्नेल के ई ना मिलत बा। प्रोफाइल के हिसाब से फाइल सिस्टम कमजोर हालत में चलत रह सकेला भा लिखे के इजाजत ना दे सकेला।"
+
+#: src/overview.rs:344
+msgid "The kernel performs this operation; it continues even if you close the window."
+msgstr "ई काम कर्नेल करेला; खिड़की बंद कइलो पर चलत रहेला।"
+
+#: src/routines_ui.rs:86
+msgid "The last run of “{arg0}” failed"
+msgstr "“{arg0}” पिछला बेर फेल भइल"
+
+#: src/routines_ui.rs:82
+msgid "The last scheduled scrub found uncorrectable errors"
+msgstr "पिछला तय जाँच में ना सुधरे वाला गड़बड़ी मिलल"
+
+#: src/overview.rs:27
+msgid "The last scrub found errors"
+msgstr "पिछला जाँच में गड़बड़ी मिलल"
+
+#: src/session.rs:310
+msgid "The operation is no longer running"
+msgstr "काम अब नइखे चलत"
+
+#: src/balance_ui.rs:123
+msgid "The outcome is unknown"
+msgstr "नतीजा के पता नइखे"
+
+#: src/balance_ui.rs:143
+msgid "The outcome is unknown: btrfs only reports it to the process that started it{freed}."
+msgstr "नतीजा के पता नइखे: btrfs ई खाली शुरू करे वाला प्रोसेस के बतावेला{freed}।"
+
+#: src/window.rs:713
+msgid "The scrub continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "जाँच कर्नेल में चल रहल बा। फेर से निगरानी खातिर “देखभाल” के ताला खोलीं।"
+
+#: src/window.rs:737
+msgid "The scrub is no longer running; check its status"
+msgstr "जाँच अब नइखे चलत; एकर स्थिति देखीं"
+
+#: src/subvol_ui.rs:244
+msgid "The subvolume they were created from no longer exists"
+msgstr "जवना सबवॉल्यूम से ई बनल रहलें, ऊ अब नइखे"
+
+#: src/storage_ui.rs:81
+msgid "This kernel does not expose it in /sys, or it could not be read."
+msgstr "ई कर्नेल एकरा के /sys में ना देला, भा ई ना पढ़ाइल।"
+
+#: src/storage_ui.rs:86
+msgid "Track the space used by each subvolume and snapshot, at a performance cost."
+msgstr "रफ्तार के कीमत पर हर सबवॉल्यूम आ स्नैपशॉट के इस्तेमाल कइल जगह के हिसाब रखेला।"
+
+#: src/overview.rs:372
+msgid "Unallocated"
+msgstr "बिना बाँटल"
+
+#: src/overview.rs:50
+msgid "Unallocated space is low ({arg0})"
+msgstr "बिना बाँटल जगह कम बा ({arg0})"
+
+#: src/subvol.rs:124
+msgid "Unexpected response from btrfs subvolume list"
+msgstr "btrfs subvolume list से अनचाहा जवाब"
+
+#: src/session.rs:440
+msgid "Unexpected response from the administrator session"
+msgstr "प्रशासक सत्र से अनचाहा जवाब"
+
+#: src/overview.rs:399
+msgid "Unknown size"
+msgstr "अनजान आकार"
+
+#: src/storage_ui.rs:128
+msgid "Unknown sizes"
+msgstr "अनजान आकार"
+
+#: src/balance_ui.rs:129 src/scrub_ui.rs:283
+msgid "Unknown status"
+msgstr "अनजान स्थिति"
+
+#: src/overview.rs:375
+msgid "Unknown: a device size, chunk type or occupied space is missing"
+msgstr "अनजान: उपकरण के आकार, टुकड़ा के प्रकार भा घेरल जगह उपलब्ध नइखे"
+
+#: src/window.rs:221
+msgid "Unlock"
+msgstr "ताला खोलीं"
+
+#: src/window.rs:229
+msgid "Unlocking asks for your password once. It applies to this entire tab while the app is open."
+msgstr "ताला खोले पर रउआ पासवर्ड एके बेर पूछल जाला। ऐप खुलल रहे तक ई एह पूरा टैब पर लागू रहेला।"
+
+#: src/scrub_ui.rs:294
+msgid "Unrecognized status"
+msgstr "ना पहचानल स्थिति"
+
+#: src/window.rs:1196
+msgid "Used < 10%"
+msgstr "इस्तेमाल < 10%"
+
+#: src/window.rs:1197
+msgid "Used < 25%"
+msgstr "इस्तेमाल < 25%"
+
+#: src/window.rs:1198
+msgid "Used < 50%"
+msgstr "इस्तेमाल < 50%"
+
+#: src/window.rs:1209
+msgid "Usually unnecessary"
+msgstr "आमतौर पर जरूरी ना"
+
+#: src/storage_ui.rs:112
+msgid "View or change its own compression (btrfs property)"
+msgstr "एकर आपन संकुचन देखीं भा बदलीं (btrfs property)"
+
+#: src/ops.rs:201
+msgid "Waiting for authorization…"
+msgstr "अधिकार के इंतजार…"
+
+#: src/ops.rs:212
+msgid "Warnings"
+msgstr "चेतावनी"
+
+#: src/ops.rs:403
+msgid "Warnings ({arg0})"
+msgstr "चेतावनी ({arg0})"
+
+#: src/window.rs:142
+msgid "When you mount one, it will appear here."
+msgstr "जब रउआ कवनो माउंट करब, त ऊ इहाँ लउकी।"
+
+#: src/storage_ui.rs:80
+msgid "Whether quotas are enabled is unknown"
+msgstr "पता नइखे कि कोटा चालू बा कि ना"
+
+#: src/window.rs:217
+msgid "With BTRFS_GTK_ROOT, the app displays data from that path, not the live system: it does not ask for a password or change anything."
+msgstr "BTRFS_GTK_ROOT के साथे ऐप चलत सिस्टम के ना, ओह पाथ के डेटा देखावेला: ना पासवर्ड माँगेला, ना कुछ बदलेला।"
+
+#: src/window.rs:1012
+msgid "_Apply"
+msgstr "_लागू करीं"
+
+#: src/window.rs:1012 src/window.rs:1221 src/window.rs:630 src/window.rs:790
+msgid "_Cancel"
+msgstr "_रद्द करीं"
+
+#: src/window.rs:1242
+msgid "_Cancel balance"
+msgstr "_संतुलन रद्द करीं"
+
+#: src/window.rs:1242
+msgid "_Continue"
+msgstr "_जारी रखीं"
+
+#: src/window.rs:778
+msgid "_Disable"
+msgstr "_बंद करीं"
+
+#: src/window.rs:767
+msgid "_Enable"
+msgstr "_चालू करीं"
+
+#: src/window.rs:1221 src/window.rs:630
+msgid "_Start"
+msgstr "_शुरू करीं"
+
+#: src/main.rs:24
+msgid "btrfs Volumes"
+msgstr "btrfs वॉल्यूम"
+
+#: src/scrub_ui.rs:37
+msgid "btrfs did not report an error summary"
+msgstr "btrfs गड़बड़ी के सारांश ना बतवलस"
+
+#: src/scrub_ui.rs:75
+msgid "btrfs did not report an error summary: it is unknown whether errors were found. Check scrub status."
+msgstr "btrfs गड़बड़ी के सारांश ना बतवलस: पता नइखे कि गड़बड़ी मिलल कि ना। जाँच के स्थिति देखीं।"
+
+#: src/storage_ui.rs:202
+msgid "btrfs did not report the resulting compression"
+msgstr "btrfs आखिरी संकुचन ना बतवलस"
+
+#: src/balance_ui.rs:139
+msgid "btrfs did not return its result{freed}."
+msgstr "btrfs आपन नतीजा ना लवटवलस{freed}।"
+
+#: src/balance_ui.rs:136
+msgid "btrfs does not show it as paused."
+msgstr "btrfs एकरा के रुकल ना देखावत बा।"
+
+#: src/storage_ui.rs:149
+msgid "btrfs exited with code {arg0}"
+msgstr "btrfs कोड {arg0} के साथे खतम भइल"
+
+#: src/session.rs:438
+msgid "btrfs exited with code {code}"
+msgstr "btrfs कोड {code} के साथे खतम भइल"
+
+#: src/balance_ui.rs:121
+msgid "btrfs exited with code {c}."
+msgstr "btrfs कोड {c} के साथे खतम भइल।"
+
+#: src/storage_ui.rs:172
+msgid "btrfs reported no error, but quotas are still disabled"
+msgstr "btrfs कवनो गड़बड़ी ना बतवलस, बाकिर कोटा अबहिंओ बंद बा"
+
+#: src/storage_ui.rs:173
+msgid "btrfs reported no error, but quotas are still enabled"
+msgstr "btrfs कवनो गड़बड़ी ना बतवलस, बाकिर कोटा अबहिंओ चालू बा"
+
+#: src/storage_ui.rs:209
+msgid "btrfs reported no error, but the path still uses the mount compression setting"
+msgstr "btrfs कवनो गड़बड़ी ना बतवलस, बाकिर पाथ अबहिंओ माउंट के संकुचन सेटिंग इस्तेमाल करत बा"
+
+#: src/storage_ui.rs:210
+msgid "btrfs reported no error, but the resulting compression is “{v}”"
+msgstr "btrfs कवनो गड़बड़ी ना बतवलस, बाकिर आखिरी संकुचन “{v}” बा"
+
+#: src/balance_ui.rs:129
+msgid "btrfs returned an unrecognized response."
+msgstr "btrfs ना पहचानल जवाब दिहलस।"
+
+#: src/balance_ui.rs:116
+msgid "btrfs says it was paused, but it does not appear paused."
+msgstr "btrfs कहत बा कि रुक गइल, बाकिर अइसन ना लागत बा।"
+
+#: src/balance_ui.rs:128
+msgid "btrfs still reports that it is running."
+msgstr "btrfs अबहिंओ बतावत बा कि ई चल रहल बा।"
+
+#: src/routines.rs:145
+msgid "btrfsmaintenance, for all filesystems it configures"
+msgstr "btrfsmaintenance, ओकर विन्यस्त सगरी फाइल सिस्टम खातिर"
+
+#: src/scrub.rs:215
+msgid "checksum"
+msgstr "चेकसम"
+
+#: src/overview.rs:271
+msgid "corruption (checksum)"
+msgstr "खराबी (चेकसम)"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression"
+msgstr "आखिरी संकुचन ना पढ़ाइल"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression ({err})"
+msgstr "आखिरी संकुचन ना पढ़ाइल ({err})"
+
+#: src/routines.rs:191
+msgid "daily"
+msgstr "रोज"
+
+#: src/subvol_ui.rs:62
+msgid "default"
+msgstr "डिफॉल्ट"
+
+#: src/routines.rs:194
+msgid "disabled in its configuration"
+msgstr "अपना विन्यास में बंद"
+
+#: src/overview.rs:270
+msgid "flush"
+msgstr "फ्लश"
+
+#: src/overview.rs:272
+msgid "generation"
+msgstr "पीढ़ी"
+
+#: src/routines.rs:193
+msgid "monthly"
+msgstr "महीनावार"
+
+#: src/session.rs:341
+msgid "no input"
+msgstr "कवनो इनपुट नइखे"
+
+#: src/session.rs:342
+msgid "no output"
+msgstr "कवनो आउटपुट नइखे"
+
+#: src/overview.rs:269 src/scrub.rs:216
+msgid "read"
+msgstr "पढ़ाई"
+
+#: src/subvol_ui.rs:65
+msgid "read-only"
+msgstr "खाली पढ़े खातिर"
+
+#: src/subvol_ui.rs:71
+msgid "snapshot of {arg0}"
+msgstr "{arg0} के स्नैपशॉट"
+
+#: src/scrub.rs:218
+msgid "superblock"
+msgstr "सुपरब्लॉक"
+
+#: src/routines_ui.rs:97
+msgid "systemd timers running btrfs scrub or btrfs balance on this filesystem: distribution timers and any you add."
+msgstr "एह फाइल सिस्टम पर btrfs scrub भा btrfs balance चलावे वाला systemd टाइमर: डिस्ट्रीब्यूशन के आ रउआ जोड़ल।"
+
+#: src/scrub.rs:219
+msgid "total"
+msgstr "कुल"
+
+#: src/storage_ui.rs:186
+msgid "unrecognized btrfs response: “{arg0}”"
+msgstr "btrfs के ना पहचानल जवाब: “{arg0}”"
+
+#: src/storage_ui.rs:185
+msgid "unrecognized btrfs response: “{line}”"
+msgstr "btrfs के ना पहचानल जवाब: “{line}”"
+
+#: src/storage_ui.rs:193
+msgid "unrecognized compression: “{v}”"
+msgstr "ना पहचानल संकुचन: “{v}”"
+
+#: src/scrub.rs:217
+msgid "verification"
+msgstr "सत्यापन"
+
+#: src/routines.rs:192
+msgid "weekly"
+msgstr "हफ्तावार"
+
+#: src/overview.rs:268
+msgid "write"
+msgstr "लिखाई"
+
+#: src/storage_ui.rs:17
+msgid "{alg}, level {level}"
+msgstr "{alg}, स्तर {level}"
+
+#: src/overview.rs:205
+msgid "{arg0} allocated; used space is unknown"
+msgstr "{arg0} बाँटल; इस्तेमाल भइल जगह के पता नइखे"
+
+#: src/routines_ui.rs:87
+msgid "{arg0} ended with “{res}” (code {code}). See the system log (journalctl -u {arg1}) for details."
+msgstr "{arg0} “{res}” के साथे खतम भइल (कोड {code})। विस्तार खातिर सिस्टम लॉग (journalctl -u {arg1}) देखीं।"
+
+#: src/storage_ui.rs:160
+msgid "{arg0} exclusive"
+msgstr "{arg0} खास"
+
+#: src/overview.rs:374
+msgid "{arg0} free for new chunks of any type"
+msgstr "कवनो प्रकार के नया टुकड़न खातिर {arg0} खाली"
+
+#: src/scrub_ui.rs:331
+msgid "{arg0} of {arg1}"
+msgstr "{arg1} में से {arg0}"
+
+#: src/storage_ui.rs:49
+msgid "{arg0} quota groups"
+msgstr "{arg0} कोटा समूह"
+
+#: src/storage_ui.rs:159
+msgid "{arg0} referenced"
+msgstr "{arg0} संदर्भित"
+
+#: src/storage_ui.rs:158
+msgid "{arg0} referenced, {arg1} exclusive"
+msgstr "{arg0} संदर्भित, {arg1} खास"
+
+#: src/overview.rs:203
+msgid "{arg0} used of {arg1} allocated"
+msgstr "बाँटल {arg1} में से {arg0} इस्तेमाल भइल"
+
+#: src/overview.rs:204
+msgid "{arg0} used; allocated space is unknown"
+msgstr "{arg0} इस्तेमाल भइल; बाँटल जगह के पता नइखे"
+
+#: src/scrub_ui.rs:48
+msgid "{c} corrected"
+msgstr "{c} सुधारल गइल"
+
+#: src/balance_ui.rs:314
+msgid "{c} of about {e} chunks"
+msgstr "लगभग {e} में से {c} टुकड़ा"
+
+#: src/balance_ui.rs:320
+msgid "{l}% remaining"
+msgstr "{l}% बाकी"
+
+#: src/window.rs:1010
+msgid "{now} The change only affects future writes. “None” disables compression even if the mount enables it."
+msgstr "{now} ई बदलाव खाली आगे के लिखाई पर असर करेला। “कवनो ना” संकुचन बंद कर देला, चाहे माउंट ओकरा के चालू करे।"
+
+#: src/balance_ui.rs:317
+msgid "{n} considered"
+msgstr "{n} देखल गइल"
+
+#: src/overview.rs:38
+msgid "{n} disk error recorded"
+msgid_plural "{n} disk errors recorded"
+msgstr[0] "डिस्क के {n} गड़बड़ी दर्ज"
+msgstr[1] "डिस्क के {n} गड़बड़ी दर्ज"
+
+#: src/ops.rs:310
+msgid "{n} operations in progress"
+msgstr "{n} काम चल रहल बा"
+
+#: src/subvol_ui.rs:226
+msgid "{n} snapshot"
+msgid_plural "{n} snapshots"
+msgstr[0] "{n} स्नैपशॉट"
+msgstr[1] "{n} स्नैपशॉट"
+
+#: src/subvol_ui.rs:201
+msgid "{n} subvolume"
+msgid_plural "{n} subvolumes"
+msgstr[0] "{n} सबवॉल्यूम"
+msgstr[1] "{n} सबवॉल्यूम"
+
+#: src/scrub_ui.rs:289
+msgid "{started} · continues even if you close the window"
+msgstr "{started} · खिड़की बंद कइलो पर चलत रहेला"
+
+#: src/scrub_ui.rs:291 src/scrub_ui.rs:292
+msgid "{started}{lasted} · can be resumed"
+msgstr "{started}{lasted} · फेर चलावल जा सकेला"
+
+#: src/overview.rs:65
+msgid "{summary}. Btrfs corrected them using another copy; if they recur, the device may be failing."
+msgstr "{summary}। Btrfs दोसर कॉपी से एकनी के सुधार दिहलस; अगर फेर होखे, त उपकरण खराब हो रहल हो सकेला।"
+
+#: src/overview.rs:67
+msgid "{summary}. Btrfs does not indicate that they were corrected. Check scrub status under “Maintenance”; if they recur, the device may be failing."
+msgstr "{summary}। Btrfs ई ना बतावेला कि ई सुधरल। “देखभाल” में जाँच के स्थिति देखीं; अगर फेर होखे, त उपकरण खराब हो रहल हो सकेला।"
+
+#: src/overview.rs:63
+msgid "{summary}. Uncorrectable errors indicate damaged data without a good copy: recover those files from a backup."
+msgstr "{summary}। ना सुधरे वाला गड़बड़ी के मतलब बा खराब डेटा जेकर कवनो बढ़िया कॉपी नइखे: ऊ फाइल बैकअप से वापस लाईं।"
+
+#: src/scrub_ui.rs:334
+msgid "{t} remaining"
+msgstr "{t} बाकी"
+
+#: src/scrub_ui.rs:51
+msgid "{u} uncorrected"
+msgstr "{u} ना सुधरल"
+
+#: src/window.rs:1127
+msgid "“Maintenance” is locked"
+msgstr "“देखभाल” ताला बंद बा"
+
+#: src/i18n.rs:372
+msgctxt "language autonym"
+msgid "English"
+msgstr "भोजपुरी"
+
+# TODO: translate (English fallback)
+#: src/management.rs:152
+msgid "Add device"
+msgstr "Add device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:109
+msgid "Allow writing"
+msgstr "Allow writing"
+
+# TODO: translate (English fallback)
+#: src/management.rs:304
+msgid "Apply"
+msgstr "Apply"
+
+# TODO: translate (English fallback)
+#: src/management.rs:165
+msgid "Backups"
+msgstr "Backups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:119
+msgid "Change label"
+msgstr "Change label"
+
+# TODO: translate (English fallback)
+#: src/management.rs:141
+msgid "Clear stale quota groups"
+msgstr "Clear stale quota groups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:270
+msgid "Continue"
+msgstr "Continue"
+
+# TODO: translate (English fallback)
+#: src/management.rs:158
+msgid "Convert data profile"
+msgstr "Convert data profile"
+
+# TODO: translate (English fallback)
+#: src/management.rs:99
+msgid "Create read-only snapshot"
+msgstr "Create read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:94
+msgid "Create subvolume"
+msgstr "Create subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:131
+msgid "Create swap file"
+msgstr "Create swap file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:105
+msgid "Create writable snapshot"
+msgstr "Create writable snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:195
+msgid "Data on the new device may be lost. Check the device carefully."
+msgstr "Data on the new device may be lost. Check the device carefully."
+
+# TODO: translate (English fallback)
+#: src/management.rs:134
+msgid "Defragment folder"
+msgstr "Defragment folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:117
+msgid "Delete subvolume"
+msgstr "Delete subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:185
+msgid "Destination folder"
+msgstr "Destination folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:150
+msgid "Device ID"
+msgstr "Device ID"
+
+# TODO: translate (English fallback)
+#: src/management.rs:151
+msgid "Device IDs"
+msgstr "Device IDs"
+
+# TODO: translate (English fallback)
+#: src/management.rs:169
+msgid "Export snapshot"
+msgstr "Export snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:118
+msgid "Filesystem"
+msgstr "Filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:292
+msgid "Fill in the required fields and use absolute paths."
+msgstr "Fill in the required fields and use absolute paths."
+
+# TODO: translate (English fallback)
+#: src/management.rs:92
+msgid "Folder"
+msgstr "Folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:182
+msgid "Import snapshot"
+msgstr "Import snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:115
+msgid "Limit (10G, none)"
+msgstr "Limit (10G, none)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:145
+msgid "Limit scrub speed per device"
+msgstr "Limit scrub speed per device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:114
+msgid "Limit space"
+msgstr "Limit space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:108
+msgid "Make read-only"
+msgstr "Make read-only"
+
+# TODO: translate (English fallback)
+#: src/management.rs:37 src/window.rs:136
+msgid "Management"
+msgstr "Management"
+
+# TODO: translate (English fallback)
+#: src/management.rs:149
+msgid "New device (/dev/…)"
+msgstr "New device (/dev/…)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:91
+msgid "New path"
+msgstr "New path"
+
+# TODO: translate (English fallback)
+#: src/management.rs:172
+msgid "New stream file"
+msgstr "New stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:45
+msgid "No mount point"
+msgstr "No mount point"
+
+# TODO: translate (English fallback)
+#: src/management.rs:202
+msgid "Only import trusted streams. Untrusted streams can damage your files."
+msgstr "Only import trusted streams. Untrusted streams can damage your files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:346
+msgid "Operation failed"
+msgstr "Operation failed"
+
+# TODO: translate (English fallback)
+#: src/management.rs:175
+msgid "Parent for incremental export (optional)"
+msgstr "Parent for incremental export (optional)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:171
+msgid "Read-only snapshot"
+msgstr "Read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:138
+msgid "Recompress folder with Zstd"
+msgstr "Recompress folder with Zstd"
+
+# TODO: translate (English fallback)
+#: src/management.rs:200
+msgid "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+msgstr "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+
+# TODO: translate (English fallback)
+#: src/management.rs:153
+msgid "Remove device"
+msgstr "Remove device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:154
+msgid "Replace device"
+msgstr "Replace device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:164
+msgid "Reset error counters"
+msgstr "Reset error counters"
+
+# TODO: translate (English fallback)
+#: src/management.rs:124
+msgid "Resize filesystem"
+msgstr "Resize filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:110
+msgid "Set as default"
+msgstr "Set as default"
+
+# TODO: translate (English fallback)
+#: src/management.rs:120
+msgid "Shared and exclusive space"
+msgstr "Shared and exclusive space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:125
+msgid "Size (+10G, -2G, 1:max)"
+msgstr "Size (+10G, -2G, 1:max)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:132
+msgid "Size (2G)"
+msgstr "Size (2G)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:146
+msgid "Speed (50M, 0)"
+msgstr "Speed (50M, 0)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:90
+msgid "Subvolume"
+msgstr "Subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:95
+msgid "Subvolume properties"
+msgstr "Subvolume properties"
+
+# TODO: translate (English fallback)
+#: src/management.rs:127
+msgid "Sync pending writes"
+msgstr "Sync pending writes"
+
+# TODO: translate (English fallback)
+#: src/management.rs:204
+msgid "The export is private to root. A failed transfer may leave an incomplete file."
+msgstr "The export is private to root. A failed transfer may leave an incomplete file."
+
+# TODO: translate (English fallback)
+#: src/management.rs:206
+msgid "The recorded error counts will be lost."
+msgstr "The recorded error counts will be lost."
+
+# TODO: translate (English fallback)
+#: src/management.rs:194
+msgid "This changes future mounts and may affect startup."
+msgstr "This changes future mounts and may affect startup."
+
+# TODO: translate (English fallback)
+#: src/management.rs:197
+msgid "This may relocate data or reduce redundancy. Check your backup first."
+msgstr "This may relocate data or reduce redundancy. Check your backup first."
+
+# TODO: translate (English fallback)
+#: src/management.rs:193
+msgid "This permanently deletes the selected subvolume and its files."
+msgstr "This permanently deletes the selected subvolume and its files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:184
+msgid "Trusted stream file"
+msgstr "Trusted stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:220 src/management.rs:50
+msgid "Update the administrator helper before using these actions"
+msgstr "Update the administrator helper before using these actions"
+
+msgid "Check unmounted filesystem…"
+msgstr "बिना माउंट वाला फाइल सिस्टम जाँचीं…"
+
+msgid "Check unmounted filesystem"
+msgstr "बिना माउंट वाला फाइल सिस्टम जाँचीं"
+
+msgid "btrfs check --readonly reads the whole filesystem and reports any errors. It changes nothing. On large disks it can take a long time."
+msgstr "btrfs check --readonly पूरा फाइल सिस्टम पढ़ेला आ कवनो गड़बड़ी के जानकारी देला। ई कुछुओ ना बदलेला। बड़ डिस्क पर एह में बहुत समय लाग सकेला।"
+
+msgid "No unmounted Btrfs filesystems"
+msgstr "बिना माउंट वाला कवनो Btrfs फाइल सिस्टम नइखे"
+
+msgid "Check"
+msgstr "जाँचीं"
+
+msgid "No errors found"
+msgstr "कवनो गड़बड़ी ना मिलल"
+
+msgid "Errors found"
+msgstr "गड़बड़ी मिलल"
+
+msgid "Check cancelled"
+msgstr "जाँच रद्द हो गइल"
+
+msgid "A check is already running on this filesystem"
+msgstr "एह फाइल सिस्टम पर जाँच पहिलहीं से चल रहल बा"

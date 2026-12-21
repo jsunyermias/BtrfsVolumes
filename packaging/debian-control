@@ -1,0 +1,10 @@
+Package: btrfs-volumes
+Version: @VERSION@
+Architecture: @ARCH@
+Maintainer: jsunyermias <https://github.com/jsunyermias/BtrfsVolumes/issues>
+Depends: libgtk-4-1 (>= 4.14), libadwaita-1-0 (>= 1.5), btrfs-progs, bash, pkexec | policykit-1, systemd
+Section: admin
+Priority: optional
+Homepage: https://github.com/jsunyermias/BtrfsVolumes
+Description: Btrfs status and maintenance: scrub, balance, subvolumes and devices
+ A GNOME application; administrative operations go through a Polkit helper.

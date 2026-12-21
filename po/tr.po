@@ -1,0 +1,1624 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: btrfs-gtk 0.1.0\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/routines_ui.rs:33
+msgid " (completed successfully)"
+msgstr " (başarıyla tamamlandı)"
+
+#: src/routines.rs:150
+msgid " (configured in {path})"
+msgstr " ({path} içinde yapılandırıldı)"
+
+#: src/routines_ui.rs:36
+msgid " (failed with code {c})"
+msgstr " ({c} koduyla başarısız oldu)"
+
+#: src/storage_ui.rs:21
+msgid " (forced: tries to compress everything)"
+msgstr " (zorunlu: her şeyi sıkıştırmayı dener)"
+
+#: src/routines_ui.rs:35
+msgid " (found uncorrectable errors)"
+msgstr " (düzeltilemeyen hatalar bulundu)"
+
+#: src/routines_ui.rs:37
+msgid " (was interrupted)"
+msgstr " (yarıda kesildi)"
+
+#: src/routines.rs:150
+msgid " · Does not include this filesystem{arg0}"
+msgstr " · Bu dosya sistemini içermez{arg0}"
+
+#: src/storage_ui.rs:51
+msgid " · Out of date: rescan recommended"
+msgstr " · Güncel değil: yeniden tarama önerilir"
+
+#: src/overview.rs:403
+msgid " · This kernel requires administrator permissions to report errors"
+msgstr " · Bu çekirdek, hataları bildirmek için yönetici izni gerektiriyor"
+
+#: src/overview.rs:212
+msgid " · occupies {arg0} on disk"
+msgstr " · diskte {arg0} kaplıyor"
+
+#: src/scrub_ui.rs:287
+msgid " · took {d}"
+msgstr " · {d} sürdü"
+
+#: src/subvol_ui.rs:203
+msgid ". Enable quotas to see how much space each one uses"
+msgstr ". Her birinin ne kadar alan kullandığını görmek için kotaları etkinleştirin"
+
+#: src/subvol_ui.rs:206
+msgid ". The default is the filesystem root (ID 5)"
+msgstr ". Öntanımlı değer dosya sisteminin köküdür (ID 5)"
+
+#: src/balance_ui.rs:109
+msgid ": unallocated space has not changed"
+msgstr ": ayrılmamış alan değişmedi"
+
+#: src/balance_ui.rs:108
+msgid ": {arg0} more unallocated"
+msgstr ": ayrılmamış alan {arg0} arttı"
+
+#: src/window.rs:1022
+msgid "A compression change is already in progress on this filesystem"
+msgstr "Bu dosya sisteminde zaten bir sıkıştırma değişikliği sürüyor"
+
+#: src/storage_ui.rs:111
+msgid "A folder or file"
+msgstr "Bir klasör veya dosya"
+
+#: src/window.rs:841
+msgid "A quota change is already in progress on this filesystem"
+msgstr "Bu dosya sisteminde zaten bir kota değişikliği sürüyor"
+
+#: src/scrub_ui.rs:293
+msgid "A scrub has never been run"
+msgstr "Hiç denetim çalıştırılmadı"
+
+#: src/scrub_ui.rs:85
+msgid "A scrub is already running"
+msgstr "Zaten bir denetim çalışıyor"
+
+#: src/window.rs:95
+msgid "About btrfs Volumes"
+msgstr "btrfs Birimleri Hakkında"
+
+#: src/overview.rs:80
+msgid "Activating a swap file"
+msgstr "Bir takas dosyası etkinleştiriliyor"
+
+#: src/overview.rs:76
+msgid "Adding a device"
+msgstr "Bir aygıt ekleniyor"
+
+#: src/routines.rs:173
+msgid "Additional timer: {timer}"
+msgstr "Ek zamanlayıcı: {timer}"
+
+#: src/overview.rs:206
+msgid "Allocated and used space are unknown"
+msgstr "Ayrılmış ve kullanılan alan bilinmiyor"
+
+#: src/ops.rs:311
+msgid "An operation failed"
+msgstr "Bir işlem başarısız oldu"
+
+#: src/balance_ui.rs:270
+msgid "Another operation is in progress: {arg0}"
+msgstr "Başka bir işlem sürüyor: {arg0}"
+
+#: src/window.rs:92
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: src/session.rs:350
+msgid "Authentication cancelled"
+msgstr "Kimlik doğrulama iptal edildi"
+
+#: src/balance_ui.rs:196
+msgid "Balance"
+msgstr "Dengeleme"
+
+#: src/balance_ui.rs:120
+msgid "Balance failed"
+msgstr "Dengeleme başarısız oldu"
+
+#: src/balance_ui.rs:63
+msgid "Balance is no longer being monitored"
+msgstr "Dengeleme artık izlenmiyor"
+
+#: src/window.rs:1321
+msgid "Balance of “{title}”"
+msgstr "“{title}” dengelemesi"
+
+#: src/balance_ui.rs:265 src/overview.rs:75
+msgid "Balance paused"
+msgstr "Dengeleme duraklatıldı"
+
+#: src/balance_ui.rs:258 src/balance_ui.rs:260 src/balance_ui.rs:262
+#: src/overview.rs:74
+msgid "Balance running"
+msgstr "Dengeleme çalışıyor"
+
+#: src/overview.rs:39
+msgid "Btrfs counts these since the filesystem was created or the counters were reset. See the error types in the device section below."
+msgstr "Btrfs bunları dosya sistemi oluşturulduğundan veya sayaçlar sıfırlandığından beri sayar. Hata türleri için aşağıdaki aygıt bölümüne bakın."
+
+#: src/window.rs:1413
+msgid "Btrfs status and maintenance"
+msgstr "Btrfs durumu ve bakımı"
+
+#: src/window.rs:1219
+msgid "Btrfs will move the contents of underused chunks into other chunks and return their space to “unallocated”. It involves intensive disk access and may take a while. The kernel performs it: it continues even if you close the window, and can be paused or cancelled."
+msgstr "Btrfs, az kullanılan öbeklerin içeriğini başka öbeklere taşır ve alanlarını “ayrılmamış” alana geri verir. Diski yoğun kullanır ve zaman alabilir. İşlemi çekirdek yürütür: pencereyi kapatsanız da sürer; duraklatılabilir veya iptal edilebilir."
+
+#: src/window.rs:628
+msgid "Btrfs will read all data and metadata on the devices. This may take hours and involves intensive disk access. The kernel performs it: it continues even if you close the window, and can be stopped and resumed."
+msgstr "Btrfs, aygıtlardaki tüm verileri ve üst verileri okuyacak. Bu saatler sürebilir ve diski yoğun kullanır. İşlemi çekirdek yürütür: pencereyi kapatsanız da sürer; durdurulup sürdürülebilir."
+
+#: src/window.rs:766
+msgid "Btrfs will track the space used by every subvolume and snapshot. This has a performance cost, especially with many snapshots. Snapper uses quotas if QGROUP is configured."
+msgstr "Btrfs, her alt birimin ve anlık görüntünün kullandığı alanı izleyecek. Bunun, özellikle çok sayıda anlık görüntü varken başarıma bir maliyeti vardır. QGROUP yapılandırılmışsa Snapper kotaları kullanır."
+
+#: src/overview.rs:418
+msgid "By Btrfs device number, as in “btrfs device stats”."
+msgstr "“btrfs device stats” çıktısındaki gibi Btrfs aygıt numarasına göre."
+
+#: src/balance_ui.rs:265
+msgid "Can be resumed or cancelled"
+msgstr "Sürdürülebilir veya iptal edilebilir"
+
+#: src/balance_ui.rs:221
+msgid "Cancel"
+msgstr "Vazgeç"
+
+#: src/window.rs:1239
+msgid "Cancel balance?"
+msgstr "Dengeleme iptal edilsin mi?"
+
+#: src/balance_ui.rs:134
+msgid "Cancellation requested, but btrfs did not report the outcome{freed}."
+msgstr "İptal istendi, ancak btrfs sonucu bildirmedi{freed}."
+
+#: src/balance_ui.rs:117 src/balance_ui.rs:131
+msgid "Cancelled"
+msgstr "İptal Edildi"
+
+#: src/balance_ui.rs:254
+msgid "Cancelling…"
+msgstr "İptal ediliyor…"
+
+#: src/scrub_ui.rs:87
+msgid "Cannot scrub while a device is being replaced"
+msgstr "Bir aygıt değiştirilirken denetim yapılamaz"
+
+#: src/balance_ui.rs:84
+msgid "Cannot start a balance: {arg0}"
+msgstr "Dengeleme başlatılamıyor: {arg0}"
+
+#: src/balance_ui.rs:269
+msgid "Cannot start now"
+msgstr "Şu anda başlatılamıyor"
+
+#: src/window.rs:618
+msgid "Check only"
+msgstr "Yalnızca denetle"
+
+#: src/scrub_ui.rs:221
+msgid "Check scrub status"
+msgstr "Denetim durumuna bak"
+
+#: src/scrub_ui.rs:217
+msgid "Check status"
+msgstr "Duruma bak"
+
+#: src/balance_ui.rs:260 src/balance_ui.rs:266 src/routines_ui.rs:111
+#: src/scrub_ui.rs:282
+msgid "Checking…"
+msgstr "Denetleniyor…"
+
+#: src/overview.rs:459
+msgid "Checksum"
+msgstr "Sağlama toplamı"
+
+#: src/window.rs:977
+msgid "Choose a folder"
+msgstr "Klasör Seç"
+
+#: src/window.rs:1421
+msgid "Close"
+msgstr "Kapat"
+
+#: src/balance_ui.rs:197
+msgid "Compacts underused chunks and returns their space to “unallocated”. This is not routine maintenance: it is useful when unallocated space is low."
+msgstr "Az kullanılan öbekleri sıkıştırıp alanlarını “ayrılmamış” alana geri verir. Bu düzenli bir bakım işi değildir: ayrılmamış alan azaldığında yararlıdır."
+
+#: src/ops.rs:313
+msgid "Completed"
+msgstr "Tamamlandı"
+
+#: src/scrub_ui.rs:72
+msgid "Completed with errors"
+msgstr "Hatalarla tamamlandı"
+
+#: src/ops.rs:312
+msgid "Completed with warnings"
+msgstr "Uyarılarla tamamlandı"
+
+#: src/scrub_ui.rs:74
+msgid "Completed without an error summary"
+msgstr "Hata özeti olmadan tamamlandı"
+
+#: src/scrub_ui.rs:71
+msgid "Completed without errors"
+msgstr "Hatasız tamamlandı"
+
+#: src/balance_ui.rs:118
+msgid "Completed{freed}"
+msgstr "Tamamlandı{freed}"
+
+#: src/storage_ui.rs:98 src/window.rs:994
+msgid "Compression"
+msgstr "Sıkıştırma"
+
+#: src/window.rs:1009
+msgid "Compression of “{path}”"
+msgstr "“{path}” sıkıştırması"
+
+#: src/window.rs:1037
+msgid "Compression of “{path}”: {arg0}"
+msgstr "“{path}” sıkıştırması: {arg0}"
+
+#: src/balance_ui.rs:258
+msgid "Continues even if you close the window"
+msgstr "Pencereyi kapatsanız da sürer"
+
+#: src/window.rs:1256
+msgid "Could not cancel balance: {e}"
+msgstr "Dengeleme iptal edilemedi: {e}"
+
+#: src/window.rs:1035
+msgid "Could not change compression of “{path}”: {e}"
+msgstr "“{path}” sıkıştırması değiştirilemedi: {e}"
+
+#: src/window.rs:1130
+msgid "Could not change {timer}: {e}"
+msgstr "{timer} değiştirilemedi: {e}"
+
+#: src/session.rs:352
+msgid "Could not open the administrator session (code {c})"
+msgstr "Yönetici oturumu açılamadı (kod {c})"
+
+#: src/window.rs:1177
+msgid "Could not pause balance: {e}"
+msgstr "Dengeleme duraklatılamadı: {e}"
+
+#: src/window.rs:1100
+msgid "Could not query systemd"
+msgstr "systemd sorgulanamadı"
+
+#: src/overview.rs:248
+msgid "Could not read"
+msgstr "Okunamadı"
+
+#: src/balance_ui.rs:123
+msgid "Could not read the btrfs result."
+msgstr "btrfs sonucu okunamadı."
+
+#: src/window.rs:1004
+msgid "Could not read the current setting ({e})."
+msgstr "Geçerli ayar okunamadı ({e})."
+
+#: src/subvol_ui.rs:197
+msgid "Could not read the list"
+msgstr "Liste okunamadı"
+
+#: src/window.rs:727
+msgid "Could not read the outcome. Check scrub status."
+msgstr "Sonuç okunamadı. Denetim durumuna bakın."
+
+#: src/window.rs:901
+msgid "Could not reload the subvolume list: {e}"
+msgstr "Alt birim listesi yeniden yüklenemedi: {e}"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Görünüm kaydedilemedi"
+
+#: src/i18n.rs:343
+msgid "Could not save language: {error}"
+msgstr "Dil kaydedilemedi: {error}"
+
+#: src/session.rs:402
+msgid "Could not send the command to the administrator session: {e}"
+msgstr "Komut yönetici oturumuna gönderilemedi: {e}"
+
+#: src/window.rs:604
+msgid "Could not stop scrub: {e}"
+msgstr "Denetim durdurulamadı: {e}"
+
+#: src/window.rs:1038
+msgid "Could not verify compression of “{path}”: {e}"
+msgstr "“{path}” sıkıştırması doğrulanamadı: {e}"
+
+#: src/storage_ui.rs:174
+msgid "Could not verify quota status"
+msgstr "Kota durumu doğrulanamadı"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Koyu"
+
+#: src/overview.rs:362
+msgid "Data"
+msgstr "Veri"
+
+#: src/window.rs:1240
+msgid "Data already moved stays where it is; the remaining work will not be done. If it is running, the current chunk finishes before stopping."
+msgstr "Taşınmış veriler oldukları yerde kalır; kalan iş yapılmaz. İşlem çalışıyorsa durmadan önce geçerli öbek tamamlanır."
+
+#: src/overview.rs:363
+msgid "Data and metadata"
+msgstr "Veri ve üst veri"
+
+#: src/window.rs:1202
+msgid "Data chunks to compact"
+msgstr "Sıkıştırılacak veri öbekleri"
+
+#: src/overview.rs:427
+msgid "Device no. {id}"
+msgstr "Aygıt no. {id}"
+
+#: src/overview.rs:31
+msgid "Device no. {id} is missing"
+msgstr "Aygıt no. {id} eksik"
+
+#: src/overview.rs:381
+msgid "Device sizes"
+msgstr "Aygıt boyutları"
+
+#: src/overview.rs:394
+msgid "Devices"
+msgstr "Aygıtlar"
+
+#: src/window.rs:776
+msgid "Disable quotas?"
+msgstr "Kotalar devre dışı bırakılsın mı?"
+
+#: src/storage_ui.rs:85
+msgid "Disabled"
+msgstr "Devre dışı"
+
+#: src/storage_ui.rs:58
+msgid "Disable…"
+msgstr "Devre dışı bırak…"
+
+#: src/overview.rs:358
+msgid "Disk space distribution"
+msgstr "Disk alanı dağılımı"
+
+#: src/ops.rs:215
+msgid "Dismiss"
+msgstr "Kapat"
+
+#: src/routines.rs:126
+msgid "Distribution timer for {mount}"
+msgstr "{mount} için dağıtım zamanlayıcısı"
+
+#: src/window.rs:619
+msgid "Does not try to repair damaged data"
+msgstr "Hasarlı verileri onarmaya çalışmaz"
+
+#: src/window.rs:1195
+msgid "Empty only"
+msgstr "Yalnızca boş olanlar"
+
+#: src/window.rs:765
+msgid "Enable quotas?"
+msgstr "Kotalar etkinleştirilsin mi?"
+
+#: src/storage_ui.rs:48
+msgid "Enabled"
+msgstr "Etkin"
+
+#: src/storage_ui.rs:48
+msgid "Enabled (simple)"
+msgstr "Etkin (basit)"
+
+#: src/routines_ui.rs:27
+msgid "Enabled, but the timer is not running"
+msgstr "Etkin, ancak zamanlayıcı çalışmıyor"
+
+#: src/storage_ui.rs:87
+msgid "Enable…"
+msgstr "Etkinleştir…"
+
+#: src/scrub_ui.rs:259
+msgid "Errors"
+msgstr "Hatalar"
+
+#: src/overview.rs:417
+msgid "Errors per device"
+msgstr "Aygıt başına hatalar"
+
+#: src/overview.rs:465
+msgid "Features"
+msgstr "Özellikler"
+
+#: src/balance_ui.rs:254 src/balance_ui.rs:256
+msgid "Finishing the current chunk"
+msgstr "Geçerli öbek bitiriliyor"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Sistemi izle"
+
+#: src/window.rs:1421
+msgid "General"
+msgstr "Genel"
+
+#: src/routines_ui.rs:43
+msgid "Has not run yet"
+msgstr "Henüz çalıştırılmadı"
+
+#: src/window.rs:1203
+msgid "Higher: frees more space and takes longer"
+msgstr "Daha yüksek: daha çok alan boşaltır ve daha uzun sürer"
+
+#: src/overview.rs:51
+msgid "If Btrfs needs a new metadata chunk ({arg0} on disk) and there is no room, it will report “no space” even if there is space in data chunks. A balance (under “Maintenance”) can compact underused chunks and free space."
+msgstr "Btrfs yeni bir üst veri öbeğine (diskte {arg0}) gereksinim duyar ve yer bulamazsa veri öbeklerinde alan olsa bile “yer yok” bildirir. Dengeleme (“Bakım” altında) az kullanılan öbekleri sıkıştırıp alan boşaltabilir."
+
+#: src/window.rs:1208
+msgid "Include metadata"
+msgstr "Üst verileri dahil et"
+
+#: src/overview.rs:450
+msgid "Information"
+msgstr "Bilgi"
+
+#: src/window.rs:725
+msgid "Interrupted; can be resumed"
+msgstr "Yarıda kesildi; sürdürülebilir"
+
+#: src/window.rs:1006
+msgid "It currently has its own setting: {c}."
+msgstr "Şu anda kendi ayarı var: {c}."
+
+#: src/window.rs:1005
+msgid "It currently uses the mount setting."
+msgstr "Şu anda bağlama ayarını kullanıyor."
+
+#: src/window.rs:1421 src/window.rs:94
+msgid "Keyboard shortcuts"
+msgstr "Klavye kısayolları"
+
+#: src/overview.rs:452
+msgid "Label"
+msgstr "Etiket"
+
+#: src/window.rs:93 src/window.rs:97
+msgid "Language"
+msgstr "Dil"
+
+#: src/i18n.rs:340
+msgid "Language saved. Restart the application to apply it."
+msgstr "Dil kaydedildi. Uygulamak için uygulamayı yeniden başlatın."
+
+#: src/scrub_ui.rs:290
+msgid "Last scrub completed"
+msgstr "Son denetim tamamlandı"
+
+#: src/scrub_ui.rs:292
+msgid "Last scrub interrupted"
+msgstr "Son denetim yarıda kesildi"
+
+#: src/scrub_ui.rs:291
+msgid "Last scrub stopped"
+msgstr "Son denetim durduruldu"
+
+#: src/routines_ui.rs:41
+msgid "Last: {arg0}{result}"
+msgstr "Son: {arg0}{result}"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Açık"
+
+#: src/window.rs:100
+msgid "Main menu"
+msgstr "Ana menü"
+
+#: src/window.rs:131
+msgid "Maintenance"
+msgstr "Bakım"
+
+#: src/window.rs:228
+msgid "Maintenance requires administrator permissions"
+msgstr "Bakım için yönetici izni gerekir"
+
+#: src/overview.rs:364
+msgid "Metadata"
+msgstr "Üst Veri"
+
+#: src/overview.rs:425
+msgid "Missing · {sub}"
+msgstr "Eksik · {sub}"
+
+#: src/balance_ui.rs:218
+msgid "Monitor progress"
+msgstr "İlerlemeyi izle"
+
+#: src/balance_ui.rs:128 src/window.rs:1361 src/window.rs:712
+msgid "Monitoring stopped"
+msgstr "İzleme durduruldu"
+
+#: src/storage_ui.rs:102
+msgid "Mount option"
+msgstr "Bağlama seçeneği"
+
+#: src/overview.rs:454
+msgid "Mount point"
+msgid_plural "Mount points"
+msgstr[0] "Bağlama noktası"
+msgstr[1] "Bağlama noktaları"
+
+#: src/window.rs:987
+msgid "Mount setting"
+msgstr "Bağlama ayarı"
+
+#: src/overview.rs:330
+msgid "Needs attention"
+msgstr "İlgilenilmesi gerekiyor"
+
+#: src/routines_ui.rs:26
+msgid "Next: {arg0}"
+msgstr "Sonraki: {arg0}"
+
+#: src/session.rs:460
+msgid "No administrator session"
+msgstr "Yönetici oturumu yok"
+
+#: src/balance_ui.rs:272
+msgid "No balance running"
+msgstr "Çalışan dengeleme yok"
+
+#: src/balance_ui.rs:86
+msgid "No balance to cancel"
+msgstr "İptal edilecek dengeleme yok"
+
+#: src/storage_ui.rs:105
+msgid "No compression (mount “compress” option)"
+msgstr "Sıkıştırma yok (“compress” bağlama seçeneği)"
+
+#: src/overview.rs:423
+msgid "No data"
+msgstr "Veri Yok"
+
+#: src/overview.rs:265 src/scrub_ui.rs:38
+msgid "No errors"
+msgstr "Hata yok"
+
+#: src/overview.rs:452
+msgid "No label"
+msgstr "Etiket yok"
+
+#: src/balance_ui.rs:116 src/balance_ui.rs:133 src/balance_ui.rs:142
+#: src/window.rs:727
+msgid "No longer running"
+msgstr "Artık çalışmıyor"
+
+#: src/routines_ui.rs:137
+msgid "No maintenance timers"
+msgstr "Bakım zamanlayıcısı yok"
+
+#: src/window.rs:141
+msgid "No mounted Btrfs filesystems"
+msgstr "Bağlı Btrfs dosya sistemi yok"
+
+#: src/balance_ui.rs:85
+msgid "No paused balance to resume"
+msgstr "Sürdürülecek duraklatılmış dengeleme yok"
+
+#: src/overview.rs:462
+msgid "Node and sector size"
+msgstr "Düğüm ve sektör boyutu"
+
+#: src/window.rs:987
+msgid "None"
+msgstr "Yok"
+
+#: src/session.rs:351
+msgid "Not authorized"
+msgstr "Yetkili değil"
+
+#: src/storage_ui.rs:99
+msgid "Only affects future writes; existing data is unchanged."
+msgstr "Yalnızca sonraki yazmaları etkiler; var olan veriler değişmez."
+
+#: src/overview.rs:343
+msgid "Operation in progress"
+msgstr "İşlem sürüyor"
+
+#: src/balance_ui.rs:219
+msgid "Pause"
+msgstr "Duraklat"
+
+#: src/balance_ui.rs:136
+msgid "Pause not confirmed"
+msgstr "Duraklatma doğrulanamadı"
+
+#: src/balance_ui.rs:115 src/balance_ui.rs:127
+msgid "Paused; can be resumed"
+msgstr "Duraklatıldı; sürdürülebilir"
+
+#: src/balance_ui.rs:256
+msgid "Pausing…"
+msgstr "Duraklatılıyor…"
+
+#: src/routines.rs:157 src/routines.rs:180
+msgid "Periodic balance"
+msgstr "Düzenli dengeleme"
+
+#: src/routines.rs:125 src/routines.rs:157 src/routines.rs:180
+msgid "Periodic scrub"
+msgstr "Düzenli denetim"
+
+#: src/scrub_ui.rs:283
+msgid "Press refresh to check"
+msgstr "Denetlemek için Yenile’ye basın"
+
+#: src/balance_ui.rs:262
+msgid "Press “Monitor progress” to see how much remains"
+msgstr "Ne kadar kaldığını görmek için “İlerlemeyi izle”ye basın"
+
+#: src/window.rs:1373
+msgid "Previous balance of “{title}”: {message}"
+msgstr "“{title}” önceki dengelemesi: {message}"
+
+#: src/storage_ui.rs:127
+msgid "Quota group {l}/{id}"
+msgstr "Kota grubu {l}/{id}"
+
+#: src/storage_ui.rs:42
+msgid "Quotas"
+msgstr "Kotalar"
+
+#: src/overview.rs:44
+msgid "Quotas are out of date"
+msgstr "Kotalar güncel değil"
+
+#: src/storage_ui.rs:171 src/window.rs:800
+msgid "Quotas disabled"
+msgstr "Kotalar devre dışı bırakıldı"
+
+#: src/storage_ui.rs:170 src/window.rs:800
+msgid "Quotas enabled"
+msgstr "Kotalar etkinleştirildi"
+
+#: src/subvol_ui.rs:196
+msgid "Reading the list…"
+msgstr "Liste okunuyor…"
+
+#: src/scrub_ui.rs:208
+msgid "Reads all data and metadata and verifies their checksums. With redundant copies (DUP, RAID1…), it repairs damaged data."
+msgstr "Tüm verileri ve üst verileri okur, sağlama toplamlarını doğrular. Yedek kopyalar varsa (DUP, RAID1…) hasarlı verileri onarır."
+
+#: src/window.rs:1421
+msgid "Refresh"
+msgstr "Yenile"
+
+#: src/subvol_ui.rs:95
+msgid "Reload the list"
+msgstr "Listeyi yeniden yükle"
+
+#: src/overview.rs:77
+msgid "Removing a device"
+msgstr "Bir aygıt kaldırılıyor"
+
+#: src/overview.rs:78
+msgid "Replacing a device"
+msgstr "Bir aygıt değiştiriliyor"
+
+#: src/routines_ui.rs:83
+msgid "Reported by {arg0}. Check scrub status under “Maintenance” for details."
+msgstr "{arg0} tarafından bildirildi. Ayrıntılar için “Bakım” altında denetim durumuna bakın."
+
+#: src/storage_ui.rs:57
+msgid "Rescan"
+msgstr "Yeniden tara"
+
+#: src/window.rs:783
+msgid "Rescanning quotas in the background"
+msgstr "Kotalar arka planda yeniden taranıyor"
+
+#: src/overview.rs:79
+msgid "Resizing"
+msgstr "Yeniden boyutlandırılıyor"
+
+#: src/balance_ui.rs:220 src/scrub_ui.rs:224
+msgid "Resume"
+msgstr "Sürdür"
+
+#: src/scrub_ui.rs:286
+msgid "Resumed on {when}"
+msgstr "{when} tarihinde sürdürüldü"
+
+#: src/subvol_ui.rs:197
+msgid "Retry"
+msgstr "Yeniden Dene"
+
+#: src/routines_ui.rs:96
+msgid "Routines"
+msgstr "Görevler"
+
+#: src/scrub_ui.rs:207
+msgid "Scrub"
+msgstr "Denetim"
+
+#: src/window.rs:686
+msgid "Scrub of “{title}”"
+msgstr "“{title}” denetimi"
+
+#: src/scrub_ui.rs:289 src/window.rs:457
+msgid "Scrub running"
+msgstr "Denetim çalışıyor"
+
+#: src/subvol_ui.rs:101
+msgid "Show"
+msgstr "Göster"
+
+#: src/window.rs:216
+msgid "Simulated data: read-only"
+msgstr "Benzetilmiş veriler: salt okunur"
+
+#: src/subvol_ui.rs:244
+msgid "Snapshots without a source"
+msgstr "Kaynağı olmayan anlık görüntüler"
+
+#: src/overview.rs:353
+msgid "Space"
+msgstr "Alan"
+
+#: src/window.rs:1218
+msgid "Start a balance on “{arg0}”?"
+msgstr "“{arg0}” üzerinde dengeleme başlatılsın mı?"
+
+#: src/window.rs:627
+msgid "Start a scrub on “{arg0}”?"
+msgstr "“{arg0}” üzerinde denetim başlatılsın mı?"
+
+#: src/scrub_ui.rs:286
+msgid "Started on {when}"
+msgstr "{when} tarihinde başladı"
+
+#: src/balance_ui.rs:217 src/scrub_ui.rs:222
+msgid "Start…"
+msgstr "Başlat…"
+
+#: src/window.rs:130 src/window.rs:153
+msgid "Status"
+msgstr "Durum"
+
+#: src/scrub_ui.rs:223
+msgid "Stop"
+msgstr "Durdur"
+
+#: src/window.rs:724
+msgid "Stopped; can be resumed"
+msgstr "Durduruldu; sürdürülebilir"
+
+#: src/window.rs:777
+msgid "Subvolume sizes are no longer tracked and limits that depend on quotas, such as Snapper space limits (SPACE_LIMIT), are lost."
+msgstr "Alt birim boyutları artık izlenmez ve Snapper alan sınırları (SPACE_LIMIT) gibi kotalara bağlı sınırlar kaybolur."
+
+#: src/subvol_ui.rs:100
+msgid "Subvolumes"
+msgstr "Alt birimler"
+
+#: src/balance_ui.rs:138
+msgid "Successful completion not confirmed"
+msgstr "Başarıyla tamamlandığı doğrulanamadı"
+
+#: src/overview.rs:365
+msgid "System"
+msgstr "Sistem"
+
+#: src/i18n.rs:365
+msgid "System language"
+msgstr "Sistem dili"
+
+#: src/session.rs:274
+msgid "The administrator session has closed"
+msgstr "Yönetici oturumu kapandı"
+
+#: src/window.rs:938
+msgid "The administrator session has closed: “Maintenance” is locked again"
+msgstr "Yönetici oturumu kapandı: “Bakım” yeniden kilitlendi"
+
+#: src/session.rs:271
+msgid "The app is read-only with simulated data (BTRFS_GTK_ROOT)"
+msgstr "Uygulama, benzetilmiş verilerle salt okunur durumda (BTRFS_GTK_ROOT)"
+
+#: src/window.rs:1362
+msgid "The balance continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "Dengeleme çekirdekte sürüyor. İzlemeyi sürdürmek için “Bakım” kilidini açın."
+
+#: src/routines_ui.rs:138
+msgid "The distribution does not provide any for Btrfs; the btrfsmaintenance package adds them. If you create a timer whose service runs btrfs scrub or btrfs balance on this filesystem, it will appear here."
+msgstr "Dağıtım, Btrfs için zamanlayıcı sağlamıyor; btrfsmaintenance paketi bunları ekler. Hizmeti bu dosya sisteminde btrfs scrub veya btrfs balance çalıştıran bir zamanlayıcı oluşturursanız burada görünür."
+
+#: src/overview.rs:32
+msgid "The kernel cannot find it. Depending on the profile, the filesystem may continue operating in degraded mode or may not allow writes."
+msgstr "Çekirdek onu bulamıyor. Profile bağlı olarak dosya sistemi kısıtlı kipte çalışmayı sürdürebilir veya yazmaya izin vermeyebilir."
+
+#: src/overview.rs:344
+msgid "The kernel performs this operation; it continues even if you close the window."
+msgstr "Bu işlemi çekirdek yürütür; pencereyi kapatsanız da sürer."
+
+#: src/routines_ui.rs:86
+msgid "The last run of “{arg0}” failed"
+msgstr "“{arg0}” son çalıştırmada başarısız oldu"
+
+#: src/routines_ui.rs:82
+msgid "The last scheduled scrub found uncorrectable errors"
+msgstr "Son zamanlanmış denetim düzeltilemeyen hatalar buldu"
+
+#: src/overview.rs:27
+msgid "The last scrub found errors"
+msgstr "Son denetim hatalar buldu"
+
+#: src/session.rs:310
+msgid "The operation is no longer running"
+msgstr "İşlem artık çalışmıyor"
+
+#: src/balance_ui.rs:123
+msgid "The outcome is unknown"
+msgstr "Sonuç bilinmiyor"
+
+#: src/balance_ui.rs:143
+msgid "The outcome is unknown: btrfs only reports it to the process that started it{freed}."
+msgstr "Sonuç bilinmiyor: btrfs bunu yalnızca işlemi başlatan sürece bildirir{freed}."
+
+#: src/window.rs:713
+msgid "The scrub continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "Denetim çekirdekte sürüyor. İzlemeyi sürdürmek için “Bakım” kilidini açın."
+
+#: src/window.rs:737
+msgid "The scrub is no longer running; check its status"
+msgstr "Denetim artık çalışmıyor; durumuna bakın"
+
+#: src/subvol_ui.rs:244
+msgid "The subvolume they were created from no longer exists"
+msgstr "Oluşturuldukları alt birim artık yok"
+
+#: src/storage_ui.rs:81
+msgid "This kernel does not expose it in /sys, or it could not be read."
+msgstr "Bu çekirdek onu /sys içinde sunmuyor veya okunamadı."
+
+#: src/storage_ui.rs:86
+msgid "Track the space used by each subvolume and snapshot, at a performance cost."
+msgstr "Başarımdan ödün vererek her alt birimin ve anlık görüntünün kullandığı alanı izler."
+
+#: src/overview.rs:372
+msgid "Unallocated"
+msgstr "Ayrılmamış"
+
+#: src/overview.rs:50
+msgid "Unallocated space is low ({arg0})"
+msgstr "Ayrılmamış alan az ({arg0})"
+
+#: src/subvol.rs:124
+msgid "Unexpected response from btrfs subvolume list"
+msgstr "btrfs subvolume list beklenmeyen bir yanıt verdi"
+
+#: src/session.rs:440
+msgid "Unexpected response from the administrator session"
+msgstr "Yönetici oturumundan beklenmeyen yanıt"
+
+#: src/overview.rs:399
+msgid "Unknown size"
+msgstr "Bilinmeyen boyut"
+
+#: src/storage_ui.rs:128
+msgid "Unknown sizes"
+msgstr "Bilinmeyen boyutlar"
+
+#: src/balance_ui.rs:129 src/scrub_ui.rs:283
+msgid "Unknown status"
+msgstr "Bilinmeyen durum"
+
+#: src/overview.rs:375
+msgid "Unknown: a device size, chunk type or occupied space is missing"
+msgstr "Bilinmiyor: bir aygıt boyutu, öbek türü veya kaplanan alan eksik"
+
+#: src/window.rs:221
+msgid "Unlock"
+msgstr "Kilidi Aç"
+
+#: src/window.rs:229
+msgid "Unlocking asks for your password once. It applies to this entire tab while the app is open."
+msgstr "Kilit açılırken parolanız bir kez sorulur. Uygulama açık olduğu sürece bu sekmenin tamamı için geçerlidir."
+
+#: src/scrub_ui.rs:294
+msgid "Unrecognized status"
+msgstr "Tanınmayan durum"
+
+#: src/window.rs:1196
+msgid "Used < 10%"
+msgstr "Kullanım < %10"
+
+#: src/window.rs:1197
+msgid "Used < 25%"
+msgstr "Kullanım < %25"
+
+#: src/window.rs:1198
+msgid "Used < 50%"
+msgstr "Kullanım < %50"
+
+#: src/window.rs:1209
+msgid "Usually unnecessary"
+msgstr "Genellikle gereksiz"
+
+#: src/storage_ui.rs:112
+msgid "View or change its own compression (btrfs property)"
+msgstr "Kendi sıkıştırmasını görüntüle veya değiştir (btrfs property)"
+
+#: src/ops.rs:201
+msgid "Waiting for authorization…"
+msgstr "Yetkilendirme bekleniyor…"
+
+#: src/ops.rs:212
+msgid "Warnings"
+msgstr "Uyarılar"
+
+#: src/ops.rs:403
+msgid "Warnings ({arg0})"
+msgstr "Uyarılar ({arg0})"
+
+#: src/window.rs:142
+msgid "When you mount one, it will appear here."
+msgstr "Bir tane bağladığınızda burada görünür."
+
+#: src/storage_ui.rs:80
+msgid "Whether quotas are enabled is unknown"
+msgstr "Kotaların etkin olup olmadığı bilinmiyor"
+
+#: src/window.rs:217
+msgid "With BTRFS_GTK_ROOT, the app displays data from that path, not the live system: it does not ask for a password or change anything."
+msgstr "BTRFS_GTK_ROOT ile uygulama, çalışan sistemi değil o yoldaki verileri gösterir: parola sormaz ve hiçbir şeyi değiştirmez."
+
+#: src/window.rs:1012
+msgid "_Apply"
+msgstr "_Uygula"
+
+#: src/window.rs:1012 src/window.rs:1221 src/window.rs:630 src/window.rs:790
+msgid "_Cancel"
+msgstr "_Vazgeç"
+
+#: src/window.rs:1242
+msgid "_Cancel balance"
+msgstr "_Dengelemeyi iptal et"
+
+#: src/window.rs:1242
+msgid "_Continue"
+msgstr "_Devam et"
+
+#: src/window.rs:778
+msgid "_Disable"
+msgstr "_Devre dışı bırak"
+
+#: src/window.rs:767
+msgid "_Enable"
+msgstr "_Etkinleştir"
+
+#: src/window.rs:1221 src/window.rs:630
+msgid "_Start"
+msgstr "_Başlat"
+
+#: src/main.rs:24
+msgid "btrfs Volumes"
+msgstr "btrfs Birimleri"
+
+#: src/scrub_ui.rs:37
+msgid "btrfs did not report an error summary"
+msgstr "btrfs hata özeti bildirmedi"
+
+#: src/scrub_ui.rs:75
+msgid "btrfs did not report an error summary: it is unknown whether errors were found. Check scrub status."
+msgstr "btrfs hata özeti bildirmedi: hata bulunup bulunmadığı bilinmiyor. Denetim durumuna bakın."
+
+#: src/storage_ui.rs:202
+msgid "btrfs did not report the resulting compression"
+msgstr "btrfs sonuçtaki sıkıştırmayı bildirmedi"
+
+#: src/balance_ui.rs:139
+msgid "btrfs did not return its result{freed}."
+msgstr "btrfs sonucunu döndürmedi{freed}."
+
+#: src/balance_ui.rs:136
+msgid "btrfs does not show it as paused."
+msgstr "btrfs onu duraklatılmış olarak göstermiyor."
+
+#: src/storage_ui.rs:149
+msgid "btrfs exited with code {arg0}"
+msgstr "btrfs {arg0} koduyla sonlandı"
+
+#: src/session.rs:438
+msgid "btrfs exited with code {code}"
+msgstr "btrfs {code} koduyla sonlandı"
+
+#: src/balance_ui.rs:121
+msgid "btrfs exited with code {c}."
+msgstr "btrfs {c} koduyla sonlandı."
+
+#: src/storage_ui.rs:172
+msgid "btrfs reported no error, but quotas are still disabled"
+msgstr "btrfs hata bildirmedi, ancak kotalar hâlâ devre dışı"
+
+#: src/storage_ui.rs:173
+msgid "btrfs reported no error, but quotas are still enabled"
+msgstr "btrfs hata bildirmedi, ancak kotalar hâlâ etkin"
+
+#: src/storage_ui.rs:209
+msgid "btrfs reported no error, but the path still uses the mount compression setting"
+msgstr "btrfs hata bildirmedi, ancak yol hâlâ bağlamanın sıkıştırma ayarını kullanıyor"
+
+#: src/storage_ui.rs:210
+msgid "btrfs reported no error, but the resulting compression is “{v}”"
+msgstr "btrfs hata bildirmedi, ancak sonuçtaki sıkıştırma “{v}”"
+
+#: src/balance_ui.rs:129
+msgid "btrfs returned an unrecognized response."
+msgstr "btrfs tanınmayan bir yanıt döndürdü."
+
+#: src/balance_ui.rs:116
+msgid "btrfs says it was paused, but it does not appear paused."
+msgstr "btrfs duraklatıldığını söylüyor, ancak duraklatılmış görünmüyor."
+
+#: src/balance_ui.rs:128
+msgid "btrfs still reports that it is running."
+msgstr "btrfs hâlâ çalıştığını bildiriyor."
+
+#: src/routines.rs:145
+msgid "btrfsmaintenance, for all filesystems it configures"
+msgstr "btrfsmaintenance, yapılandırdığı tüm dosya sistemleri için"
+
+#: src/scrub.rs:215
+msgid "checksum"
+msgstr "sağlama toplamı"
+
+#: src/overview.rs:271
+msgid "corruption (checksum)"
+msgstr "bozulma (sağlama toplamı)"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression"
+msgstr "sonuçtaki sıkıştırma okunamadı"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression ({err})"
+msgstr "sonuçtaki sıkıştırma okunamadı ({err})"
+
+#: src/routines.rs:191
+msgid "daily"
+msgstr "günlük"
+
+#: src/subvol_ui.rs:62
+msgid "default"
+msgstr "öntanımlı"
+
+#: src/routines.rs:194
+msgid "disabled in its configuration"
+msgstr "kendi yapılandırmasında devre dışı"
+
+#: src/overview.rs:270
+msgid "flush"
+msgstr "önbellek boşaltma"
+
+#: src/overview.rs:272
+msgid "generation"
+msgstr "nesil"
+
+#: src/routines.rs:193
+msgid "monthly"
+msgstr "aylık"
+
+#: src/session.rs:341
+msgid "no input"
+msgstr "girdi yok"
+
+#: src/session.rs:342
+msgid "no output"
+msgstr "çıktı yok"
+
+#: src/overview.rs:269 src/scrub.rs:216
+msgid "read"
+msgstr "okuma"
+
+#: src/subvol_ui.rs:65
+msgid "read-only"
+msgstr "salt okunur"
+
+#: src/subvol_ui.rs:71
+msgid "snapshot of {arg0}"
+msgstr "{arg0} anlık görüntüsü"
+
+#: src/scrub.rs:218
+msgid "superblock"
+msgstr "süper blok"
+
+#: src/routines_ui.rs:97
+msgid "systemd timers running btrfs scrub or btrfs balance on this filesystem: distribution timers and any you add."
+msgstr "bu dosya sisteminde btrfs scrub veya btrfs balance çalıştıran systemd zamanlayıcıları: dağıtımınkiler ve sizin ekledikleriniz."
+
+#: src/scrub.rs:219
+msgid "total"
+msgstr "toplam"
+
+#: src/storage_ui.rs:186
+msgid "unrecognized btrfs response: “{arg0}”"
+msgstr "tanınmayan btrfs yanıtı: “{arg0}”"
+
+#: src/storage_ui.rs:185
+msgid "unrecognized btrfs response: “{line}”"
+msgstr "tanınmayan btrfs yanıtı: “{line}”"
+
+#: src/storage_ui.rs:193
+msgid "unrecognized compression: “{v}”"
+msgstr "tanınmayan sıkıştırma: “{v}”"
+
+#: src/scrub.rs:217
+msgid "verification"
+msgstr "doğrulama"
+
+#: src/routines.rs:192
+msgid "weekly"
+msgstr "haftalık"
+
+#: src/overview.rs:268
+msgid "write"
+msgstr "yazma"
+
+#: src/storage_ui.rs:17
+msgid "{alg}, level {level}"
+msgstr "{alg}, düzey {level}"
+
+#: src/overview.rs:205
+msgid "{arg0} allocated; used space is unknown"
+msgstr "{arg0} ayrılmış; kullanılan alan bilinmiyor"
+
+#: src/routines_ui.rs:87
+msgid "{arg0} ended with “{res}” (code {code}). See the system log (journalctl -u {arg1}) for details."
+msgstr "{arg0}, “{res}” sonucuyla bitti (kod {code}). Ayrıntılar için sistem günlüğüne bakın (journalctl -u {arg1})."
+
+#: src/storage_ui.rs:160
+msgid "{arg0} exclusive"
+msgstr "{arg0} özel"
+
+#: src/overview.rs:374
+msgid "{arg0} free for new chunks of any type"
+msgstr "Her türden yeni öbek için {arg0} boş"
+
+#: src/scrub_ui.rs:331
+msgid "{arg0} of {arg1}"
+msgstr "{arg0} / {arg1}"
+
+#: src/storage_ui.rs:49
+msgid "{arg0} quota groups"
+msgstr "{arg0} kota grubu"
+
+#: src/storage_ui.rs:159
+msgid "{arg0} referenced"
+msgstr "{arg0} başvurulan"
+
+#: src/storage_ui.rs:158
+msgid "{arg0} referenced, {arg1} exclusive"
+msgstr "{arg0} başvurulan, {arg1} özel"
+
+#: src/overview.rs:203
+msgid "{arg0} used of {arg1} allocated"
+msgstr "Ayrılmış {arg1} alanın {arg0} kadarı kullanılıyor"
+
+#: src/overview.rs:204
+msgid "{arg0} used; allocated space is unknown"
+msgstr "{arg0} kullanılıyor; ayrılmış alan bilinmiyor"
+
+#: src/scrub_ui.rs:48
+msgid "{c} corrected"
+msgstr "{c} düzeltildi"
+
+#: src/balance_ui.rs:314
+msgid "{c} of about {e} chunks"
+msgstr "Yaklaşık {e} öbekten {c} tanesi"
+
+#: src/balance_ui.rs:320
+msgid "{l}% remaining"
+msgstr "%{l} kaldı"
+
+#: src/window.rs:1010
+msgid "{now} The change only affects future writes. “None” disables compression even if the mount enables it."
+msgstr "{now} Değişiklik yalnızca sonraki yazmaları etkiler. “Yok”, bağlama etkinleştirse bile sıkıştırmayı devre dışı bırakır."
+
+#: src/balance_ui.rs:317
+msgid "{n} considered"
+msgstr "{n} incelendi"
+
+#: src/overview.rs:38
+msgid "{n} disk error recorded"
+msgid_plural "{n} disk errors recorded"
+msgstr[0] "{n} disk hatası kaydedildi"
+msgstr[1] "{n} disk hatası kaydedildi"
+
+#: src/ops.rs:310
+msgid "{n} operations in progress"
+msgstr "{n} işlem sürüyor"
+
+#: src/subvol_ui.rs:226
+msgid "{n} snapshot"
+msgid_plural "{n} snapshots"
+msgstr[0] "{n} anlık görüntü"
+msgstr[1] "{n} anlık görüntü"
+
+#: src/subvol_ui.rs:201
+msgid "{n} subvolume"
+msgid_plural "{n} subvolumes"
+msgstr[0] "{n} alt birim"
+msgstr[1] "{n} alt birim"
+
+#: src/scrub_ui.rs:289
+msgid "{started} · continues even if you close the window"
+msgstr "{started} · pencereyi kapatsanız da sürer"
+
+#: src/scrub_ui.rs:291 src/scrub_ui.rs:292
+msgid "{started}{lasted} · can be resumed"
+msgstr "{started}{lasted} · sürdürülebilir"
+
+#: src/overview.rs:65
+msgid "{summary}. Btrfs corrected them using another copy; if they recur, the device may be failing."
+msgstr "{summary}. Btrfs bunları başka bir kopyayla düzeltti; yinelenirlerse aygıt arızalanıyor olabilir."
+
+#: src/overview.rs:67
+msgid "{summary}. Btrfs does not indicate that they were corrected. Check scrub status under “Maintenance”; if they recur, the device may be failing."
+msgstr "{summary}. Btrfs bunların düzeltildiğini belirtmiyor. “Bakım” altında denetim durumuna bakın; yinelenirlerse aygıt arızalanıyor olabilir."
+
+#: src/overview.rs:63
+msgid "{summary}. Uncorrectable errors indicate damaged data without a good copy: recover those files from a backup."
+msgstr "{summary}. Düzeltilemeyen hatalar, sağlam kopyası olmayan hasarlı verileri gösterir: bu dosyaları bir yedekten kurtarın."
+
+#: src/scrub_ui.rs:334
+msgid "{t} remaining"
+msgstr "{t} kaldı"
+
+#: src/scrub_ui.rs:51
+msgid "{u} uncorrected"
+msgstr "{u} düzeltilmedi"
+
+#: src/window.rs:1127
+msgid "“Maintenance” is locked"
+msgstr "“Bakım” kilitli"
+
+#: src/i18n.rs:372
+msgctxt "language autonym"
+msgid "English"
+msgstr "Türkçe"
+
+# TODO: translate (English fallback)
+#: src/management.rs:152
+msgid "Add device"
+msgstr "Add device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:109
+msgid "Allow writing"
+msgstr "Allow writing"
+
+# TODO: translate (English fallback)
+#: src/management.rs:304
+msgid "Apply"
+msgstr "Apply"
+
+# TODO: translate (English fallback)
+#: src/management.rs:165
+msgid "Backups"
+msgstr "Backups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:119
+msgid "Change label"
+msgstr "Change label"
+
+# TODO: translate (English fallback)
+#: src/management.rs:141
+msgid "Clear stale quota groups"
+msgstr "Clear stale quota groups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:270
+msgid "Continue"
+msgstr "Continue"
+
+# TODO: translate (English fallback)
+#: src/management.rs:158
+msgid "Convert data profile"
+msgstr "Convert data profile"
+
+# TODO: translate (English fallback)
+#: src/management.rs:99
+msgid "Create read-only snapshot"
+msgstr "Create read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:94
+msgid "Create subvolume"
+msgstr "Create subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:131
+msgid "Create swap file"
+msgstr "Create swap file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:105
+msgid "Create writable snapshot"
+msgstr "Create writable snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:195
+msgid "Data on the new device may be lost. Check the device carefully."
+msgstr "Data on the new device may be lost. Check the device carefully."
+
+# TODO: translate (English fallback)
+#: src/management.rs:134
+msgid "Defragment folder"
+msgstr "Defragment folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:117
+msgid "Delete subvolume"
+msgstr "Delete subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:185
+msgid "Destination folder"
+msgstr "Destination folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:150
+msgid "Device ID"
+msgstr "Device ID"
+
+# TODO: translate (English fallback)
+#: src/management.rs:151
+msgid "Device IDs"
+msgstr "Device IDs"
+
+# TODO: translate (English fallback)
+#: src/management.rs:169
+msgid "Export snapshot"
+msgstr "Export snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:118
+msgid "Filesystem"
+msgstr "Filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:292
+msgid "Fill in the required fields and use absolute paths."
+msgstr "Fill in the required fields and use absolute paths."
+
+# TODO: translate (English fallback)
+#: src/management.rs:92
+msgid "Folder"
+msgstr "Folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:182
+msgid "Import snapshot"
+msgstr "Import snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:115
+msgid "Limit (10G, none)"
+msgstr "Limit (10G, none)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:145
+msgid "Limit scrub speed per device"
+msgstr "Limit scrub speed per device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:114
+msgid "Limit space"
+msgstr "Limit space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:108
+msgid "Make read-only"
+msgstr "Make read-only"
+
+# TODO: translate (English fallback)
+#: src/management.rs:37 src/window.rs:136
+msgid "Management"
+msgstr "Management"
+
+# TODO: translate (English fallback)
+#: src/management.rs:149
+msgid "New device (/dev/…)"
+msgstr "New device (/dev/…)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:91
+msgid "New path"
+msgstr "New path"
+
+# TODO: translate (English fallback)
+#: src/management.rs:172
+msgid "New stream file"
+msgstr "New stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:45
+msgid "No mount point"
+msgstr "No mount point"
+
+# TODO: translate (English fallback)
+#: src/management.rs:202
+msgid "Only import trusted streams. Untrusted streams can damage your files."
+msgstr "Only import trusted streams. Untrusted streams can damage your files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:346
+msgid "Operation failed"
+msgstr "Operation failed"
+
+# TODO: translate (English fallback)
+#: src/management.rs:175
+msgid "Parent for incremental export (optional)"
+msgstr "Parent for incremental export (optional)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:171
+msgid "Read-only snapshot"
+msgstr "Read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:138
+msgid "Recompress folder with Zstd"
+msgstr "Recompress folder with Zstd"
+
+# TODO: translate (English fallback)
+#: src/management.rs:200
+msgid "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+msgstr "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+
+# TODO: translate (English fallback)
+#: src/management.rs:153
+msgid "Remove device"
+msgstr "Remove device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:154
+msgid "Replace device"
+msgstr "Replace device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:164
+msgid "Reset error counters"
+msgstr "Reset error counters"
+
+# TODO: translate (English fallback)
+#: src/management.rs:124
+msgid "Resize filesystem"
+msgstr "Resize filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:110
+msgid "Set as default"
+msgstr "Set as default"
+
+# TODO: translate (English fallback)
+#: src/management.rs:120
+msgid "Shared and exclusive space"
+msgstr "Shared and exclusive space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:125
+msgid "Size (+10G, -2G, 1:max)"
+msgstr "Size (+10G, -2G, 1:max)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:132
+msgid "Size (2G)"
+msgstr "Size (2G)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:146
+msgid "Speed (50M, 0)"
+msgstr "Speed (50M, 0)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:90
+msgid "Subvolume"
+msgstr "Subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:95
+msgid "Subvolume properties"
+msgstr "Subvolume properties"
+
+# TODO: translate (English fallback)
+#: src/management.rs:127
+msgid "Sync pending writes"
+msgstr "Sync pending writes"
+
+# TODO: translate (English fallback)
+#: src/management.rs:204
+msgid "The export is private to root. A failed transfer may leave an incomplete file."
+msgstr "The export is private to root. A failed transfer may leave an incomplete file."
+
+# TODO: translate (English fallback)
+#: src/management.rs:206
+msgid "The recorded error counts will be lost."
+msgstr "The recorded error counts will be lost."
+
+# TODO: translate (English fallback)
+#: src/management.rs:194
+msgid "This changes future mounts and may affect startup."
+msgstr "This changes future mounts and may affect startup."
+
+# TODO: translate (English fallback)
+#: src/management.rs:197
+msgid "This may relocate data or reduce redundancy. Check your backup first."
+msgstr "This may relocate data or reduce redundancy. Check your backup first."
+
+# TODO: translate (English fallback)
+#: src/management.rs:193
+msgid "This permanently deletes the selected subvolume and its files."
+msgstr "This permanently deletes the selected subvolume and its files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:184
+msgid "Trusted stream file"
+msgstr "Trusted stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:220 src/management.rs:50
+msgid "Update the administrator helper before using these actions"
+msgstr "Update the administrator helper before using these actions"
+
+msgid "Check unmounted filesystem…"
+msgstr "Bağlanmamış dosya sistemini denetle…"
+
+msgid "Check unmounted filesystem"
+msgstr "Bağlanmamış dosya sistemini denetle"
+
+msgid "btrfs check --readonly reads the whole filesystem and reports any errors. It changes nothing. On large disks it can take a long time."
+msgstr "btrfs check --readonly tüm dosya sistemini okur ve bulduğu hataları bildirir. Hiçbir şeyi değiştirmez. Büyük disklerde uzun sürebilir."
+
+msgid "No unmounted Btrfs filesystems"
+msgstr "Bağlanmamış Btrfs dosya sistemi yok"
+
+msgid "Check"
+msgstr "Denetle"
+
+msgid "No errors found"
+msgstr "Hata bulunmadı"
+
+msgid "Errors found"
+msgstr "Hatalar bulundu"
+
+msgid "Check cancelled"
+msgstr "Denetim iptal edildi"
+
+msgid "A check is already running on this filesystem"
+msgstr "Bu dosya sisteminde zaten bir denetim sürüyor"

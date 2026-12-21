@@ -1,0 +1,142 @@
+# Checks every change; on a v* tag, builds the packages and publishes the release.
+# The version of the tag must match tools/version.py (python3 tools/version.py set X.Y.Z).
+name: Packages
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PKG: btrfs-volumes
+  REPO: BtrfsVolumes
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    container: fedora:44
+    steps:
+      - name: Dependencies
+        run: dnf install -y --setopt=install_weak_deps=False cargo rust clippy gcc make gettext python3 gtk4-devel libadwaita-devel desktop-file-utils appstream git
+      - uses: actions/checkout@v4
+      - name: Version
+        run: |
+          if [ "${{ github.ref_type }}" = tag ]; then python3 -B tools/version.py check "${GITHUB_REF_NAME#v}"; else python3 -B tools/version.py check; fi
+      - name: Check release directory layout
+        run: python3 -B tools/test-release.py
+      - name: Tests and translations
+        run: make check
+      - name: Lints
+        run: cargo clippy --locked --all-targets -- -D warnings
+      - name: Desktop and AppStream files
+        run: |
+          desktop-file-validate data/*.desktop
+          appstreamcli validate --no-net data/*.metainfo.xml
+
+  source:
+    needs: check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release archive
+        # The same layout as GitHub's archive of the tag, which the spec and the PKGBUILD download
+        run: |
+          version=$(python3 -B tools/version.py)
+          git archive --prefix="$REPO-$version/" -o "$REPO-$version.tar.gz" HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source
+          path: '*.tar.gz'
+
+  rpm:
+    needs: source
+    runs-on: ubuntu-latest
+    container: fedora:44
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: source
+          path: rpmbuild/SOURCES
+      - name: Build
+        run: |
+          dnf install -y --setopt=install_weak_deps=False rpm-build 'dnf-command(builddep)'
+          dnf builddep -y packaging/$PKG.spec
+          rpmbuild -bb --define "_topdir $PWD/rpmbuild" packaging/$PKG.spec
+          mkdir -p dist && cp rpmbuild/RPMS/*/*.rpm dist/
+          rpm -qpl dist/*.rpm > files.txt
+          grep -Fx /usr/bin/btrfs-gtk files.txt
+          grep -Fx /usr/libexec/btrfs-volumes-admin files.txt
+          grep -Fx /usr/share/locale/es/LC_MESSAGES/btrfs-gtk.mo files.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rpm
+          path: dist/*.rpm
+
+  deb:
+    # Ubuntu 24.04 has the oldest GTK and libadwaita supported: the package also installs on newer Debian and Ubuntu
+    needs: check
+    runs-on: ubuntu-latest
+    container: ubuntu:24.04
+    steps:
+      - name: Dependencies
+        run: |
+          apt-get update
+          DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+            ca-certificates curl gcc make gettext python3 pkg-config libgtk-4-dev libadwaita-1-dev dpkg-dev
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+      - uses: actions/checkout@v4
+      - name: Build
+        run: packaging/build-deb.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deb
+          path: dist/*.deb
+
+  arch:
+    needs: source
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - name: Dependencies
+        run: |
+          pacman -Syu --noconfirm --needed base-devel git
+          useradd -m builder
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: source
+          path: packaging
+      - name: Build
+        # makepkg does not run as root; it uses the archive already next to the PKGBUILD
+        run: |
+          chown -R builder packaging
+          pacman -S --noconfirm --needed $(bash -c 'source packaging/PKGBUILD; echo "${depends[@]} ${makedepends[@]}"')
+          su builder -c 'cd packaging && makepkg --noconfirm'
+          mkdir -p dist && cp packaging/*.pkg.tar.zst dist/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: arch
+          path: dist/*.pkg.tar.zst
+
+  release:
+    if: github.ref_type == 'tag'
+    needs: [rpm, deb, arch]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --title "$GITHUB_REF_NAME" --generate-notes dist/*

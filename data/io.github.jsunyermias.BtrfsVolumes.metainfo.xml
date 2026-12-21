@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.jsunyermias.BtrfsVolumes</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>btrfs Volumes</name>
+  <name xml:lang="yo">Àwọn ìpín ibi ìpamọ́ btrfs</name>
+  <name xml:lang="bho">btrfs वॉल्यूम</name>
+  <name xml:lang="kn">btrfs ವಾಲ್ಯೂಮ್‌ಗಳು</name>
+  <name xml:lang="am">የbtrfs ክፍሎች</name>
+  <name xml:lang="gu">btrfs વોલ્યુમો</name>
+  <name xml:lang="it">Volumi btrfs</name>
+  <name xml:lang="jv">Volume btrfs</name>
+  <name xml:lang="th">โวลุม btrfs</name>
+  <name xml:lang="ko">btrfs 볼륨</name>
+  <name xml:lang="fa">جلدهای btrfs</name>
+  <name xml:lang="yue">btrfs 儲存卷</name>
+  <name xml:lang="ta">btrfs தொகுதிகள்</name>
+  <name xml:lang="tl">Mga Volume ng btrfs</name>
+  <name xml:lang="sw">Sehemu za hifadhi za btrfs</name>
+  <name xml:lang="pnb">btrfs والیوم</name>
+  <name xml:lang="tr">btrfs Birimleri</name>
+  <name xml:lang="ha">Ma’ajiyar btrfs</name>
+  <name xml:lang="te">btrfs వాల్యూమ్‌లు</name>
+  <name xml:lang="vi">Ổ đĩa btrfs</name>
+  <name xml:lang="mr">btrfs खंड</name>
+  <name xml:lang="pcm">btrfs Volumes</name>
+  <name xml:lang="ja">btrfs ボリューム</name>
+  <name xml:lang="de">btrfs-Datenträger</name>
+  <name xml:lang="ur">btrfs والیوم</name>
+  <name xml:lang="id">Volume btrfs</name>
+  <name xml:lang="ru">Тома btrfs</name>
+  <name xml:lang="pt">Volumes btrfs</name>
+  <name xml:lang="bn">btrfs ভলিউম</name>
+  <name xml:lang="fr">Volumes btrfs</name>
+  <name xml:lang="ar">وحدات تخزين btrfs</name>
+  <name xml:lang="hi">btrfs वॉल्यूम</name>
+  <name xml:lang="zh">btrfs 卷</name>
+  <name xml:lang="es">Volúmenes btrfs</name>
+  <summary>Btrfs status and maintenance</summary>
+  <description>
+    <p>Displays the status of mounted Btrfs filesystems: space allocation, profiles, devices, errors and issues requiring attention.</p>
+  </description>
+  <developer id="io.github.jsunyermias">
+    <name>jsunyermias</name>
+  </developer>
+  <url type="homepage">https://github.com/jsunyermias/BtrfsVolumes</url>
+  <url type="bugtracker">https://github.com/jsunyermias/BtrfsVolumes/issues</url>
+  <url type="vcs-browser">https://github.com/jsunyermias/BtrfsVolumes</url>
+  <url type="translate">https://github.com/jsunyermias/BtrfsVolumes/blob/main/TRANSLATIONS.md</url>
+  <launchable type="desktop-id">io.github.jsunyermias.BtrfsVolumes.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-20"/>
+  </releases>
+</component>

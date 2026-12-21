@@ -1,0 +1,1624 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: btrfs-gtk 0.1.0\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/routines_ui.rs:33
+msgid " (completed successfully)"
+msgstr " (با موفقیت کامل شد)"
+
+#: src/routines.rs:150
+msgid " (configured in {path})"
+msgstr " (پیکربندی‌شده در {path})"
+
+#: src/routines_ui.rs:36
+msgid " (failed with code {c})"
+msgstr " (با کد {c} شکست خورد)"
+
+#: src/storage_ui.rs:21
+msgid " (forced: tries to compress everything)"
+msgstr " (اجباری: می‌کوشد همه چیز را فشرده کند)"
+
+#: src/routines_ui.rs:35
+msgid " (found uncorrectable errors)"
+msgstr " (خطاهای اصلاح‌ناپذیر یافت شد)"
+
+#: src/routines_ui.rs:37
+msgid " (was interrupted)"
+msgstr " (قطع شد)"
+
+#: src/routines.rs:150
+msgid " · Does not include this filesystem{arg0}"
+msgstr " · این سیستم پرونده را در بر ندارد{arg0}"
+
+#: src/storage_ui.rs:51
+msgid " · Out of date: rescan recommended"
+msgstr " · قدیمی: پویش دوباره پیشنهاد می‌شود"
+
+#: src/overview.rs:403
+msgid " · This kernel requires administrator permissions to report errors"
+msgstr " · این هسته برای گزارش خطاها به اجازهٔ مدیر نیاز دارد"
+
+#: src/overview.rs:212
+msgid " · occupies {arg0} on disk"
+msgstr " · {arg0} از دیسک را اشغال می‌کند"
+
+#: src/scrub_ui.rs:287
+msgid " · took {d}"
+msgstr " · {d} طول کشید"
+
+#: src/subvol_ui.rs:203
+msgid ". Enable quotas to see how much space each one uses"
+msgstr ". برای دیدن فضای هر یک، سهمیه‌ها را فعال کنید"
+
+#: src/subvol_ui.rs:206
+msgid ". The default is the filesystem root (ID 5)"
+msgstr ". پیش‌فرض ریشهٔ سیستم پرونده است (ID 5)"
+
+#: src/balance_ui.rs:109
+msgid ": unallocated space has not changed"
+msgstr ": فضای تخصیص‌نیافته تغییر نکرده است"
+
+#: src/balance_ui.rs:108
+msgid ": {arg0} more unallocated"
+msgstr ": {arg0} تخصیص‌نیافتهٔ بیشتر"
+
+#: src/window.rs:1022
+msgid "A compression change is already in progress on this filesystem"
+msgstr "تغییر فشرده‌سازی روی این سیستم پرونده در جریان است"
+
+#: src/storage_ui.rs:111
+msgid "A folder or file"
+msgstr "یک شاخه یا پرونده"
+
+#: src/window.rs:841
+msgid "A quota change is already in progress on this filesystem"
+msgstr "تغییر سهمیه روی این سیستم پرونده در جریان است"
+
+#: src/scrub_ui.rs:293
+msgid "A scrub has never been run"
+msgstr "هرگز بررسی‌ای اجرا نشده است"
+
+#: src/scrub_ui.rs:85
+msgid "A scrub is already running"
+msgstr "یک بررسی در حال اجراست"
+
+#: src/window.rs:95
+msgid "About btrfs Volumes"
+msgstr "دربارهٔ جلدهای btrfs"
+
+#: src/overview.rs:80
+msgid "Activating a swap file"
+msgstr "در حال فعال‌سازی پروندهٔ مبادله"
+
+#: src/overview.rs:76
+msgid "Adding a device"
+msgstr "در حال افزودن دستگاه"
+
+#: src/routines.rs:173
+msgid "Additional timer: {timer}"
+msgstr "زمان‌سنج اضافی: {timer}"
+
+#: src/overview.rs:206
+msgid "Allocated and used space are unknown"
+msgstr "فضای تخصیص‌یافته و استفاده‌شده نامعلوم است"
+
+#: src/ops.rs:311
+msgid "An operation failed"
+msgstr "عملیاتی شکست خورد"
+
+#: src/balance_ui.rs:270
+msgid "Another operation is in progress: {arg0}"
+msgstr "عملیات دیگری در جریان است: {arg0}"
+
+#: src/window.rs:92
+msgid "Appearance"
+msgstr "ظاهر"
+
+#: src/session.rs:350
+msgid "Authentication cancelled"
+msgstr "تأیید هویت لغو شد"
+
+#: src/balance_ui.rs:196
+msgid "Balance"
+msgstr "متوازن‌سازی"
+
+#: src/balance_ui.rs:120
+msgid "Balance failed"
+msgstr "متوازن‌سازی شکست خورد"
+
+#: src/balance_ui.rs:63
+msgid "Balance is no longer being monitored"
+msgstr "متوازن‌سازی دیگر پایش نمی‌شود"
+
+#: src/window.rs:1321
+msgid "Balance of “{title}”"
+msgstr "متوازن‌سازی «{title}»"
+
+#: src/balance_ui.rs:265 src/overview.rs:75
+msgid "Balance paused"
+msgstr "متوازن‌سازی مکث شد"
+
+#: src/balance_ui.rs:258 src/balance_ui.rs:260 src/balance_ui.rs:262
+#: src/overview.rs:74
+msgid "Balance running"
+msgstr "متوازن‌سازی در حال اجرا"
+
+#: src/overview.rs:39
+msgid "Btrfs counts these since the filesystem was created or the counters were reset. See the error types in the device section below."
+msgstr "‏Btrfs این‌ها را از زمان ایجاد سیستم پرونده یا بازنشانی شمارنده‌ها می‌شمارد. انواع خطا را در بخش دستگاه در پایین ببینید."
+
+#: src/window.rs:1413
+msgid "Btrfs status and maintenance"
+msgstr "وضعیت و نگهداری Btrfs"
+
+#: src/window.rs:1219
+msgid "Btrfs will move the contents of underused chunks into other chunks and return their space to “unallocated”. It involves intensive disk access and may take a while. The kernel performs it: it continues even if you close the window, and can be paused or cancelled."
+msgstr "‏Btrfs محتوای قطعه‌های کم‌استفاده را به قطعه‌های دیگر می‌برد و فضایشان را به «تخصیص‌نیافته» برمی‌گرداند. این کار از دیسک بسیار استفاده می‌کند و ممکن است طول بکشد. هسته آن را انجام می‌دهد: حتی با بستن پنجره ادامه می‌یابد و می‌توان آن را مکث داد یا لغو کرد."
+
+#: src/window.rs:628
+msgid "Btrfs will read all data and metadata on the devices. This may take hours and involves intensive disk access. The kernel performs it: it continues even if you close the window, and can be stopped and resumed."
+msgstr "‏Btrfs همهٔ داده‌ها و فراداده‌های دستگاه‌ها را می‌خواند. ممکن است ساعت‌ها طول بکشد و از دیسک بسیار استفاده کند. هسته آن را انجام می‌دهد: حتی با بستن پنجره ادامه می‌یابد و می‌توان آن را متوقف کرد و از سر گرفت."
+
+#: src/window.rs:766
+msgid "Btrfs will track the space used by every subvolume and snapshot. This has a performance cost, especially with many snapshots. Snapper uses quotas if QGROUP is configured."
+msgstr "‏Btrfs فضای هر زیرجلد و تصویر لحظه‌ای را دنبال می‌کند. این کار به‌ویژه با تصاویر لحظه‌ای زیاد از کارایی می‌کاهد. اگر QGROUP پیکربندی شده باشد، Snapper از سهمیه‌ها استفاده می‌کند."
+
+#: src/overview.rs:418
+msgid "By Btrfs device number, as in “btrfs device stats”."
+msgstr "بر اساس شمارهٔ دستگاه Btrfs، مانند «btrfs device stats»."
+
+#: src/balance_ui.rs:265
+msgid "Can be resumed or cancelled"
+msgstr "می‌توان از سر گرفت یا لغو کرد"
+
+#: src/balance_ui.rs:221
+msgid "Cancel"
+msgstr "لغو"
+
+#: src/window.rs:1239
+msgid "Cancel balance?"
+msgstr "متوازن‌سازی لغو شود؟"
+
+#: src/balance_ui.rs:134
+msgid "Cancellation requested, but btrfs did not report the outcome{freed}."
+msgstr "لغو درخواست شد، ولی btrfs نتیجه را گزارش نکرد{freed}."
+
+#: src/balance_ui.rs:117 src/balance_ui.rs:131
+msgid "Cancelled"
+msgstr "لغو شده"
+
+#: src/balance_ui.rs:254
+msgid "Cancelling…"
+msgstr "در حال لغو…"
+
+#: src/scrub_ui.rs:87
+msgid "Cannot scrub while a device is being replaced"
+msgstr "هنگام جایگزینی دستگاه نمی‌توان بررسی کرد"
+
+#: src/balance_ui.rs:84
+msgid "Cannot start a balance: {arg0}"
+msgstr "شروع متوازن‌سازی ممکن نیست: {arg0}"
+
+#: src/balance_ui.rs:269
+msgid "Cannot start now"
+msgstr "اکنون نمی‌توان شروع کرد"
+
+#: src/window.rs:618
+msgid "Check only"
+msgstr "فقط بررسی"
+
+#: src/scrub_ui.rs:221
+msgid "Check scrub status"
+msgstr "دیدن وضعیت بررسی"
+
+#: src/scrub_ui.rs:217
+msgid "Check status"
+msgstr "دیدن وضعیت"
+
+#: src/balance_ui.rs:260 src/balance_ui.rs:266 src/routines_ui.rs:111
+#: src/scrub_ui.rs:282
+msgid "Checking…"
+msgstr "در حال بررسی…"
+
+#: src/overview.rs:459
+msgid "Checksum"
+msgstr "جمع‌آزما"
+
+#: src/window.rs:977
+msgid "Choose a folder"
+msgstr "گزینش یک شاخه"
+
+#: src/window.rs:1421
+msgid "Close"
+msgstr "بستن"
+
+#: src/balance_ui.rs:197
+msgid "Compacts underused chunks and returns their space to “unallocated”. This is not routine maintenance: it is useful when unallocated space is low."
+msgstr "قطعه‌های کم‌استفاده را فشرده می‌کند و فضایشان را به «تخصیص‌نیافته» برمی‌گرداند. این نگهداری معمول نیست: وقتی فضای تخصیص‌نیافته کم است سودمند است."
+
+#: src/ops.rs:313
+msgid "Completed"
+msgstr "کامل شد"
+
+#: src/scrub_ui.rs:72
+msgid "Completed with errors"
+msgstr "با خطا کامل شد"
+
+#: src/ops.rs:312
+msgid "Completed with warnings"
+msgstr "با هشدار کامل شد"
+
+#: src/scrub_ui.rs:74
+msgid "Completed without an error summary"
+msgstr "بدون خلاصهٔ خطا کامل شد"
+
+#: src/scrub_ui.rs:71
+msgid "Completed without errors"
+msgstr "بدون خطا کامل شد"
+
+#: src/balance_ui.rs:118
+msgid "Completed{freed}"
+msgstr "کامل شد{freed}"
+
+#: src/storage_ui.rs:98 src/window.rs:994
+msgid "Compression"
+msgstr "فشرده‌سازی"
+
+#: src/window.rs:1009
+msgid "Compression of “{path}”"
+msgstr "فشرده‌سازی «{path}»"
+
+#: src/window.rs:1037
+msgid "Compression of “{path}”: {arg0}"
+msgstr "فشرده‌سازی «{path}»: {arg0}"
+
+#: src/balance_ui.rs:258
+msgid "Continues even if you close the window"
+msgstr "حتی با بستن پنجره ادامه می‌یابد"
+
+#: src/window.rs:1256
+msgid "Could not cancel balance: {e}"
+msgstr "لغو متوازن‌سازی ممکن نشد: {e}"
+
+#: src/window.rs:1035
+msgid "Could not change compression of “{path}”: {e}"
+msgstr "تغییر فشرده‌سازی «{path}» ممکن نشد: {e}"
+
+#: src/window.rs:1130
+msgid "Could not change {timer}: {e}"
+msgstr "تغییر {timer} ممکن نشد: {e}"
+
+#: src/session.rs:352
+msgid "Could not open the administrator session (code {c})"
+msgstr "باز کردن نشست مدیر ممکن نشد (کد {c})"
+
+#: src/window.rs:1177
+msgid "Could not pause balance: {e}"
+msgstr "مکث متوازن‌سازی ممکن نشد: {e}"
+
+#: src/window.rs:1100
+msgid "Could not query systemd"
+msgstr "پرس‌وجو از systemd ممکن نشد"
+
+#: src/overview.rs:248
+msgid "Could not read"
+msgstr "خواندن ممکن نشد"
+
+#: src/balance_ui.rs:123
+msgid "Could not read the btrfs result."
+msgstr "خواندن نتیجهٔ btrfs ممکن نشد."
+
+#: src/window.rs:1004
+msgid "Could not read the current setting ({e})."
+msgstr "خواندن تنظیم فعلی ممکن نشد ({e})."
+
+#: src/subvol_ui.rs:197
+msgid "Could not read the list"
+msgstr "خواندن فهرست ممکن نشد"
+
+#: src/window.rs:727
+msgid "Could not read the outcome. Check scrub status."
+msgstr "خواندن نتیجه ممکن نشد. وضعیت بررسی را ببینید."
+
+#: src/window.rs:901
+msgid "Could not reload the subvolume list: {e}"
+msgstr "بار کردن دوبارهٔ فهرست زیرجلدها ممکن نشد: {e}"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "ذخیرهٔ ظاهر ممکن نشد"
+
+#: src/i18n.rs:343
+msgid "Could not save language: {error}"
+msgstr "ذخیرهٔ زبان ممکن نشد: {error}"
+
+#: src/session.rs:402
+msgid "Could not send the command to the administrator session: {e}"
+msgstr "فرستادن دستور به نشست مدیر ممکن نشد: {e}"
+
+#: src/window.rs:604
+msgid "Could not stop scrub: {e}"
+msgstr "توقف بررسی ممکن نشد: {e}"
+
+#: src/window.rs:1038
+msgid "Could not verify compression of “{path}”: {e}"
+msgstr "تأیید فشرده‌سازی «{path}» ممکن نشد: {e}"
+
+#: src/storage_ui.rs:174
+msgid "Could not verify quota status"
+msgstr "تأیید وضعیت سهمیه ممکن نشد"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "تیره"
+
+#: src/overview.rs:362
+msgid "Data"
+msgstr "داده"
+
+#: src/window.rs:1240
+msgid "Data already moved stays where it is; the remaining work will not be done. If it is running, the current chunk finishes before stopping."
+msgstr "داده‌های جابه‌جاشده در جای خود می‌مانند؛ باقی کار انجام نمی‌شود. اگر در حال اجرا باشد، قطعهٔ فعلی پیش از توقف کامل می‌شود."
+
+#: src/overview.rs:363
+msgid "Data and metadata"
+msgstr "داده و فراداده"
+
+#: src/window.rs:1202
+msgid "Data chunks to compact"
+msgstr "قطعه‌های داده برای فشرده کردن"
+
+#: src/overview.rs:427
+msgid "Device no. {id}"
+msgstr "دستگاه شمارهٔ {id}"
+
+#: src/overview.rs:31
+msgid "Device no. {id} is missing"
+msgstr "دستگاه شمارهٔ {id} موجود نیست"
+
+#: src/overview.rs:381
+msgid "Device sizes"
+msgstr "اندازهٔ دستگاه‌ها"
+
+#: src/overview.rs:394
+msgid "Devices"
+msgstr "دستگاه‌ها"
+
+#: src/window.rs:776
+msgid "Disable quotas?"
+msgstr "سهمیه‌ها غیرفعال شوند؟"
+
+#: src/storage_ui.rs:85
+msgid "Disabled"
+msgstr "غیرفعال"
+
+#: src/storage_ui.rs:58
+msgid "Disable…"
+msgstr "غیرفعال کردن…"
+
+#: src/overview.rs:358
+msgid "Disk space distribution"
+msgstr "توزیع فضای دیسک"
+
+#: src/ops.rs:215
+msgid "Dismiss"
+msgstr "رد کردن"
+
+#: src/routines.rs:126
+msgid "Distribution timer for {mount}"
+msgstr "زمان‌سنج توزیع برای {mount}"
+
+#: src/window.rs:619
+msgid "Does not try to repair damaged data"
+msgstr "برای تعمیر داده‌های آسیب‌دیده تلاش نمی‌کند"
+
+#: src/window.rs:1195
+msgid "Empty only"
+msgstr "فقط خالی‌ها"
+
+#: src/window.rs:765
+msgid "Enable quotas?"
+msgstr "سهمیه‌ها فعال شوند؟"
+
+#: src/storage_ui.rs:48
+msgid "Enabled"
+msgstr "فعال"
+
+#: src/storage_ui.rs:48
+msgid "Enabled (simple)"
+msgstr "فعال (ساده)"
+
+#: src/routines_ui.rs:27
+msgid "Enabled, but the timer is not running"
+msgstr "فعال است، ولی زمان‌سنج در حال اجرا نیست"
+
+#: src/storage_ui.rs:87
+msgid "Enable…"
+msgstr "فعال کردن…"
+
+#: src/scrub_ui.rs:259
+msgid "Errors"
+msgstr "خطاها"
+
+#: src/overview.rs:417
+msgid "Errors per device"
+msgstr "خطاهای هر دستگاه"
+
+#: src/overview.rs:465
+msgid "Features"
+msgstr "قابلیت‌ها"
+
+#: src/balance_ui.rs:254 src/balance_ui.rs:256
+msgid "Finishing the current chunk"
+msgstr "در حال تمام کردن قطعهٔ فعلی"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "پیروی از سیستم"
+
+#: src/window.rs:1421
+msgid "General"
+msgstr "عمومی"
+
+#: src/routines_ui.rs:43
+msgid "Has not run yet"
+msgstr "هنوز اجرا نشده"
+
+#: src/window.rs:1203
+msgid "Higher: frees more space and takes longer"
+msgstr "بیشتر: فضای بیشتری آزاد می‌کند و بیشتر طول می‌کشد"
+
+#: src/overview.rs:51
+msgid "If Btrfs needs a new metadata chunk ({arg0} on disk) and there is no room, it will report “no space” even if there is space in data chunks. A balance (under “Maintenance”) can compact underused chunks and free space."
+msgstr "اگر Btrfs به قطعهٔ فرادادهٔ جدیدی ({arg0} روی دیسک) نیاز داشته باشد و جا نباشد، حتی با وجود فضا در قطعه‌های داده «نبود فضا» را گزارش می‌کند. متوازن‌سازی (در «نگهداری») می‌تواند قطعه‌های کم‌استفاده را فشرده و فضا آزاد کند."
+
+#: src/window.rs:1208
+msgid "Include metadata"
+msgstr "شامل فراداده"
+
+#: src/overview.rs:450
+msgid "Information"
+msgstr "اطّلاعات"
+
+#: src/window.rs:725
+msgid "Interrupted; can be resumed"
+msgstr "قطع شد؛ می‌توان از سر گرفت"
+
+#: src/window.rs:1006
+msgid "It currently has its own setting: {c}."
+msgstr "اکنون تنظیم ویژهٔ خود را دارد: {c}."
+
+#: src/window.rs:1005
+msgid "It currently uses the mount setting."
+msgstr "اکنون از تنظیم سوار کردن استفاده می‌کند."
+
+#: src/window.rs:1421 src/window.rs:94
+msgid "Keyboard shortcuts"
+msgstr "میان‌برهای صفحه‌کلید"
+
+#: src/overview.rs:452
+msgid "Label"
+msgstr "برچسب"
+
+#: src/window.rs:93 src/window.rs:97
+msgid "Language"
+msgstr "زبان"
+
+#: src/i18n.rs:340
+msgid "Language saved. Restart the application to apply it."
+msgstr "زبان ذخیره شد. برای اعمال آن برنامه را دوباره باز کنید."
+
+#: src/scrub_ui.rs:290
+msgid "Last scrub completed"
+msgstr "آخرین بررسی کامل شد"
+
+#: src/scrub_ui.rs:292
+msgid "Last scrub interrupted"
+msgstr "آخرین بررسی قطع شد"
+
+#: src/scrub_ui.rs:291
+msgid "Last scrub stopped"
+msgstr "آخرین بررسی متوقف شد"
+
+#: src/routines_ui.rs:41
+msgid "Last: {arg0}{result}"
+msgstr "آخرین: {arg0}{result}"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "روشن"
+
+#: src/window.rs:100
+msgid "Main menu"
+msgstr "منوی اصلی"
+
+#: src/window.rs:131
+msgid "Maintenance"
+msgstr "نگهداری"
+
+#: src/window.rs:228
+msgid "Maintenance requires administrator permissions"
+msgstr "نگهداری به اجازهٔ مدیر نیاز دارد"
+
+#: src/overview.rs:364
+msgid "Metadata"
+msgstr "فراداده"
+
+#: src/overview.rs:425
+msgid "Missing · {sub}"
+msgstr "ناموجود · {sub}"
+
+#: src/balance_ui.rs:218
+msgid "Monitor progress"
+msgstr "پایش پیشرفت"
+
+#: src/balance_ui.rs:128 src/window.rs:1361 src/window.rs:712
+msgid "Monitoring stopped"
+msgstr "پایش متوقف شد"
+
+#: src/storage_ui.rs:102
+msgid "Mount option"
+msgstr "گزینهٔ سوار کردن"
+
+#: src/overview.rs:454
+msgid "Mount point"
+msgid_plural "Mount points"
+msgstr[0] "نقطهٔ سوار کردن"
+msgstr[1] "نقطه‌های سوار کردن"
+
+#: src/window.rs:987
+msgid "Mount setting"
+msgstr "تنظیم سوار کردن"
+
+#: src/overview.rs:330
+msgid "Needs attention"
+msgstr "نیازمند توجه"
+
+#: src/routines_ui.rs:26
+msgid "Next: {arg0}"
+msgstr "بعدی: {arg0}"
+
+#: src/session.rs:460
+msgid "No administrator session"
+msgstr "بدون نشست مدیر"
+
+#: src/balance_ui.rs:272
+msgid "No balance running"
+msgstr "متوازن‌سازی در حال اجرا نیست"
+
+#: src/balance_ui.rs:86
+msgid "No balance to cancel"
+msgstr "متوازن‌سازی برای لغو نیست"
+
+#: src/storage_ui.rs:105
+msgid "No compression (mount “compress” option)"
+msgstr "بدون فشرده‌سازی (گزینهٔ سوار کردن «compress»)"
+
+#: src/overview.rs:423
+msgid "No data"
+msgstr "بدون داده"
+
+#: src/overview.rs:265 src/scrub_ui.rs:38
+msgid "No errors"
+msgstr "بدون خطا"
+
+#: src/overview.rs:452
+msgid "No label"
+msgstr "بدون برچسب"
+
+#: src/balance_ui.rs:116 src/balance_ui.rs:133 src/balance_ui.rs:142
+#: src/window.rs:727
+msgid "No longer running"
+msgstr "دیگر در حال اجرا نیست"
+
+#: src/routines_ui.rs:137
+msgid "No maintenance timers"
+msgstr "بدون زمان‌سنج نگهداری"
+
+#: src/window.rs:141
+msgid "No mounted Btrfs filesystems"
+msgstr "هیچ سیستم پروندهٔ Btrfs سوار نشده است"
+
+#: src/balance_ui.rs:85
+msgid "No paused balance to resume"
+msgstr "متوازن‌سازی مکث‌شده‌ای برای از سر گرفتن نیست"
+
+#: src/overview.rs:462
+msgid "Node and sector size"
+msgstr "اندازهٔ گره و قطاع"
+
+#: src/window.rs:987
+msgid "None"
+msgstr "هیچ‌کدام"
+
+#: src/session.rs:351
+msgid "Not authorized"
+msgstr "مجاز نیست"
+
+#: src/storage_ui.rs:99
+msgid "Only affects future writes; existing data is unchanged."
+msgstr "فقط بر نوشتن‌های آینده اثر دارد؛ داده‌های موجود تغییر نمی‌کنند."
+
+#: src/overview.rs:343
+msgid "Operation in progress"
+msgstr "عملیات در جریان است"
+
+#: src/balance_ui.rs:219
+msgid "Pause"
+msgstr "مکث"
+
+#: src/balance_ui.rs:136
+msgid "Pause not confirmed"
+msgstr "مکث تأیید نشد"
+
+#: src/balance_ui.rs:115 src/balance_ui.rs:127
+msgid "Paused; can be resumed"
+msgstr "مکث شده؛ می‌توان از سر گرفت"
+
+#: src/balance_ui.rs:256
+msgid "Pausing…"
+msgstr "در حال مکث…"
+
+#: src/routines.rs:157 src/routines.rs:180
+msgid "Periodic balance"
+msgstr "متوازن‌سازی دوره‌ای"
+
+#: src/routines.rs:125 src/routines.rs:157 src/routines.rs:180
+msgid "Periodic scrub"
+msgstr "بررسی دوره‌ای"
+
+#: src/scrub_ui.rs:283
+msgid "Press refresh to check"
+msgstr "برای بررسی، نوسازی را بزنید"
+
+#: src/balance_ui.rs:262
+msgid "Press “Monitor progress” to see how much remains"
+msgstr "برای دیدن مقدار باقی‌مانده «پایش پیشرفت» را بزنید"
+
+#: src/window.rs:1373
+msgid "Previous balance of “{title}”: {message}"
+msgstr "متوازن‌سازی پیشین «{title}»: {message}"
+
+#: src/storage_ui.rs:127
+msgid "Quota group {l}/{id}"
+msgstr "گروه سهمیهٔ {l}/{id}"
+
+#: src/storage_ui.rs:42
+msgid "Quotas"
+msgstr "سهمیه‌ها"
+
+#: src/overview.rs:44
+msgid "Quotas are out of date"
+msgstr "سهمیه‌ها قدیمی‌اند"
+
+#: src/storage_ui.rs:171 src/window.rs:800
+msgid "Quotas disabled"
+msgstr "سهمیه‌ها غیرفعال شدند"
+
+#: src/storage_ui.rs:170 src/window.rs:800
+msgid "Quotas enabled"
+msgstr "سهمیه‌ها فعال شدند"
+
+#: src/subvol_ui.rs:196
+msgid "Reading the list…"
+msgstr "در حال خواندن فهرست…"
+
+#: src/scrub_ui.rs:208
+msgid "Reads all data and metadata and verifies their checksums. With redundant copies (DUP, RAID1…), it repairs damaged data."
+msgstr "همهٔ داده‌ها و فراداده‌ها را می‌خواند و جمع‌آزمایشان را تأیید می‌کند. با نسخه‌های افزونه (DUP، ‏RAID1…) داده‌های آسیب‌دیده را تعمیر می‌کند."
+
+#: src/window.rs:1421
+msgid "Refresh"
+msgstr "نوسازی"
+
+#: src/subvol_ui.rs:95
+msgid "Reload the list"
+msgstr "بار کردن دوبارهٔ فهرست"
+
+#: src/overview.rs:77
+msgid "Removing a device"
+msgstr "در حال برداشتن دستگاه"
+
+#: src/overview.rs:78
+msgid "Replacing a device"
+msgstr "در حال جایگزینی دستگاه"
+
+#: src/routines_ui.rs:83
+msgid "Reported by {arg0}. Check scrub status under “Maintenance” for details."
+msgstr "گزارش‌شده توسط {arg0}. برای جزئیات وضعیت بررسی را در «نگهداری» ببینید."
+
+#: src/storage_ui.rs:57
+msgid "Rescan"
+msgstr "پویش دوباره"
+
+#: src/window.rs:783
+msgid "Rescanning quotas in the background"
+msgstr "در حال پویش دوبارهٔ سهمیه‌ها در پس‌زمینه"
+
+#: src/overview.rs:79
+msgid "Resizing"
+msgstr "در حال تغییر اندازه"
+
+#: src/balance_ui.rs:220 src/scrub_ui.rs:224
+msgid "Resume"
+msgstr "از سر گیری"
+
+#: src/scrub_ui.rs:286
+msgid "Resumed on {when}"
+msgstr "از سر گرفته شد در {when}"
+
+#: src/subvol_ui.rs:197
+msgid "Retry"
+msgstr "تلاش دوباره"
+
+#: src/routines_ui.rs:96
+msgid "Routines"
+msgstr "کارها"
+
+#: src/scrub_ui.rs:207
+msgid "Scrub"
+msgstr "بررسی"
+
+#: src/window.rs:686
+msgid "Scrub of “{title}”"
+msgstr "بررسی «{title}»"
+
+#: src/scrub_ui.rs:289 src/window.rs:457
+msgid "Scrub running"
+msgstr "بررسی در حال اجرا"
+
+#: src/subvol_ui.rs:101
+msgid "Show"
+msgstr "نمایش"
+
+#: src/window.rs:216
+msgid "Simulated data: read-only"
+msgstr "دادهٔ شبیه‌سازی‌شده: فقط خواندنی"
+
+#: src/subvol_ui.rs:244
+msgid "Snapshots without a source"
+msgstr "تصاویر لحظه‌ای بدون منبع"
+
+#: src/overview.rs:353
+msgid "Space"
+msgstr "فضا"
+
+#: src/window.rs:1218
+msgid "Start a balance on “{arg0}”?"
+msgstr "متوازن‌سازی روی «{arg0}» شروع شود؟"
+
+#: src/window.rs:627
+msgid "Start a scrub on “{arg0}”?"
+msgstr "بررسی روی «{arg0}» شروع شود؟"
+
+#: src/scrub_ui.rs:286
+msgid "Started on {when}"
+msgstr "شروع شد در {when}"
+
+#: src/balance_ui.rs:217 src/scrub_ui.rs:222
+msgid "Start…"
+msgstr "شروع…"
+
+#: src/window.rs:130 src/window.rs:153
+msgid "Status"
+msgstr "وضعیت"
+
+#: src/scrub_ui.rs:223
+msgid "Stop"
+msgstr "توقّف"
+
+#: src/window.rs:724
+msgid "Stopped; can be resumed"
+msgstr "متوقف شد؛ می‌توان از سر گرفت"
+
+#: src/window.rs:777
+msgid "Subvolume sizes are no longer tracked and limits that depend on quotas, such as Snapper space limits (SPACE_LIMIT), are lost."
+msgstr "اندازهٔ زیرجلدها دیگر دنبال نمی‌شود و محدودیت‌های وابسته به سهمیه، مانند محدودیت فضای Snapper ‏(SPACE_LIMIT)، از دست می‌روند."
+
+#: src/subvol_ui.rs:100
+msgid "Subvolumes"
+msgstr "زیرجلدها"
+
+#: src/balance_ui.rs:138
+msgid "Successful completion not confirmed"
+msgstr "پایان موفق تأیید نشد"
+
+#: src/overview.rs:365
+msgid "System"
+msgstr "سیستم"
+
+#: src/i18n.rs:365
+msgid "System language"
+msgstr "زبان سیستم"
+
+#: src/session.rs:274
+msgid "The administrator session has closed"
+msgstr "نشست مدیر بسته شد"
+
+#: src/window.rs:938
+msgid "The administrator session has closed: “Maintenance” is locked again"
+msgstr "نشست مدیر بسته شد: «نگهداری» دوباره قفل است"
+
+#: src/session.rs:271
+msgid "The app is read-only with simulated data (BTRFS_GTK_ROOT)"
+msgstr "برنامه با دادهٔ شبیه‌سازی‌شده فقط خواندنی است (BTRFS_GTK_ROOT)"
+
+#: src/window.rs:1362
+msgid "The balance continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "متوازن‌سازی در هسته ادامه دارد. برای از سر گرفتن پایش، قفل «نگهداری» را باز کنید."
+
+#: src/routines_ui.rs:138
+msgid "The distribution does not provide any for Btrfs; the btrfsmaintenance package adds them. If you create a timer whose service runs btrfs scrub or btrfs balance on this filesystem, it will appear here."
+msgstr "توزیع هیچ زمان‌سنجی برای Btrfs فراهم نمی‌کند؛ بستهٔ btrfsmaintenance آن‌ها را می‌افزاید. اگر زمان‌سنجی بسازید که خدمتش btrfs scrub یا btrfs balance را روی این سیستم پرونده اجرا کند، اینجا نمایان می‌شود."
+
+#: src/overview.rs:32
+msgid "The kernel cannot find it. Depending on the profile, the filesystem may continue operating in degraded mode or may not allow writes."
+msgstr "هسته آن را نمی‌یابد. بسته به نمایه، سیستم پرونده ممکن است در حالت تنزل‌یافته ادامه دهد یا اجازهٔ نوشتن ندهد."
+
+#: src/overview.rs:344
+msgid "The kernel performs this operation; it continues even if you close the window."
+msgstr "هسته این عملیات را انجام می‌دهد؛ حتی با بستن پنجره ادامه می‌یابد."
+
+#: src/routines_ui.rs:86
+msgid "The last run of “{arg0}” failed"
+msgstr "آخرین اجرای «{arg0}» شکست خورد"
+
+#: src/routines_ui.rs:82
+msgid "The last scheduled scrub found uncorrectable errors"
+msgstr "آخرین بررسی زمان‌بندی‌شده خطاهای اصلاح‌ناپذیر یافت"
+
+#: src/overview.rs:27
+msgid "The last scrub found errors"
+msgstr "آخرین بررسی خطاهایی یافت"
+
+#: src/session.rs:310
+msgid "The operation is no longer running"
+msgstr "عملیات دیگر در حال اجرا نیست"
+
+#: src/balance_ui.rs:123
+msgid "The outcome is unknown"
+msgstr "نتیجه نامعلوم است"
+
+#: src/balance_ui.rs:143
+msgid "The outcome is unknown: btrfs only reports it to the process that started it{freed}."
+msgstr "نتیجه نامعلوم است: btrfs آن را فقط به فرایند آغازکننده گزارش می‌کند{freed}."
+
+#: src/window.rs:713
+msgid "The scrub continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "بررسی در هسته ادامه دارد. برای از سر گرفتن پایش، قفل «نگهداری» را باز کنید."
+
+#: src/window.rs:737
+msgid "The scrub is no longer running; check its status"
+msgstr "بررسی دیگر در حال اجرا نیست؛ وضعیتش را ببینید"
+
+#: src/subvol_ui.rs:244
+msgid "The subvolume they were created from no longer exists"
+msgstr "زیرجلدی که از آن ساخته شده‌اند دیگر وجود ندارد"
+
+#: src/storage_ui.rs:81
+msgid "This kernel does not expose it in /sys, or it could not be read."
+msgstr "این هسته آن را در ‎/sys ارائه نمی‌کند، یا خواندنش ممکن نشد."
+
+#: src/storage_ui.rs:86
+msgid "Track the space used by each subvolume and snapshot, at a performance cost."
+msgstr "فضای هر زیرجلد و تصویر لحظه‌ای را به بهای کارایی دنبال می‌کند."
+
+#: src/overview.rs:372
+msgid "Unallocated"
+msgstr "تخصیص‌نیافته"
+
+#: src/overview.rs:50
+msgid "Unallocated space is low ({arg0})"
+msgstr "فضای تخصیص‌نیافته کم است ({arg0})"
+
+#: src/subvol.rs:124
+msgid "Unexpected response from btrfs subvolume list"
+msgstr "پاسخ نامنتظره از btrfs subvolume list"
+
+#: src/session.rs:440
+msgid "Unexpected response from the administrator session"
+msgstr "پاسخ نامنتظره از نشست مدیر"
+
+#: src/overview.rs:399
+msgid "Unknown size"
+msgstr "اندازهٔ نامعلوم"
+
+#: src/storage_ui.rs:128
+msgid "Unknown sizes"
+msgstr "اندازه‌های نامعلوم"
+
+#: src/balance_ui.rs:129 src/scrub_ui.rs:283
+msgid "Unknown status"
+msgstr "وضعیت نامعلوم"
+
+#: src/overview.rs:375
+msgid "Unknown: a device size, chunk type or occupied space is missing"
+msgstr "نامعلوم: اندازهٔ دستگاه، نوع قطعه یا فضای اشغال‌شده در دست نیست"
+
+#: src/window.rs:221
+msgid "Unlock"
+msgstr "گشودن قفل"
+
+#: src/window.rs:229
+msgid "Unlocking asks for your password once. It applies to this entire tab while the app is open."
+msgstr "باز کردن قفل یک بار گذرواژه می‌خواهد و تا وقتی برنامه باز است برای کل این زبانه معتبر است."
+
+#: src/scrub_ui.rs:294
+msgid "Unrecognized status"
+msgstr "وضعیت ناشناخته"
+
+#: src/window.rs:1196
+msgid "Used < 10%"
+msgstr "استفاده < 10٪"
+
+#: src/window.rs:1197
+msgid "Used < 25%"
+msgstr "استفاده < 25٪"
+
+#: src/window.rs:1198
+msgid "Used < 50%"
+msgstr "استفاده < 50٪"
+
+#: src/window.rs:1209
+msgid "Usually unnecessary"
+msgstr "معمولاً لازم نیست"
+
+#: src/storage_ui.rs:112
+msgid "View or change its own compression (btrfs property)"
+msgstr "دیدن یا تغییر فشرده‌سازی ویژهٔ آن (btrfs property)"
+
+#: src/ops.rs:201
+msgid "Waiting for authorization…"
+msgstr "در انتظار اجازه…"
+
+#: src/ops.rs:212
+msgid "Warnings"
+msgstr "هشدارها"
+
+#: src/ops.rs:403
+msgid "Warnings ({arg0})"
+msgstr "هشدارها ({arg0})"
+
+#: src/window.rs:142
+msgid "When you mount one, it will appear here."
+msgstr "وقتی یکی را سوار کنید، اینجا نمایان می‌شود."
+
+#: src/storage_ui.rs:80
+msgid "Whether quotas are enabled is unknown"
+msgstr "معلوم نیست سهمیه‌ها فعال‌اند یا نه"
+
+#: src/window.rs:217
+msgid "With BTRFS_GTK_ROOT, the app displays data from that path, not the live system: it does not ask for a password or change anything."
+msgstr "با BTRFS_GTK_ROOT، برنامه دادهٔ آن مسیر را نشان می‌دهد، نه سیستم زنده را: گذرواژه نمی‌خواهد و چیزی را تغییر نمی‌دهد."
+
+#: src/window.rs:1012
+msgid "_Apply"
+msgstr "_اعمال"
+
+#: src/window.rs:1012 src/window.rs:1221 src/window.rs:630 src/window.rs:790
+msgid "_Cancel"
+msgstr "_لغو"
+
+#: src/window.rs:1242
+msgid "_Cancel balance"
+msgstr "_لغو متوازن‌سازی"
+
+#: src/window.rs:1242
+msgid "_Continue"
+msgstr "_ادامه"
+
+#: src/window.rs:778
+msgid "_Disable"
+msgstr "_غیرفعال کردن"
+
+#: src/window.rs:767
+msgid "_Enable"
+msgstr "_فعال کردن"
+
+#: src/window.rs:1221 src/window.rs:630
+msgid "_Start"
+msgstr "_شروع"
+
+#: src/main.rs:24
+msgid "btrfs Volumes"
+msgstr "جلدهای btrfs"
+
+#: src/scrub_ui.rs:37
+msgid "btrfs did not report an error summary"
+msgstr "‏btrfs خلاصهٔ خطا گزارش نکرد"
+
+#: src/scrub_ui.rs:75
+msgid "btrfs did not report an error summary: it is unknown whether errors were found. Check scrub status."
+msgstr "‏btrfs خلاصهٔ خطا گزارش نکرد: معلوم نیست خطایی یافت شده یا نه. وضعیت بررسی را ببینید."
+
+#: src/storage_ui.rs:202
+msgid "btrfs did not report the resulting compression"
+msgstr "‏btrfs فشرده‌سازی نهایی را گزارش نکرد"
+
+#: src/balance_ui.rs:139
+msgid "btrfs did not return its result{freed}."
+msgstr "‏btrfs نتیجهٔ خود را برنگرداند{freed}."
+
+#: src/balance_ui.rs:136
+msgid "btrfs does not show it as paused."
+msgstr "‏btrfs آن را مکث‌شده نشان نمی‌دهد."
+
+#: src/storage_ui.rs:149
+msgid "btrfs exited with code {arg0}"
+msgstr "‏btrfs با کد {arg0} پایان یافت"
+
+#: src/session.rs:438
+msgid "btrfs exited with code {code}"
+msgstr "‏btrfs با کد {code} پایان یافت"
+
+#: src/balance_ui.rs:121
+msgid "btrfs exited with code {c}."
+msgstr "‏btrfs با کد {c} پایان یافت."
+
+#: src/storage_ui.rs:172
+msgid "btrfs reported no error, but quotas are still disabled"
+msgstr "‏btrfs خطایی گزارش نکرد، ولی سهمیه‌ها همچنان غیرفعال‌اند"
+
+#: src/storage_ui.rs:173
+msgid "btrfs reported no error, but quotas are still enabled"
+msgstr "‏btrfs خطایی گزارش نکرد، ولی سهمیه‌ها همچنان فعال‌اند"
+
+#: src/storage_ui.rs:209
+msgid "btrfs reported no error, but the path still uses the mount compression setting"
+msgstr "‏btrfs خطایی گزارش نکرد، ولی مسیر همچنان از تنظیم فشرده‌سازی سوار کردن استفاده می‌کند"
+
+#: src/storage_ui.rs:210
+msgid "btrfs reported no error, but the resulting compression is “{v}”"
+msgstr "‏btrfs خطایی گزارش نکرد، ولی فشرده‌سازی نهایی «{v}» است"
+
+#: src/balance_ui.rs:129
+msgid "btrfs returned an unrecognized response."
+msgstr "‏btrfs پاسخ ناشناخته‌ای برگرداند."
+
+#: src/balance_ui.rs:116
+msgid "btrfs says it was paused, but it does not appear paused."
+msgstr "‏btrfs می‌گوید مکث شده، ولی چنین به نظر نمی‌رسد."
+
+#: src/balance_ui.rs:128
+msgid "btrfs still reports that it is running."
+msgstr "‏btrfs همچنان گزارش می‌دهد که در حال اجراست."
+
+#: src/routines.rs:145
+msgid "btrfsmaintenance, for all filesystems it configures"
+msgstr "‏btrfsmaintenance، برای همهٔ سیستم‌های پرونده‌ای که پیکربندی می‌کند"
+
+#: src/scrub.rs:215
+msgid "checksum"
+msgstr "جمع‌آزما"
+
+#: src/overview.rs:271
+msgid "corruption (checksum)"
+msgstr "خرابی (جمع‌آزما)"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression"
+msgstr "خواندن فشرده‌سازی نهایی ممکن نشد"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression ({err})"
+msgstr "خواندن فشرده‌سازی نهایی ممکن نشد ({err})"
+
+#: src/routines.rs:191
+msgid "daily"
+msgstr "روزانه"
+
+#: src/subvol_ui.rs:62
+msgid "default"
+msgstr "پیش‌فرض"
+
+#: src/routines.rs:194
+msgid "disabled in its configuration"
+msgstr "در پیکربندی خود غیرفعال است"
+
+#: src/overview.rs:270
+msgid "flush"
+msgstr "تخلیهٔ حافظهٔ نهان"
+
+#: src/overview.rs:272
+msgid "generation"
+msgstr "نسل"
+
+#: src/routines.rs:193
+msgid "monthly"
+msgstr "ماهانه"
+
+#: src/session.rs:341
+msgid "no input"
+msgstr "بدون ورودی"
+
+#: src/session.rs:342
+msgid "no output"
+msgstr "بدون خروجی"
+
+#: src/overview.rs:269 src/scrub.rs:216
+msgid "read"
+msgstr "خواندن"
+
+#: src/subvol_ui.rs:65
+msgid "read-only"
+msgstr "فقط خواندنی"
+
+#: src/subvol_ui.rs:71
+msgid "snapshot of {arg0}"
+msgstr "تصویر لحظه‌ای از {arg0}"
+
+#: src/scrub.rs:218
+msgid "superblock"
+msgstr "ابربلوک"
+
+#: src/routines_ui.rs:97
+msgid "systemd timers running btrfs scrub or btrfs balance on this filesystem: distribution timers and any you add."
+msgstr "زمان‌سنج‌های systemd که btrfs scrub یا btrfs balance را روی این سیستم پرونده اجرا می‌کنند: زمان‌سنج‌های توزیع و آن‌هایی که شما می‌افزایید."
+
+#: src/scrub.rs:219
+msgid "total"
+msgstr "مجموع"
+
+#: src/storage_ui.rs:186
+msgid "unrecognized btrfs response: “{arg0}”"
+msgstr "پاسخ ناشناختهٔ btrfs: «{arg0}»"
+
+#: src/storage_ui.rs:185
+msgid "unrecognized btrfs response: “{line}”"
+msgstr "پاسخ ناشناختهٔ btrfs: «{line}»"
+
+#: src/storage_ui.rs:193
+msgid "unrecognized compression: “{v}”"
+msgstr "فشرده‌سازی ناشناخته: «{v}»"
+
+#: src/scrub.rs:217
+msgid "verification"
+msgstr "تأیید"
+
+#: src/routines.rs:192
+msgid "weekly"
+msgstr "هفتگی"
+
+#: src/overview.rs:268
+msgid "write"
+msgstr "نوشتن"
+
+#: src/storage_ui.rs:17
+msgid "{alg}, level {level}"
+msgstr "{alg}، سطح {level}"
+
+#: src/overview.rs:205
+msgid "{arg0} allocated; used space is unknown"
+msgstr "{arg0} تخصیص‌یافته؛ فضای استفاده‌شده نامعلوم است"
+
+#: src/routines_ui.rs:87
+msgid "{arg0} ended with “{res}” (code {code}). See the system log (journalctl -u {arg1}) for details."
+msgstr "{arg0} با «{res}» پایان یافت (کد {code}). برای جزئیات گزارش سیستم (journalctl -u {arg1}) را ببینید."
+
+#: src/storage_ui.rs:160
+msgid "{arg0} exclusive"
+msgstr "{arg0} انحصاری"
+
+#: src/overview.rs:374
+msgid "{arg0} free for new chunks of any type"
+msgstr "{arg0} آزاد برای قطعه‌های جدید از هر نوع"
+
+#: src/scrub_ui.rs:331
+msgid "{arg0} of {arg1}"
+msgstr "{arg0} از {arg1}"
+
+#: src/storage_ui.rs:49
+msgid "{arg0} quota groups"
+msgstr "{arg0} گروه سهمیه"
+
+#: src/storage_ui.rs:159
+msgid "{arg0} referenced"
+msgstr "{arg0} ارجاع‌شده"
+
+#: src/storage_ui.rs:158
+msgid "{arg0} referenced, {arg1} exclusive"
+msgstr "{arg0} ارجاع‌شده، {arg1} انحصاری"
+
+#: src/overview.rs:203
+msgid "{arg0} used of {arg1} allocated"
+msgstr "{arg0} از {arg1} تخصیص‌یافته استفاده شده"
+
+#: src/overview.rs:204
+msgid "{arg0} used; allocated space is unknown"
+msgstr "{arg0} استفاده‌شده؛ فضای تخصیص‌یافته نامعلوم است"
+
+#: src/scrub_ui.rs:48
+msgid "{c} corrected"
+msgstr "{c} اصلاح شد"
+
+#: src/balance_ui.rs:314
+msgid "{c} of about {e} chunks"
+msgstr "{c} از حدود {e} قطعه"
+
+#: src/balance_ui.rs:320
+msgid "{l}% remaining"
+msgstr "{l}٪ باقی مانده"
+
+#: src/window.rs:1010
+msgid "{now} The change only affects future writes. “None” disables compression even if the mount enables it."
+msgstr "{now} تغییر فقط بر نوشتن‌های آینده اثر دارد. «هیچ‌کدام» فشرده‌سازی را غیرفعال می‌کند، حتی اگر سوار کردن آن را فعال کند."
+
+#: src/balance_ui.rs:317
+msgid "{n} considered"
+msgstr "{n} بررسی شد"
+
+#: src/overview.rs:38
+msgid "{n} disk error recorded"
+msgid_plural "{n} disk errors recorded"
+msgstr[0] "{n} خطای دیسک ثبت شده"
+msgstr[1] "{n} خطای دیسک ثبت شده"
+
+#: src/ops.rs:310
+msgid "{n} operations in progress"
+msgstr "{n} عملیات در جریان"
+
+#: src/subvol_ui.rs:226
+msgid "{n} snapshot"
+msgid_plural "{n} snapshots"
+msgstr[0] "{n} تصویر لحظه‌ای"
+msgstr[1] "{n} تصویر لحظه‌ای"
+
+#: src/subvol_ui.rs:201
+msgid "{n} subvolume"
+msgid_plural "{n} subvolumes"
+msgstr[0] "{n} زیرجلد"
+msgstr[1] "{n} زیرجلد"
+
+#: src/scrub_ui.rs:289
+msgid "{started} · continues even if you close the window"
+msgstr "{started} · حتی با بستن پنجره ادامه می‌یابد"
+
+#: src/scrub_ui.rs:291 src/scrub_ui.rs:292
+msgid "{started}{lasted} · can be resumed"
+msgstr "{started}{lasted} · می‌توان از سر گرفت"
+
+#: src/overview.rs:65
+msgid "{summary}. Btrfs corrected them using another copy; if they recur, the device may be failing."
+msgstr "{summary}. ‏Btrfs آن‌ها را با نسخه‌ای دیگر اصلاح کرد؛ اگر تکرار شوند، ممکن است دستگاه رو به خرابی باشد."
+
+#: src/overview.rs:67
+msgid "{summary}. Btrfs does not indicate that they were corrected. Check scrub status under “Maintenance”; if they recur, the device may be failing."
+msgstr "{summary}. ‏Btrfs نشان نمی‌دهد که اصلاح شده باشند. وضعیت بررسی را در «نگهداری» ببینید؛ اگر تکرار شوند، ممکن است دستگاه رو به خرابی باشد."
+
+#: src/overview.rs:63
+msgid "{summary}. Uncorrectable errors indicate damaged data without a good copy: recover those files from a backup."
+msgstr "{summary}. خطاهای اصلاح‌ناپذیر نشانهٔ دادهٔ آسیب‌دیدهٔ بدون نسخهٔ سالم‌اند: آن پرونده‌ها را از پشتیبان بازیابی کنید."
+
+#: src/scrub_ui.rs:334
+msgid "{t} remaining"
+msgstr "{t} باقی مانده"
+
+#: src/scrub_ui.rs:51
+msgid "{u} uncorrected"
+msgstr "{u} اصلاح نشد"
+
+#: src/window.rs:1127
+msgid "“Maintenance” is locked"
+msgstr "«نگهداری» قفل است"
+
+#: src/i18n.rs:372
+msgctxt "language autonym"
+msgid "English"
+msgstr "فارسی"
+
+# TODO: translate (English fallback)
+#: src/management.rs:152
+msgid "Add device"
+msgstr "Add device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:109
+msgid "Allow writing"
+msgstr "Allow writing"
+
+# TODO: translate (English fallback)
+#: src/management.rs:304
+msgid "Apply"
+msgstr "Apply"
+
+# TODO: translate (English fallback)
+#: src/management.rs:165
+msgid "Backups"
+msgstr "Backups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:119
+msgid "Change label"
+msgstr "Change label"
+
+# TODO: translate (English fallback)
+#: src/management.rs:141
+msgid "Clear stale quota groups"
+msgstr "Clear stale quota groups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:270
+msgid "Continue"
+msgstr "Continue"
+
+# TODO: translate (English fallback)
+#: src/management.rs:158
+msgid "Convert data profile"
+msgstr "Convert data profile"
+
+# TODO: translate (English fallback)
+#: src/management.rs:99
+msgid "Create read-only snapshot"
+msgstr "Create read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:94
+msgid "Create subvolume"
+msgstr "Create subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:131
+msgid "Create swap file"
+msgstr "Create swap file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:105
+msgid "Create writable snapshot"
+msgstr "Create writable snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:195
+msgid "Data on the new device may be lost. Check the device carefully."
+msgstr "Data on the new device may be lost. Check the device carefully."
+
+# TODO: translate (English fallback)
+#: src/management.rs:134
+msgid "Defragment folder"
+msgstr "Defragment folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:117
+msgid "Delete subvolume"
+msgstr "Delete subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:185
+msgid "Destination folder"
+msgstr "Destination folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:150
+msgid "Device ID"
+msgstr "Device ID"
+
+# TODO: translate (English fallback)
+#: src/management.rs:151
+msgid "Device IDs"
+msgstr "Device IDs"
+
+# TODO: translate (English fallback)
+#: src/management.rs:169
+msgid "Export snapshot"
+msgstr "Export snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:118
+msgid "Filesystem"
+msgstr "Filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:292
+msgid "Fill in the required fields and use absolute paths."
+msgstr "Fill in the required fields and use absolute paths."
+
+# TODO: translate (English fallback)
+#: src/management.rs:92
+msgid "Folder"
+msgstr "Folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:182
+msgid "Import snapshot"
+msgstr "Import snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:115
+msgid "Limit (10G, none)"
+msgstr "Limit (10G, none)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:145
+msgid "Limit scrub speed per device"
+msgstr "Limit scrub speed per device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:114
+msgid "Limit space"
+msgstr "Limit space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:108
+msgid "Make read-only"
+msgstr "Make read-only"
+
+# TODO: translate (English fallback)
+#: src/management.rs:37 src/window.rs:136
+msgid "Management"
+msgstr "Management"
+
+# TODO: translate (English fallback)
+#: src/management.rs:149
+msgid "New device (/dev/…)"
+msgstr "New device (/dev/…)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:91
+msgid "New path"
+msgstr "New path"
+
+# TODO: translate (English fallback)
+#: src/management.rs:172
+msgid "New stream file"
+msgstr "New stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:45
+msgid "No mount point"
+msgstr "No mount point"
+
+# TODO: translate (English fallback)
+#: src/management.rs:202
+msgid "Only import trusted streams. Untrusted streams can damage your files."
+msgstr "Only import trusted streams. Untrusted streams can damage your files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:346
+msgid "Operation failed"
+msgstr "Operation failed"
+
+# TODO: translate (English fallback)
+#: src/management.rs:175
+msgid "Parent for incremental export (optional)"
+msgstr "Parent for incremental export (optional)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:171
+msgid "Read-only snapshot"
+msgstr "Read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:138
+msgid "Recompress folder with Zstd"
+msgstr "Recompress folder with Zstd"
+
+# TODO: translate (English fallback)
+#: src/management.rs:200
+msgid "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+msgstr "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+
+# TODO: translate (English fallback)
+#: src/management.rs:153
+msgid "Remove device"
+msgstr "Remove device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:154
+msgid "Replace device"
+msgstr "Replace device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:164
+msgid "Reset error counters"
+msgstr "Reset error counters"
+
+# TODO: translate (English fallback)
+#: src/management.rs:124
+msgid "Resize filesystem"
+msgstr "Resize filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:110
+msgid "Set as default"
+msgstr "Set as default"
+
+# TODO: translate (English fallback)
+#: src/management.rs:120
+msgid "Shared and exclusive space"
+msgstr "Shared and exclusive space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:125
+msgid "Size (+10G, -2G, 1:max)"
+msgstr "Size (+10G, -2G, 1:max)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:132
+msgid "Size (2G)"
+msgstr "Size (2G)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:146
+msgid "Speed (50M, 0)"
+msgstr "Speed (50M, 0)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:90
+msgid "Subvolume"
+msgstr "Subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:95
+msgid "Subvolume properties"
+msgstr "Subvolume properties"
+
+# TODO: translate (English fallback)
+#: src/management.rs:127
+msgid "Sync pending writes"
+msgstr "Sync pending writes"
+
+# TODO: translate (English fallback)
+#: src/management.rs:204
+msgid "The export is private to root. A failed transfer may leave an incomplete file."
+msgstr "The export is private to root. A failed transfer may leave an incomplete file."
+
+# TODO: translate (English fallback)
+#: src/management.rs:206
+msgid "The recorded error counts will be lost."
+msgstr "The recorded error counts will be lost."
+
+# TODO: translate (English fallback)
+#: src/management.rs:194
+msgid "This changes future mounts and may affect startup."
+msgstr "This changes future mounts and may affect startup."
+
+# TODO: translate (English fallback)
+#: src/management.rs:197
+msgid "This may relocate data or reduce redundancy. Check your backup first."
+msgstr "This may relocate data or reduce redundancy. Check your backup first."
+
+# TODO: translate (English fallback)
+#: src/management.rs:193
+msgid "This permanently deletes the selected subvolume and its files."
+msgstr "This permanently deletes the selected subvolume and its files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:184
+msgid "Trusted stream file"
+msgstr "Trusted stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:220 src/management.rs:50
+msgid "Update the administrator helper before using these actions"
+msgstr "Update the administrator helper before using these actions"
+
+msgid "Check unmounted filesystem…"
+msgstr "بررسی سیستم پروندهٔ سوارنشده…"
+
+msgid "Check unmounted filesystem"
+msgstr "بررسی سیستم پروندهٔ سوارنشده"
+
+msgid "btrfs check --readonly reads the whole filesystem and reports any errors. It changes nothing. On large disks it can take a long time."
+msgstr "btrfs check --readonly کل سیستم پرونده را می‌خواند و هر خطایی را گزارش می‌دهد. چیزی را تغییر نمی‌دهد. روی دیسک‌های بزرگ ممکن است زمان زیادی ببرد."
+
+msgid "No unmounted Btrfs filesystems"
+msgstr "هیچ سیستم پروندهٔ Btrfs سوارنشده‌ای وجود ندارد"
+
+msgid "Check"
+msgstr "بررسی"
+
+msgid "No errors found"
+msgstr "خطایی پیدا نشد"
+
+msgid "Errors found"
+msgstr "خطاهایی پیدا شد"
+
+msgid "Check cancelled"
+msgstr "بررسی لغو شد"
+
+msgid "A check is already running on this filesystem"
+msgstr "بررسی روی این سیستم پرونده در جریان است"

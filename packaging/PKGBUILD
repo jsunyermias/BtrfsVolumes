@@ -1,0 +1,30 @@
+# Arch Linux package of btrfs Volumes. Builds from the release archive of the tag;
+# the release workflow puts it next to this file before running makepkg.
+pkgname=btrfs-volumes
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Btrfs status and maintenance: scrub, balance, subvolumes and devices'
+arch=('x86_64' 'aarch64')
+url='https://github.com/jsunyermias/BtrfsVolumes'
+license=('GPL-3.0-or-later')
+depends=('gtk4' 'libadwaita' 'btrfs-progs' 'bash' 'polkit' 'systemd')
+makedepends=('cargo' 'gettext' 'python')
+source=("BtrfsVolumes-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
+sha256sums=('SKIP')
+options=('!debug')
+
+build() {
+  cd "BtrfsVolumes-$pkgver"
+  make PREFIX=/usr LIBEXECDIR=/usr/lib/btrfs-volumes LOCALEDIR=/usr/share/locale
+}
+
+check() {
+  cd "BtrfsVolumes-$pkgver"
+  make check PREFIX=/usr LIBEXECDIR=/usr/lib/btrfs-volumes LOCALEDIR=/usr/share/locale
+}
+
+package() {
+  cd "BtrfsVolumes-$pkgver"
+  make install PREFIX=/usr LIBEXECDIR=/usr/lib/btrfs-volumes LOCALEDIR=/usr/share/locale DESTDIR="$pkgdir"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}

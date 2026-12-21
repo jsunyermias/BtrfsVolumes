@@ -1,0 +1,13 @@
+/target/
+/build/
+/dist/
+/rpmbuild/
+/.preview/
+/.vendor/
+/packaging/src/
+/packaging/pkg/
+/packaging/*.tar.gz
+/packaging/*.pkg.tar.*
+__pycache__/
+*.py[cod]
+*.po~

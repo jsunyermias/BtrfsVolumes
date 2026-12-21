@@ -1,0 +1,1620 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: btrfs-gtk 0.1.0\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/routines_ui.rs:33
+msgid " (completed successfully)"
+msgstr " (selesai dengan sukses)"
+
+#: src/routines.rs:150
+msgid " (configured in {path})"
+msgstr " (dikonfigurasi di {path})"
+
+#: src/routines_ui.rs:36
+msgid " (failed with code {c})"
+msgstr " (gagal dengan kode {c})"
+
+#: src/storage_ui.rs:21
+msgid " (forced: tries to compress everything)"
+msgstr " (dipaksa: mencoba mengompresi semuanya)"
+
+#: src/routines_ui.rs:35
+msgid " (found uncorrectable errors)"
+msgstr " (menemukan galat yang tidak dapat diperbaiki)"
+
+#: src/routines_ui.rs:37
+msgid " (was interrupted)"
+msgstr " (terputus)"
+
+#: src/routines.rs:150
+msgid " · Does not include this filesystem{arg0}"
+msgstr " · Tidak mencakup sistem berkas ini{arg0}"
+
+#: src/storage_ui.rs:51
+msgid " · Out of date: rescan recommended"
+msgstr " · Kedaluwarsa: disarankan memindai ulang"
+
+#: src/overview.rs:403
+msgid " · This kernel requires administrator permissions to report errors"
+msgstr " · Kernel ini memerlukan izin administrator untuk melaporkan galat"
+
+#: src/overview.rs:212
+msgid " · occupies {arg0} on disk"
+msgstr " · menempati {arg0} pada disk"
+
+#: src/scrub_ui.rs:287
+msgid " · took {d}"
+msgstr " · butuh {d}"
+
+#: src/subvol_ui.rs:203
+msgid ". Enable quotas to see how much space each one uses"
+msgstr ". Aktifkan kuota untuk melihat ruang yang dipakai masing-masing"
+
+#: src/subvol_ui.rs:206
+msgid ". The default is the filesystem root (ID 5)"
+msgstr ". Bawaannya adalah akar sistem berkas (ID 5)"
+
+#: src/balance_ui.rs:109
+msgid ": unallocated space has not changed"
+msgstr ": ruang yang belum dialokasikan tidak berubah"
+
+#: src/balance_ui.rs:108
+msgid ": {arg0} more unallocated"
+msgstr ": ruang yang belum dialokasikan bertambah {arg0}"
+
+#: src/window.rs:1022
+msgid "A compression change is already in progress on this filesystem"
+msgstr "Perubahan kompresi sedang berlangsung pada sistem berkas ini"
+
+#: src/storage_ui.rs:111
+msgid "A folder or file"
+msgstr "Folder atau berkas"
+
+#: src/window.rs:841
+msgid "A quota change is already in progress on this filesystem"
+msgstr "Perubahan kuota sedang berlangsung pada sistem berkas ini"
+
+#: src/scrub_ui.rs:293
+msgid "A scrub has never been run"
+msgstr "Pemeriksaan belum pernah dijalankan"
+
+#: src/scrub_ui.rs:85
+msgid "A scrub is already running"
+msgstr "Pemeriksaan sedang berjalan"
+
+#: src/window.rs:95
+msgid "About btrfs Volumes"
+msgstr "Tentang Volume btrfs"
+
+#: src/overview.rs:80
+msgid "Activating a swap file"
+msgstr "Mengaktifkan berkas swap"
+
+#: src/overview.rs:76
+msgid "Adding a device"
+msgstr "Menambahkan perangkat"
+
+#: src/routines.rs:173
+msgid "Additional timer: {timer}"
+msgstr "Pewaktu tambahan: {timer}"
+
+#: src/overview.rs:206
+msgid "Allocated and used space are unknown"
+msgstr "Ruang yang dialokasikan dan terpakai tidak diketahui"
+
+#: src/ops.rs:311
+msgid "An operation failed"
+msgstr "Sebuah operasi gagal"
+
+#: src/balance_ui.rs:270
+msgid "Another operation is in progress: {arg0}"
+msgstr "Operasi lain sedang berlangsung: {arg0}"
+
+#: src/window.rs:92
+msgid "Appearance"
+msgstr "Tampilan"
+
+#: src/session.rs:350
+msgid "Authentication cancelled"
+msgstr "Autentikasi dibatalkan"
+
+#: src/balance_ui.rs:196
+msgid "Balance"
+msgstr "Penyeimbangan"
+
+#: src/balance_ui.rs:120
+msgid "Balance failed"
+msgstr "Penyeimbangan gagal"
+
+#: src/balance_ui.rs:63
+msgid "Balance is no longer being monitored"
+msgstr "Penyeimbangan tidak lagi dipantau"
+
+#: src/window.rs:1321
+msgid "Balance of “{title}”"
+msgstr "Penyeimbangan “{title}”"
+
+#: src/balance_ui.rs:265 src/overview.rs:75
+msgid "Balance paused"
+msgstr "Penyeimbangan dijeda"
+
+#: src/balance_ui.rs:258 src/balance_ui.rs:260 src/balance_ui.rs:262
+#: src/overview.rs:74
+msgid "Balance running"
+msgstr "Penyeimbangan berjalan"
+
+#: src/overview.rs:39
+msgid "Btrfs counts these since the filesystem was created or the counters were reset. See the error types in the device section below."
+msgstr "Btrfs menghitungnya sejak sistem berkas dibuat atau penghitung diatur ulang. Lihat jenis galat pada bagian perangkat di bawah."
+
+#: src/window.rs:1413
+msgid "Btrfs status and maintenance"
+msgstr "Status dan pemeliharaan Btrfs"
+
+#: src/window.rs:1219
+msgid "Btrfs will move the contents of underused chunks into other chunks and return their space to “unallocated”. It involves intensive disk access and may take a while. The kernel performs it: it continues even if you close the window, and can be paused or cancelled."
+msgstr "Btrfs akan memindahkan isi bongkah yang kurang terpakai ke bongkah lain dan mengembalikan ruangnya ke “belum dialokasikan”. Ini melibatkan akses disk yang intensif dan mungkin perlu waktu. Kernel yang melakukannya: proses berlanjut meskipun jendela ditutup, dan dapat dijeda atau dibatalkan."
+
+#: src/window.rs:628
+msgid "Btrfs will read all data and metadata on the devices. This may take hours and involves intensive disk access. The kernel performs it: it continues even if you close the window, and can be stopped and resumed."
+msgstr "Btrfs akan membaca semua data dan metadata pada perangkat. Ini dapat memakan waktu berjam-jam dan melibatkan akses disk yang intensif. Kernel yang melakukannya: proses berlanjut meskipun jendela ditutup, dan dapat dihentikan lalu dilanjutkan."
+
+#: src/window.rs:766
+msgid "Btrfs will track the space used by every subvolume and snapshot. This has a performance cost, especially with many snapshots. Snapper uses quotas if QGROUP is configured."
+msgstr "Btrfs akan melacak ruang yang dipakai setiap subvolume dan rekam jepret. Ini memengaruhi kinerja, terutama jika ada banyak rekam jepret. Snapper menggunakan kuota jika QGROUP dikonfigurasi."
+
+#: src/overview.rs:418
+msgid "By Btrfs device number, as in “btrfs device stats”."
+msgstr "Menurut nomor perangkat Btrfs, seperti pada “btrfs device stats”."
+
+#: src/balance_ui.rs:265
+msgid "Can be resumed or cancelled"
+msgstr "Dapat dilanjutkan atau dibatalkan"
+
+#: src/balance_ui.rs:221
+msgid "Cancel"
+msgstr "Batal"
+
+#: src/window.rs:1239
+msgid "Cancel balance?"
+msgstr "Batalkan penyeimbangan?"
+
+#: src/balance_ui.rs:134
+msgid "Cancellation requested, but btrfs did not report the outcome{freed}."
+msgstr "Pembatalan diminta, tetapi btrfs tidak melaporkan hasilnya{freed}."
+
+#: src/balance_ui.rs:117 src/balance_ui.rs:131
+msgid "Cancelled"
+msgstr "Dibatalkan"
+
+#: src/balance_ui.rs:254
+msgid "Cancelling…"
+msgstr "Membatalkan…"
+
+#: src/scrub_ui.rs:87
+msgid "Cannot scrub while a device is being replaced"
+msgstr "Tidak dapat memeriksa saat perangkat sedang diganti"
+
+#: src/balance_ui.rs:84
+msgid "Cannot start a balance: {arg0}"
+msgstr "Tidak dapat memulai penyeimbangan: {arg0}"
+
+#: src/balance_ui.rs:269
+msgid "Cannot start now"
+msgstr "Tidak dapat dimulai sekarang"
+
+#: src/window.rs:618
+msgid "Check only"
+msgstr "Hanya periksa"
+
+#: src/scrub_ui.rs:221
+msgid "Check scrub status"
+msgstr "Lihat status pemeriksaan"
+
+#: src/scrub_ui.rs:217
+msgid "Check status"
+msgstr "Lihat status"
+
+#: src/balance_ui.rs:260 src/balance_ui.rs:266 src/routines_ui.rs:111
+#: src/scrub_ui.rs:282
+msgid "Checking…"
+msgstr "Memeriksa…"
+
+#: src/overview.rs:459
+msgid "Checksum"
+msgstr "Checksum"
+
+#: src/window.rs:977
+msgid "Choose a folder"
+msgstr "Pilih folder"
+
+#: src/window.rs:1421
+msgid "Close"
+msgstr "Tutup"
+
+#: src/balance_ui.rs:197
+msgid "Compacts underused chunks and returns their space to “unallocated”. This is not routine maintenance: it is useful when unallocated space is low."
+msgstr "Memadatkan bongkah yang kurang terpakai dan mengembalikan ruangnya ke “belum dialokasikan”. Ini bukan pemeliharaan rutin: berguna saat ruang yang belum dialokasikan tinggal sedikit."
+
+#: src/ops.rs:313
+msgid "Completed"
+msgstr "Selesai"
+
+#: src/scrub_ui.rs:72
+msgid "Completed with errors"
+msgstr "Selesai dengan galat"
+
+#: src/ops.rs:312
+msgid "Completed with warnings"
+msgstr "Selesai dengan peringatan"
+
+#: src/scrub_ui.rs:74
+msgid "Completed without an error summary"
+msgstr "Selesai tanpa ringkasan galat"
+
+#: src/scrub_ui.rs:71
+msgid "Completed without errors"
+msgstr "Selesai tanpa galat"
+
+#: src/balance_ui.rs:118
+msgid "Completed{freed}"
+msgstr "Selesai{freed}"
+
+#: src/storage_ui.rs:98 src/window.rs:994
+msgid "Compression"
+msgstr "Kompresi"
+
+#: src/window.rs:1009
+msgid "Compression of “{path}”"
+msgstr "Kompresi “{path}”"
+
+#: src/window.rs:1037
+msgid "Compression of “{path}”: {arg0}"
+msgstr "Kompresi “{path}”: {arg0}"
+
+#: src/balance_ui.rs:258
+msgid "Continues even if you close the window"
+msgstr "Berlanjut meskipun jendela ditutup"
+
+#: src/window.rs:1256
+msgid "Could not cancel balance: {e}"
+msgstr "Tidak dapat membatalkan penyeimbangan: {e}"
+
+#: src/window.rs:1035
+msgid "Could not change compression of “{path}”: {e}"
+msgstr "Tidak dapat mengubah kompresi “{path}”: {e}"
+
+#: src/window.rs:1130
+msgid "Could not change {timer}: {e}"
+msgstr "Tidak dapat mengubah {timer}: {e}"
+
+#: src/session.rs:352
+msgid "Could not open the administrator session (code {c})"
+msgstr "Tidak dapat membuka sesi administrator (kode {c})"
+
+#: src/window.rs:1177
+msgid "Could not pause balance: {e}"
+msgstr "Tidak dapat menjeda penyeimbangan: {e}"
+
+#: src/window.rs:1100
+msgid "Could not query systemd"
+msgstr "Tidak dapat menanyai systemd"
+
+#: src/overview.rs:248
+msgid "Could not read"
+msgstr "Tidak dapat membaca"
+
+#: src/balance_ui.rs:123
+msgid "Could not read the btrfs result."
+msgstr "Tidak dapat membaca hasil btrfs."
+
+#: src/window.rs:1004
+msgid "Could not read the current setting ({e})."
+msgstr "Tidak dapat membaca pengaturan saat ini ({e})."
+
+#: src/subvol_ui.rs:197
+msgid "Could not read the list"
+msgstr "Tidak dapat membaca daftar"
+
+#: src/window.rs:727
+msgid "Could not read the outcome. Check scrub status."
+msgstr "Tidak dapat membaca hasilnya. Lihat status pemeriksaan."
+
+#: src/window.rs:901
+msgid "Could not reload the subvolume list: {e}"
+msgstr "Tidak dapat memuat ulang daftar subvolume: {e}"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "Tidak dapat menyimpan tampilan"
+
+#: src/i18n.rs:343
+msgid "Could not save language: {error}"
+msgstr "Tidak dapat menyimpan bahasa: {error}"
+
+#: src/session.rs:402
+msgid "Could not send the command to the administrator session: {e}"
+msgstr "Tidak dapat mengirim perintah ke sesi administrator: {e}"
+
+#: src/window.rs:604
+msgid "Could not stop scrub: {e}"
+msgstr "Tidak dapat menghentikan pemeriksaan: {e}"
+
+#: src/window.rs:1038
+msgid "Could not verify compression of “{path}”: {e}"
+msgstr "Tidak dapat memverifikasi kompresi “{path}”: {e}"
+
+#: src/storage_ui.rs:174
+msgid "Could not verify quota status"
+msgstr "Tidak dapat memverifikasi status kuota"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "Gelap"
+
+#: src/overview.rs:362
+msgid "Data"
+msgstr "Data"
+
+#: src/window.rs:1240
+msgid "Data already moved stays where it is; the remaining work will not be done. If it is running, the current chunk finishes before stopping."
+msgstr "Data yang sudah dipindahkan tetap di tempatnya; sisa pekerjaan tidak akan dilakukan. Jika sedang berjalan, bongkah saat ini diselesaikan sebelum berhenti."
+
+#: src/overview.rs:363
+msgid "Data and metadata"
+msgstr "Data dan metadata"
+
+#: src/window.rs:1202
+msgid "Data chunks to compact"
+msgstr "Bongkah data yang akan dipadatkan"
+
+#: src/overview.rs:427
+msgid "Device no. {id}"
+msgstr "Perangkat no. {id}"
+
+#: src/overview.rs:31
+msgid "Device no. {id} is missing"
+msgstr "Perangkat no. {id} tidak ada"
+
+#: src/overview.rs:381
+msgid "Device sizes"
+msgstr "Ukuran perangkat"
+
+#: src/overview.rs:394
+msgid "Devices"
+msgstr "Perangkat"
+
+#: src/window.rs:776
+msgid "Disable quotas?"
+msgstr "Nonaktifkan kuota?"
+
+#: src/storage_ui.rs:85
+msgid "Disabled"
+msgstr "Nonaktif"
+
+#: src/storage_ui.rs:58
+msgid "Disable…"
+msgstr "Nonaktifkan…"
+
+#: src/overview.rs:358
+msgid "Disk space distribution"
+msgstr "Distribusi ruang disk"
+
+#: src/ops.rs:215
+msgid "Dismiss"
+msgstr "Abaikan"
+
+#: src/routines.rs:126
+msgid "Distribution timer for {mount}"
+msgstr "Pewaktu distribusi untuk {mount}"
+
+#: src/window.rs:619
+msgid "Does not try to repair damaged data"
+msgstr "Tidak mencoba memperbaiki data yang rusak"
+
+#: src/window.rs:1195
+msgid "Empty only"
+msgstr "Hanya yang kosong"
+
+#: src/window.rs:765
+msgid "Enable quotas?"
+msgstr "Aktifkan kuota?"
+
+#: src/storage_ui.rs:48
+msgid "Enabled"
+msgstr "Aktif"
+
+#: src/storage_ui.rs:48
+msgid "Enabled (simple)"
+msgstr "Aktif (sederhana)"
+
+#: src/routines_ui.rs:27
+msgid "Enabled, but the timer is not running"
+msgstr "Aktif, tetapi pewaktu tidak berjalan"
+
+#: src/storage_ui.rs:87
+msgid "Enable…"
+msgstr "Aktifkan…"
+
+#: src/scrub_ui.rs:259
+msgid "Errors"
+msgstr "Galat"
+
+#: src/overview.rs:417
+msgid "Errors per device"
+msgstr "Galat per perangkat"
+
+#: src/overview.rs:465
+msgid "Features"
+msgstr "Fitur"
+
+#: src/balance_ui.rs:254 src/balance_ui.rs:256
+msgid "Finishing the current chunk"
+msgstr "Menyelesaikan bongkah saat ini"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "Ikuti sistem"
+
+#: src/window.rs:1421
+msgid "General"
+msgstr "Umum"
+
+#: src/routines_ui.rs:43
+msgid "Has not run yet"
+msgstr "Belum pernah berjalan"
+
+#: src/window.rs:1203
+msgid "Higher: frees more space and takes longer"
+msgstr "Lebih tinggi: membebaskan lebih banyak ruang dan lebih lama"
+
+#: src/overview.rs:51
+msgid "If Btrfs needs a new metadata chunk ({arg0} on disk) and there is no room, it will report “no space” even if there is space in data chunks. A balance (under “Maintenance”) can compact underused chunks and free space."
+msgstr "Jika Btrfs memerlukan bongkah metadata baru ({arg0} pada disk) dan tidak ada tempat, Btrfs akan melaporkan “tidak ada ruang” meskipun masih ada ruang di bongkah data. Penyeimbangan (di “Pemeliharaan”) dapat memadatkan bongkah yang kurang terpakai dan membebaskan ruang."
+
+#: src/window.rs:1208
+msgid "Include metadata"
+msgstr "Sertakan metadata"
+
+#: src/overview.rs:450
+msgid "Information"
+msgstr "Informasi"
+
+#: src/window.rs:725
+msgid "Interrupted; can be resumed"
+msgstr "Terputus; dapat dilanjutkan"
+
+#: src/window.rs:1006
+msgid "It currently has its own setting: {c}."
+msgstr "Saat ini memiliki pengaturan sendiri: {c}."
+
+#: src/window.rs:1005
+msgid "It currently uses the mount setting."
+msgstr "Saat ini menggunakan pengaturan kait."
+
+#: src/window.rs:1421 src/window.rs:94
+msgid "Keyboard shortcuts"
+msgstr "Pintasan papan ketik"
+
+#: src/overview.rs:452
+msgid "Label"
+msgstr "Label"
+
+#: src/window.rs:93 src/window.rs:97
+msgid "Language"
+msgstr "Bahasa"
+
+#: src/i18n.rs:340
+msgid "Language saved. Restart the application to apply it."
+msgstr "Bahasa disimpan. Mulai ulang aplikasi untuk menerapkannya."
+
+#: src/scrub_ui.rs:290
+msgid "Last scrub completed"
+msgstr "Pemeriksaan terakhir selesai"
+
+#: src/scrub_ui.rs:292
+msgid "Last scrub interrupted"
+msgstr "Pemeriksaan terakhir terputus"
+
+#: src/scrub_ui.rs:291
+msgid "Last scrub stopped"
+msgstr "Pemeriksaan terakhir dihentikan"
+
+#: src/routines_ui.rs:41
+msgid "Last: {arg0}{result}"
+msgstr "Terakhir: {arg0}{result}"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "Terang"
+
+#: src/window.rs:100
+msgid "Main menu"
+msgstr "Menu utama"
+
+#: src/window.rs:131
+msgid "Maintenance"
+msgstr "Pemeliharaan"
+
+#: src/window.rs:228
+msgid "Maintenance requires administrator permissions"
+msgstr "Pemeliharaan memerlukan izin administrator"
+
+#: src/overview.rs:364
+msgid "Metadata"
+msgstr "Metadata"
+
+#: src/overview.rs:425
+msgid "Missing · {sub}"
+msgstr "Tidak ada · {sub}"
+
+#: src/balance_ui.rs:218
+msgid "Monitor progress"
+msgstr "Pantau kemajuan"
+
+#: src/balance_ui.rs:128 src/window.rs:1361 src/window.rs:712
+msgid "Monitoring stopped"
+msgstr "Pemantauan dihentikan"
+
+#: src/storage_ui.rs:102
+msgid "Mount option"
+msgstr "Opsi kait"
+
+#: src/overview.rs:454
+msgid "Mount point"
+msgid_plural "Mount points"
+msgstr[0] "Titik kait"
+
+#: src/window.rs:987
+msgid "Mount setting"
+msgstr "Pengaturan kait"
+
+#: src/overview.rs:330
+msgid "Needs attention"
+msgstr "Perlu perhatian"
+
+#: src/routines_ui.rs:26
+msgid "Next: {arg0}"
+msgstr "Berikutnya: {arg0}"
+
+#: src/session.rs:460
+msgid "No administrator session"
+msgstr "Tidak ada sesi administrator"
+
+#: src/balance_ui.rs:272
+msgid "No balance running"
+msgstr "Tidak ada penyeimbangan yang berjalan"
+
+#: src/balance_ui.rs:86
+msgid "No balance to cancel"
+msgstr "Tidak ada penyeimbangan untuk dibatalkan"
+
+#: src/storage_ui.rs:105
+msgid "No compression (mount “compress” option)"
+msgstr "Tanpa kompresi (opsi kait “compress”)"
+
+#: src/overview.rs:423
+msgid "No data"
+msgstr "Tidak Ada Data"
+
+#: src/overview.rs:265 src/scrub_ui.rs:38
+msgid "No errors"
+msgstr "Tidak ada galat"
+
+#: src/overview.rs:452
+msgid "No label"
+msgstr "Tanpa label"
+
+#: src/balance_ui.rs:116 src/balance_ui.rs:133 src/balance_ui.rs:142
+#: src/window.rs:727
+msgid "No longer running"
+msgstr "Tidak lagi berjalan"
+
+#: src/routines_ui.rs:137
+msgid "No maintenance timers"
+msgstr "Tidak ada pewaktu pemeliharaan"
+
+#: src/window.rs:141
+msgid "No mounted Btrfs filesystems"
+msgstr "Tidak ada sistem berkas Btrfs yang dikait"
+
+#: src/balance_ui.rs:85
+msgid "No paused balance to resume"
+msgstr "Tidak ada penyeimbangan terjeda untuk dilanjutkan"
+
+#: src/overview.rs:462
+msgid "Node and sector size"
+msgstr "Ukuran simpul dan sektor"
+
+#: src/window.rs:987
+msgid "None"
+msgstr "Tidak ada"
+
+#: src/session.rs:351
+msgid "Not authorized"
+msgstr "Tidak diizinkan"
+
+#: src/storage_ui.rs:99
+msgid "Only affects future writes; existing data is unchanged."
+msgstr "Hanya memengaruhi penulisan berikutnya; data yang ada tidak berubah."
+
+#: src/overview.rs:343
+msgid "Operation in progress"
+msgstr "Operasi sedang berlangsung"
+
+#: src/balance_ui.rs:219
+msgid "Pause"
+msgstr "Jeda"
+
+#: src/balance_ui.rs:136
+msgid "Pause not confirmed"
+msgstr "Jeda tidak terkonfirmasi"
+
+#: src/balance_ui.rs:115 src/balance_ui.rs:127
+msgid "Paused; can be resumed"
+msgstr "Dijeda; dapat dilanjutkan"
+
+#: src/balance_ui.rs:256
+msgid "Pausing…"
+msgstr "Menjeda…"
+
+#: src/routines.rs:157 src/routines.rs:180
+msgid "Periodic balance"
+msgstr "Penyeimbangan berkala"
+
+#: src/routines.rs:125 src/routines.rs:157 src/routines.rs:180
+msgid "Periodic scrub"
+msgstr "Pemeriksaan berkala"
+
+#: src/scrub_ui.rs:283
+msgid "Press refresh to check"
+msgstr "Tekan segarkan untuk memeriksa"
+
+#: src/balance_ui.rs:262
+msgid "Press “Monitor progress” to see how much remains"
+msgstr "Tekan “Pantau kemajuan” untuk melihat sisanya"
+
+#: src/window.rs:1373
+msgid "Previous balance of “{title}”: {message}"
+msgstr "Penyeimbangan “{title}” sebelumnya: {message}"
+
+#: src/storage_ui.rs:127
+msgid "Quota group {l}/{id}"
+msgstr "Grup kuota {l}/{id}"
+
+#: src/storage_ui.rs:42
+msgid "Quotas"
+msgstr "Kuota"
+
+#: src/overview.rs:44
+msgid "Quotas are out of date"
+msgstr "Kuota kedaluwarsa"
+
+#: src/storage_ui.rs:171 src/window.rs:800
+msgid "Quotas disabled"
+msgstr "Kuota dinonaktifkan"
+
+#: src/storage_ui.rs:170 src/window.rs:800
+msgid "Quotas enabled"
+msgstr "Kuota diaktifkan"
+
+#: src/subvol_ui.rs:196
+msgid "Reading the list…"
+msgstr "Membaca daftar…"
+
+#: src/scrub_ui.rs:208
+msgid "Reads all data and metadata and verifies their checksums. With redundant copies (DUP, RAID1…), it repairs damaged data."
+msgstr "Membaca semua data dan metadata serta memverifikasi checksum-nya. Dengan salinan redundan (DUP, RAID1…), data yang rusak diperbaiki."
+
+#: src/window.rs:1421
+msgid "Refresh"
+msgstr "Segarkan"
+
+#: src/subvol_ui.rs:95
+msgid "Reload the list"
+msgstr "Muat ulang daftar"
+
+#: src/overview.rs:77
+msgid "Removing a device"
+msgstr "Melepas perangkat"
+
+#: src/overview.rs:78
+msgid "Replacing a device"
+msgstr "Mengganti perangkat"
+
+#: src/routines_ui.rs:83
+msgid "Reported by {arg0}. Check scrub status under “Maintenance” for details."
+msgstr "Dilaporkan oleh {arg0}. Lihat status pemeriksaan di “Pemeliharaan” untuk rinciannya."
+
+#: src/storage_ui.rs:57
+msgid "Rescan"
+msgstr "Pindai ulang"
+
+#: src/window.rs:783
+msgid "Rescanning quotas in the background"
+msgstr "Memindai ulang kuota di latar belakang"
+
+#: src/overview.rs:79
+msgid "Resizing"
+msgstr "Mengubah ukuran"
+
+#: src/balance_ui.rs:220 src/scrub_ui.rs:224
+msgid "Resume"
+msgstr "Lanjutkan"
+
+#: src/scrub_ui.rs:286
+msgid "Resumed on {when}"
+msgstr "Dilanjutkan pada {when}"
+
+#: src/subvol_ui.rs:197
+msgid "Retry"
+msgstr "Coba lagi"
+
+#: src/routines_ui.rs:96
+msgid "Routines"
+msgstr "Rutinitas"
+
+#: src/scrub_ui.rs:207
+msgid "Scrub"
+msgstr "Pemeriksaan"
+
+#: src/window.rs:686
+msgid "Scrub of “{title}”"
+msgstr "Pemeriksaan “{title}”"
+
+#: src/scrub_ui.rs:289 src/window.rs:457
+msgid "Scrub running"
+msgstr "Pemeriksaan berjalan"
+
+#: src/subvol_ui.rs:101
+msgid "Show"
+msgstr "Tampilkan"
+
+#: src/window.rs:216
+msgid "Simulated data: read-only"
+msgstr "Data simulasi: hanya baca"
+
+#: src/subvol_ui.rs:244
+msgid "Snapshots without a source"
+msgstr "Rekam jepret tanpa sumber"
+
+#: src/overview.rs:353
+msgid "Space"
+msgstr "Ruang"
+
+#: src/window.rs:1218
+msgid "Start a balance on “{arg0}”?"
+msgstr "Mulai penyeimbangan pada “{arg0}”?"
+
+#: src/window.rs:627
+msgid "Start a scrub on “{arg0}”?"
+msgstr "Mulai pemeriksaan pada “{arg0}”?"
+
+#: src/scrub_ui.rs:286
+msgid "Started on {when}"
+msgstr "Dimulai pada {when}"
+
+#: src/balance_ui.rs:217 src/scrub_ui.rs:222
+msgid "Start…"
+msgstr "Mulai…"
+
+#: src/window.rs:130 src/window.rs:153
+msgid "Status"
+msgstr "Status"
+
+#: src/scrub_ui.rs:223
+msgid "Stop"
+msgstr "Hentikan"
+
+#: src/window.rs:724
+msgid "Stopped; can be resumed"
+msgstr "Dihentikan; dapat dilanjutkan"
+
+#: src/window.rs:777
+msgid "Subvolume sizes are no longer tracked and limits that depend on quotas, such as Snapper space limits (SPACE_LIMIT), are lost."
+msgstr "Ukuran subvolume tidak lagi dilacak dan batas yang bergantung pada kuota, seperti batas ruang Snapper (SPACE_LIMIT), akan hilang."
+
+#: src/subvol_ui.rs:100
+msgid "Subvolumes"
+msgstr "Subvolume"
+
+#: src/balance_ui.rs:138
+msgid "Successful completion not confirmed"
+msgstr "Penyelesaian yang sukses tidak terkonfirmasi"
+
+#: src/overview.rs:365
+msgid "System"
+msgstr "Sistem"
+
+#: src/i18n.rs:365
+msgid "System language"
+msgstr "Bahasa sistem"
+
+#: src/session.rs:274
+msgid "The administrator session has closed"
+msgstr "Sesi administrator telah ditutup"
+
+#: src/window.rs:938
+msgid "The administrator session has closed: “Maintenance” is locked again"
+msgstr "Sesi administrator telah ditutup: “Pemeliharaan” terkunci lagi"
+
+#: src/session.rs:271
+msgid "The app is read-only with simulated data (BTRFS_GTK_ROOT)"
+msgstr "Aplikasi hanya baca dengan data simulasi (BTRFS_GTK_ROOT)"
+
+#: src/window.rs:1362
+msgid "The balance continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "Penyeimbangan berlanjut di kernel. Buka kunci “Pemeliharaan” untuk melanjutkan pemantauan."
+
+#: src/routines_ui.rs:138
+msgid "The distribution does not provide any for Btrfs; the btrfsmaintenance package adds them. If you create a timer whose service runs btrfs scrub or btrfs balance on this filesystem, it will appear here."
+msgstr "Distribusi tidak menyediakan pewaktu untuk Btrfs; paket btrfsmaintenance menambahkannya. Jika Anda membuat pewaktu yang layanannya menjalankan btrfs scrub atau btrfs balance pada sistem berkas ini, pewaktu itu akan muncul di sini."
+
+#: src/overview.rs:32
+msgid "The kernel cannot find it. Depending on the profile, the filesystem may continue operating in degraded mode or may not allow writes."
+msgstr "Kernel tidak dapat menemukannya. Tergantung profilnya, sistem berkas mungkin tetap berjalan dalam mode terdegradasi atau tidak mengizinkan penulisan."
+
+#: src/overview.rs:344
+msgid "The kernel performs this operation; it continues even if you close the window."
+msgstr "Kernel menjalankan operasi ini; proses berlanjut meskipun jendela ditutup."
+
+#: src/routines_ui.rs:86
+msgid "The last run of “{arg0}” failed"
+msgstr "Eksekusi terakhir “{arg0}” gagal"
+
+#: src/routines_ui.rs:82
+msgid "The last scheduled scrub found uncorrectable errors"
+msgstr "Pemeriksaan terjadwal terakhir menemukan galat yang tidak dapat diperbaiki"
+
+#: src/overview.rs:27
+msgid "The last scrub found errors"
+msgstr "Pemeriksaan terakhir menemukan galat"
+
+#: src/session.rs:310
+msgid "The operation is no longer running"
+msgstr "Operasi tidak lagi berjalan"
+
+#: src/balance_ui.rs:123
+msgid "The outcome is unknown"
+msgstr "Hasilnya tidak diketahui"
+
+#: src/balance_ui.rs:143
+msgid "The outcome is unknown: btrfs only reports it to the process that started it{freed}."
+msgstr "Hasilnya tidak diketahui: btrfs hanya melaporkannya ke proses yang memulainya{freed}."
+
+#: src/window.rs:713
+msgid "The scrub continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "Pemeriksaan berlanjut di kernel. Buka kunci “Pemeliharaan” untuk melanjutkan pemantauan."
+
+#: src/window.rs:737
+msgid "The scrub is no longer running; check its status"
+msgstr "Pemeriksaan tidak lagi berjalan; lihat statusnya"
+
+#: src/subvol_ui.rs:244
+msgid "The subvolume they were created from no longer exists"
+msgstr "Subvolume asalnya sudah tidak ada"
+
+#: src/storage_ui.rs:81
+msgid "This kernel does not expose it in /sys, or it could not be read."
+msgstr "Kernel ini tidak menyediakannya di /sys, atau tidak dapat dibaca."
+
+#: src/storage_ui.rs:86
+msgid "Track the space used by each subvolume and snapshot, at a performance cost."
+msgstr "Melacak ruang yang dipakai setiap subvolume dan rekam jepret, dengan mengorbankan kinerja."
+
+#: src/overview.rs:372
+msgid "Unallocated"
+msgstr "Belum dialokasikan"
+
+#: src/overview.rs:50
+msgid "Unallocated space is low ({arg0})"
+msgstr "Ruang yang belum dialokasikan tinggal sedikit ({arg0})"
+
+#: src/subvol.rs:124
+msgid "Unexpected response from btrfs subvolume list"
+msgstr "Respons tak terduga dari btrfs subvolume list"
+
+#: src/session.rs:440
+msgid "Unexpected response from the administrator session"
+msgstr "Respons tak terduga dari sesi administrator"
+
+#: src/overview.rs:399
+msgid "Unknown size"
+msgstr "Ukuran tidak diketahui"
+
+#: src/storage_ui.rs:128
+msgid "Unknown sizes"
+msgstr "Ukuran tidak diketahui"
+
+#: src/balance_ui.rs:129 src/scrub_ui.rs:283
+msgid "Unknown status"
+msgstr "Status tidak diketahui"
+
+#: src/overview.rs:375
+msgid "Unknown: a device size, chunk type or occupied space is missing"
+msgstr "Tidak diketahui: ukuran perangkat, jenis bongkah, atau ruang yang ditempati tidak tersedia"
+
+#: src/window.rs:221
+msgid "Unlock"
+msgstr "Buka Kunci"
+
+#: src/window.rs:229
+msgid "Unlocking asks for your password once. It applies to this entire tab while the app is open."
+msgstr "Membuka kunci meminta kata sandi Anda satu kali. Ini berlaku untuk seluruh tab ini selama aplikasi terbuka."
+
+#: src/scrub_ui.rs:294
+msgid "Unrecognized status"
+msgstr "Status tidak dikenali"
+
+#: src/window.rs:1196
+msgid "Used < 10%"
+msgstr "Terpakai < 10%"
+
+#: src/window.rs:1197
+msgid "Used < 25%"
+msgstr "Terpakai < 25%"
+
+#: src/window.rs:1198
+msgid "Used < 50%"
+msgstr "Terpakai < 50%"
+
+#: src/window.rs:1209
+msgid "Usually unnecessary"
+msgstr "Biasanya tidak perlu"
+
+#: src/storage_ui.rs:112
+msgid "View or change its own compression (btrfs property)"
+msgstr "Lihat atau ubah kompresinya sendiri (btrfs property)"
+
+#: src/ops.rs:201
+msgid "Waiting for authorization…"
+msgstr "Menunggu otorisasi…"
+
+#: src/ops.rs:212
+msgid "Warnings"
+msgstr "Peringatan"
+
+#: src/ops.rs:403
+msgid "Warnings ({arg0})"
+msgstr "Peringatan ({arg0})"
+
+#: src/window.rs:142
+msgid "When you mount one, it will appear here."
+msgstr "Jika Anda mengaitkannya, sistem berkas akan muncul di sini."
+
+#: src/storage_ui.rs:80
+msgid "Whether quotas are enabled is unknown"
+msgstr "Tidak diketahui apakah kuota aktif"
+
+#: src/window.rs:217
+msgid "With BTRFS_GTK_ROOT, the app displays data from that path, not the live system: it does not ask for a password or change anything."
+msgstr "Dengan BTRFS_GTK_ROOT, aplikasi menampilkan data dari jalur itu, bukan sistem yang berjalan: aplikasi tidak meminta kata sandi atau mengubah apa pun."
+
+#: src/window.rs:1012
+msgid "_Apply"
+msgstr "_Terapkan"
+
+#: src/window.rs:1012 src/window.rs:1221 src/window.rs:630 src/window.rs:790
+msgid "_Cancel"
+msgstr "_Batal"
+
+#: src/window.rs:1242
+msgid "_Cancel balance"
+msgstr "_Batalkan penyeimbangan"
+
+#: src/window.rs:1242
+msgid "_Continue"
+msgstr "_Lanjutkan"
+
+#: src/window.rs:778
+msgid "_Disable"
+msgstr "_Nonaktifkan"
+
+#: src/window.rs:767
+msgid "_Enable"
+msgstr "_Aktifkan"
+
+#: src/window.rs:1221 src/window.rs:630
+msgid "_Start"
+msgstr "_Mulai"
+
+#: src/main.rs:24
+msgid "btrfs Volumes"
+msgstr "Volume btrfs"
+
+#: src/scrub_ui.rs:37
+msgid "btrfs did not report an error summary"
+msgstr "btrfs tidak melaporkan ringkasan galat"
+
+#: src/scrub_ui.rs:75
+msgid "btrfs did not report an error summary: it is unknown whether errors were found. Check scrub status."
+msgstr "btrfs tidak melaporkan ringkasan galat: tidak diketahui apakah ada galat. Lihat status pemeriksaan."
+
+#: src/storage_ui.rs:202
+msgid "btrfs did not report the resulting compression"
+msgstr "btrfs tidak melaporkan kompresi yang dihasilkan"
+
+#: src/balance_ui.rs:139
+msgid "btrfs did not return its result{freed}."
+msgstr "btrfs tidak mengembalikan hasilnya{freed}."
+
+#: src/balance_ui.rs:136
+msgid "btrfs does not show it as paused."
+msgstr "btrfs tidak menunjukkannya sebagai dijeda."
+
+#: src/storage_ui.rs:149
+msgid "btrfs exited with code {arg0}"
+msgstr "btrfs keluar dengan kode {arg0}"
+
+#: src/session.rs:438
+msgid "btrfs exited with code {code}"
+msgstr "btrfs keluar dengan kode {code}"
+
+#: src/balance_ui.rs:121
+msgid "btrfs exited with code {c}."
+msgstr "btrfs keluar dengan kode {c}."
+
+#: src/storage_ui.rs:172
+msgid "btrfs reported no error, but quotas are still disabled"
+msgstr "btrfs tidak melaporkan galat, tetapi kuota masih nonaktif"
+
+#: src/storage_ui.rs:173
+msgid "btrfs reported no error, but quotas are still enabled"
+msgstr "btrfs tidak melaporkan galat, tetapi kuota masih aktif"
+
+#: src/storage_ui.rs:209
+msgid "btrfs reported no error, but the path still uses the mount compression setting"
+msgstr "btrfs tidak melaporkan galat, tetapi jalur masih menggunakan pengaturan kompresi dari kait"
+
+#: src/storage_ui.rs:210
+msgid "btrfs reported no error, but the resulting compression is “{v}”"
+msgstr "btrfs tidak melaporkan galat, tetapi kompresi yang dihasilkan adalah “{v}”"
+
+#: src/balance_ui.rs:129
+msgid "btrfs returned an unrecognized response."
+msgstr "btrfs mengembalikan respons yang tidak dikenali."
+
+#: src/balance_ui.rs:116
+msgid "btrfs says it was paused, but it does not appear paused."
+msgstr "btrfs menyatakan telah dijeda, tetapi tampaknya tidak."
+
+#: src/balance_ui.rs:128
+msgid "btrfs still reports that it is running."
+msgstr "btrfs masih melaporkan bahwa proses berjalan."
+
+#: src/routines.rs:145
+msgid "btrfsmaintenance, for all filesystems it configures"
+msgstr "btrfsmaintenance, untuk semua sistem berkas yang dikonfigurasinya"
+
+#: src/scrub.rs:215
+msgid "checksum"
+msgstr "checksum"
+
+#: src/overview.rs:271
+msgid "corruption (checksum)"
+msgstr "kerusakan (checksum)"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression"
+msgstr "tidak dapat membaca kompresi yang dihasilkan"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression ({err})"
+msgstr "tidak dapat membaca kompresi yang dihasilkan ({err})"
+
+#: src/routines.rs:191
+msgid "daily"
+msgstr "harian"
+
+#: src/subvol_ui.rs:62
+msgid "default"
+msgstr "bawaan"
+
+#: src/routines.rs:194
+msgid "disabled in its configuration"
+msgstr "dinonaktifkan dalam konfigurasinya"
+
+#: src/overview.rs:270
+msgid "flush"
+msgstr "pengosongan tembolok"
+
+#: src/overview.rs:272
+msgid "generation"
+msgstr "generasi"
+
+#: src/routines.rs:193
+msgid "monthly"
+msgstr "bulanan"
+
+#: src/session.rs:341
+msgid "no input"
+msgstr "tidak ada masukan"
+
+#: src/session.rs:342
+msgid "no output"
+msgstr "tidak ada keluaran"
+
+#: src/overview.rs:269 src/scrub.rs:216
+msgid "read"
+msgstr "baca"
+
+#: src/subvol_ui.rs:65
+msgid "read-only"
+msgstr "hanya baca"
+
+#: src/subvol_ui.rs:71
+msgid "snapshot of {arg0}"
+msgstr "rekam jepret dari {arg0}"
+
+#: src/scrub.rs:218
+msgid "superblock"
+msgstr "superblok"
+
+#: src/routines_ui.rs:97
+msgid "systemd timers running btrfs scrub or btrfs balance on this filesystem: distribution timers and any you add."
+msgstr "pewaktu systemd yang menjalankan btrfs scrub atau btrfs balance pada sistem berkas ini: milik distribusi dan yang Anda tambahkan."
+
+#: src/scrub.rs:219
+msgid "total"
+msgstr "total"
+
+#: src/storage_ui.rs:186
+msgid "unrecognized btrfs response: “{arg0}”"
+msgstr "respons btrfs tidak dikenali: “{arg0}”"
+
+#: src/storage_ui.rs:185
+msgid "unrecognized btrfs response: “{line}”"
+msgstr "respons btrfs tidak dikenali: “{line}”"
+
+#: src/storage_ui.rs:193
+msgid "unrecognized compression: “{v}”"
+msgstr "kompresi tidak dikenali: “{v}”"
+
+#: src/scrub.rs:217
+msgid "verification"
+msgstr "verifikasi"
+
+#: src/routines.rs:192
+msgid "weekly"
+msgstr "mingguan"
+
+#: src/overview.rs:268
+msgid "write"
+msgstr "tulis"
+
+#: src/storage_ui.rs:17
+msgid "{alg}, level {level}"
+msgstr "{alg}, tingkat {level}"
+
+#: src/overview.rs:205
+msgid "{arg0} allocated; used space is unknown"
+msgstr "{arg0} dialokasikan; ruang terpakai tidak diketahui"
+
+#: src/routines_ui.rs:87
+msgid "{arg0} ended with “{res}” (code {code}). See the system log (journalctl -u {arg1}) for details."
+msgstr "{arg0} berakhir dengan “{res}” (kode {code}). Lihat log sistem (journalctl -u {arg1}) untuk rinciannya."
+
+#: src/storage_ui.rs:160
+msgid "{arg0} exclusive"
+msgstr "{arg0} eksklusif"
+
+#: src/overview.rs:374
+msgid "{arg0} free for new chunks of any type"
+msgstr "{arg0} bebas untuk bongkah baru jenis apa pun"
+
+#: src/scrub_ui.rs:331
+msgid "{arg0} of {arg1}"
+msgstr "{arg0} dari {arg1}"
+
+#: src/storage_ui.rs:49
+msgid "{arg0} quota groups"
+msgstr "{arg0} grup kuota"
+
+#: src/storage_ui.rs:159
+msgid "{arg0} referenced"
+msgstr "{arg0} dirujuk"
+
+#: src/storage_ui.rs:158
+msgid "{arg0} referenced, {arg1} exclusive"
+msgstr "{arg0} dirujuk, {arg1} eksklusif"
+
+#: src/overview.rs:203
+msgid "{arg0} used of {arg1} allocated"
+msgstr "{arg0} terpakai dari {arg1} yang dialokasikan"
+
+#: src/overview.rs:204
+msgid "{arg0} used; allocated space is unknown"
+msgstr "{arg0} terpakai; ruang yang dialokasikan tidak diketahui"
+
+#: src/scrub_ui.rs:48
+msgid "{c} corrected"
+msgstr "{c} diperbaiki"
+
+#: src/balance_ui.rs:314
+msgid "{c} of about {e} chunks"
+msgstr "{c} dari sekitar {e} bongkah"
+
+#: src/balance_ui.rs:320
+msgid "{l}% remaining"
+msgstr "Tersisa {l}%"
+
+#: src/window.rs:1010
+msgid "{now} The change only affects future writes. “None” disables compression even if the mount enables it."
+msgstr "{now} Perubahan hanya memengaruhi penulisan berikutnya. “Tidak ada” menonaktifkan kompresi meskipun kait mengaktifkannya."
+
+#: src/balance_ui.rs:317
+msgid "{n} considered"
+msgstr "{n} dipertimbangkan"
+
+#: src/overview.rs:38
+msgid "{n} disk error recorded"
+msgid_plural "{n} disk errors recorded"
+msgstr[0] "{n} galat disk tercatat"
+
+#: src/ops.rs:310
+msgid "{n} operations in progress"
+msgstr "{n} operasi sedang berlangsung"
+
+#: src/subvol_ui.rs:226
+msgid "{n} snapshot"
+msgid_plural "{n} snapshots"
+msgstr[0] "{n} rekam jepret"
+
+#: src/subvol_ui.rs:201
+msgid "{n} subvolume"
+msgid_plural "{n} subvolumes"
+msgstr[0] "{n} subvolume"
+
+#: src/scrub_ui.rs:289
+msgid "{started} · continues even if you close the window"
+msgstr "{started} · berlanjut meskipun jendela ditutup"
+
+#: src/scrub_ui.rs:291 src/scrub_ui.rs:292
+msgid "{started}{lasted} · can be resumed"
+msgstr "{started}{lasted} · dapat dilanjutkan"
+
+#: src/overview.rs:65
+msgid "{summary}. Btrfs corrected them using another copy; if they recur, the device may be failing."
+msgstr "{summary}. Btrfs memperbaikinya dengan salinan lain; jika terulang, perangkat mungkin mulai rusak."
+
+#: src/overview.rs:67
+msgid "{summary}. Btrfs does not indicate that they were corrected. Check scrub status under “Maintenance”; if they recur, the device may be failing."
+msgstr "{summary}. Btrfs tidak menyatakan bahwa galat telah diperbaiki. Lihat status pemeriksaan di “Pemeliharaan”; jika terulang, perangkat mungkin mulai rusak."
+
+#: src/overview.rs:63
+msgid "{summary}. Uncorrectable errors indicate damaged data without a good copy: recover those files from a backup."
+msgstr "{summary}. Galat yang tidak dapat diperbaiki menandakan data rusak tanpa salinan yang baik: pulihkan berkas tersebut dari cadangan."
+
+#: src/scrub_ui.rs:334
+msgid "{t} remaining"
+msgstr "Tersisa {t}"
+
+#: src/scrub_ui.rs:51
+msgid "{u} uncorrected"
+msgstr "{u} tidak diperbaiki"
+
+#: src/window.rs:1127
+msgid "“Maintenance” is locked"
+msgstr "“Pemeliharaan” terkunci"
+
+#: src/i18n.rs:372
+msgctxt "language autonym"
+msgid "English"
+msgstr "Bahasa Indonesia"
+
+# TODO: translate (English fallback)
+#: src/management.rs:152
+msgid "Add device"
+msgstr "Add device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:109
+msgid "Allow writing"
+msgstr "Allow writing"
+
+# TODO: translate (English fallback)
+#: src/management.rs:304
+msgid "Apply"
+msgstr "Apply"
+
+# TODO: translate (English fallback)
+#: src/management.rs:165
+msgid "Backups"
+msgstr "Backups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:119
+msgid "Change label"
+msgstr "Change label"
+
+# TODO: translate (English fallback)
+#: src/management.rs:141
+msgid "Clear stale quota groups"
+msgstr "Clear stale quota groups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:270
+msgid "Continue"
+msgstr "Continue"
+
+# TODO: translate (English fallback)
+#: src/management.rs:158
+msgid "Convert data profile"
+msgstr "Convert data profile"
+
+# TODO: translate (English fallback)
+#: src/management.rs:99
+msgid "Create read-only snapshot"
+msgstr "Create read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:94
+msgid "Create subvolume"
+msgstr "Create subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:131
+msgid "Create swap file"
+msgstr "Create swap file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:105
+msgid "Create writable snapshot"
+msgstr "Create writable snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:195
+msgid "Data on the new device may be lost. Check the device carefully."
+msgstr "Data on the new device may be lost. Check the device carefully."
+
+# TODO: translate (English fallback)
+#: src/management.rs:134
+msgid "Defragment folder"
+msgstr "Defragment folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:117
+msgid "Delete subvolume"
+msgstr "Delete subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:185
+msgid "Destination folder"
+msgstr "Destination folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:150
+msgid "Device ID"
+msgstr "Device ID"
+
+# TODO: translate (English fallback)
+#: src/management.rs:151
+msgid "Device IDs"
+msgstr "Device IDs"
+
+# TODO: translate (English fallback)
+#: src/management.rs:169
+msgid "Export snapshot"
+msgstr "Export snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:118
+msgid "Filesystem"
+msgstr "Filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:292
+msgid "Fill in the required fields and use absolute paths."
+msgstr "Fill in the required fields and use absolute paths."
+
+# TODO: translate (English fallback)
+#: src/management.rs:92
+msgid "Folder"
+msgstr "Folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:182
+msgid "Import snapshot"
+msgstr "Import snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:115
+msgid "Limit (10G, none)"
+msgstr "Limit (10G, none)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:145
+msgid "Limit scrub speed per device"
+msgstr "Limit scrub speed per device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:114
+msgid "Limit space"
+msgstr "Limit space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:108
+msgid "Make read-only"
+msgstr "Make read-only"
+
+# TODO: translate (English fallback)
+#: src/management.rs:37 src/window.rs:136
+msgid "Management"
+msgstr "Management"
+
+# TODO: translate (English fallback)
+#: src/management.rs:149
+msgid "New device (/dev/…)"
+msgstr "New device (/dev/…)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:91
+msgid "New path"
+msgstr "New path"
+
+# TODO: translate (English fallback)
+#: src/management.rs:172
+msgid "New stream file"
+msgstr "New stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:45
+msgid "No mount point"
+msgstr "No mount point"
+
+# TODO: translate (English fallback)
+#: src/management.rs:202
+msgid "Only import trusted streams. Untrusted streams can damage your files."
+msgstr "Only import trusted streams. Untrusted streams can damage your files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:346
+msgid "Operation failed"
+msgstr "Operation failed"
+
+# TODO: translate (English fallback)
+#: src/management.rs:175
+msgid "Parent for incremental export (optional)"
+msgstr "Parent for incremental export (optional)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:171
+msgid "Read-only snapshot"
+msgstr "Read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:138
+msgid "Recompress folder with Zstd"
+msgstr "Recompress folder with Zstd"
+
+# TODO: translate (English fallback)
+#: src/management.rs:200
+msgid "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+msgstr "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+
+# TODO: translate (English fallback)
+#: src/management.rs:153
+msgid "Remove device"
+msgstr "Remove device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:154
+msgid "Replace device"
+msgstr "Replace device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:164
+msgid "Reset error counters"
+msgstr "Reset error counters"
+
+# TODO: translate (English fallback)
+#: src/management.rs:124
+msgid "Resize filesystem"
+msgstr "Resize filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:110
+msgid "Set as default"
+msgstr "Set as default"
+
+# TODO: translate (English fallback)
+#: src/management.rs:120
+msgid "Shared and exclusive space"
+msgstr "Shared and exclusive space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:125
+msgid "Size (+10G, -2G, 1:max)"
+msgstr "Size (+10G, -2G, 1:max)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:132
+msgid "Size (2G)"
+msgstr "Size (2G)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:146
+msgid "Speed (50M, 0)"
+msgstr "Speed (50M, 0)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:90
+msgid "Subvolume"
+msgstr "Subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:95
+msgid "Subvolume properties"
+msgstr "Subvolume properties"
+
+# TODO: translate (English fallback)
+#: src/management.rs:127
+msgid "Sync pending writes"
+msgstr "Sync pending writes"
+
+# TODO: translate (English fallback)
+#: src/management.rs:204
+msgid "The export is private to root. A failed transfer may leave an incomplete file."
+msgstr "The export is private to root. A failed transfer may leave an incomplete file."
+
+# TODO: translate (English fallback)
+#: src/management.rs:206
+msgid "The recorded error counts will be lost."
+msgstr "The recorded error counts will be lost."
+
+# TODO: translate (English fallback)
+#: src/management.rs:194
+msgid "This changes future mounts and may affect startup."
+msgstr "This changes future mounts and may affect startup."
+
+# TODO: translate (English fallback)
+#: src/management.rs:197
+msgid "This may relocate data or reduce redundancy. Check your backup first."
+msgstr "This may relocate data or reduce redundancy. Check your backup first."
+
+# TODO: translate (English fallback)
+#: src/management.rs:193
+msgid "This permanently deletes the selected subvolume and its files."
+msgstr "This permanently deletes the selected subvolume and its files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:184
+msgid "Trusted stream file"
+msgstr "Trusted stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:220 src/management.rs:50
+msgid "Update the administrator helper before using these actions"
+msgstr "Update the administrator helper before using these actions"
+
+msgid "Check unmounted filesystem…"
+msgstr "Periksa sistem berkas yang tidak dikaitkan…"
+
+msgid "Check unmounted filesystem"
+msgstr "Periksa sistem berkas yang tidak dikaitkan"
+
+msgid "btrfs check --readonly reads the whole filesystem and reports any errors. It changes nothing. On large disks it can take a long time."
+msgstr "btrfs check --readonly membaca seluruh sistem berkas dan melaporkan setiap galat. Tidak ada yang diubah. Pada disk besar prosesnya bisa lama."
+
+msgid "No unmounted Btrfs filesystems"
+msgstr "Tidak ada sistem berkas Btrfs yang tidak dikaitkan"
+
+msgid "Check"
+msgstr "Periksa"
+
+msgid "No errors found"
+msgstr "Tidak ditemukan galat"
+
+msgid "Errors found"
+msgstr "Ditemukan galat"
+
+msgid "Check cancelled"
+msgstr "Pemeriksaan dibatalkan"
+
+msgid "A check is already running on this filesystem"
+msgstr "Pemeriksaan sedang berlangsung pada sistem berkas ini"

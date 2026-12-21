@@ -1,0 +1,1620 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: btrfs-gtk 0.1.0\n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/routines_ui.rs:33
+msgid " (completed successfully)"
+msgstr " （已成功完成）"
+
+#: src/routines.rs:150
+msgid " (configured in {path})"
+msgstr " （配置在 {path} 中）"
+
+#: src/routines_ui.rs:36
+msgid " (failed with code {c})"
+msgstr " （失败，代码 {c}）"
+
+#: src/storage_ui.rs:21
+msgid " (forced: tries to compress everything)"
+msgstr " （强制：尝试压缩所有内容）"
+
+#: src/routines_ui.rs:35
+msgid " (found uncorrectable errors)"
+msgstr " （发现无法修复的错误）"
+
+#: src/routines_ui.rs:37
+msgid " (was interrupted)"
+msgstr " （已中断）"
+
+#: src/routines.rs:150
+msgid " · Does not include this filesystem{arg0}"
+msgstr " · 不包含此文件系统{arg0}"
+
+#: src/storage_ui.rs:51
+msgid " · Out of date: rescan recommended"
+msgstr " · 已过期，建议重新扫描"
+
+#: src/overview.rs:403
+msgid " · This kernel requires administrator permissions to report errors"
+msgstr " · 此内核需要管理员权限才能报告错误"
+
+#: src/overview.rs:212
+msgid " · occupies {arg0} on disk"
+msgstr " · 占用磁盘空间 {arg0}"
+
+#: src/scrub_ui.rs:287
+msgid " · took {d}"
+msgstr " · 耗时 {d}"
+
+#: src/subvol_ui.rs:203
+msgid ". Enable quotas to see how much space each one uses"
+msgstr "。启用配额可查看各项的空间用量"
+
+#: src/subvol_ui.rs:206
+msgid ". The default is the filesystem root (ID 5)"
+msgstr "。默认为文件系统根目录（ID 5）"
+
+#: src/balance_ui.rs:109
+msgid ": unallocated space has not changed"
+msgstr "：未分配空间没有变化"
+
+#: src/balance_ui.rs:108
+msgid ": {arg0} more unallocated"
+msgstr "：未分配空间增加了 {arg0}"
+
+#: src/window.rs:1022
+msgid "A compression change is already in progress on this filesystem"
+msgstr "此文件系统正在更改压缩设置"
+
+#: src/storage_ui.rs:111
+msgid "A folder or file"
+msgstr "文件夹或文件"
+
+#: src/window.rs:841
+msgid "A quota change is already in progress on this filesystem"
+msgstr "此文件系统正在更改配额"
+
+#: src/scrub_ui.rs:293
+msgid "A scrub has never been run"
+msgstr "从未运行过校验"
+
+#: src/scrub_ui.rs:85
+msgid "A scrub is already running"
+msgstr "校验已在运行"
+
+#: src/window.rs:95
+msgid "About btrfs Volumes"
+msgstr "关于 btrfs 卷"
+
+#: src/overview.rs:80
+msgid "Activating a swap file"
+msgstr "正在启用交换文件"
+
+#: src/overview.rs:76
+msgid "Adding a device"
+msgstr "正在添加设备"
+
+#: src/routines.rs:173
+msgid "Additional timer: {timer}"
+msgstr "附加定时器：{timer}"
+
+#: src/overview.rs:206
+msgid "Allocated and used space are unknown"
+msgstr "已分配和已使用空间未知"
+
+#: src/ops.rs:311
+msgid "An operation failed"
+msgstr "操作失败"
+
+#: src/balance_ui.rs:270
+msgid "Another operation is in progress: {arg0}"
+msgstr "另一个操作正在进行：{arg0}"
+
+#: src/window.rs:92
+msgid "Appearance"
+msgstr "外观"
+
+#: src/session.rs:350
+msgid "Authentication cancelled"
+msgstr "已取消身份验证"
+
+#: src/balance_ui.rs:196
+msgid "Balance"
+msgstr "平衡"
+
+#: src/balance_ui.rs:120
+msgid "Balance failed"
+msgstr "平衡失败"
+
+#: src/balance_ui.rs:63
+msgid "Balance is no longer being monitored"
+msgstr "已停止监视平衡操作"
+
+#: src/window.rs:1321
+msgid "Balance of “{title}”"
+msgstr "“{title}”的平衡操作"
+
+#: src/balance_ui.rs:265 src/overview.rs:75
+msgid "Balance paused"
+msgstr "平衡已暂停"
+
+#: src/balance_ui.rs:258 src/balance_ui.rs:260 src/balance_ui.rs:262
+#: src/overview.rs:74
+msgid "Balance running"
+msgstr "正在执行平衡"
+
+#: src/overview.rs:39
+msgid "Btrfs counts these since the filesystem was created or the counters were reset. See the error types in the device section below."
+msgstr "Btrfs 从创建文件系统或重置计数器时开始计数。错误类型见下方设备部分。"
+
+#: src/window.rs:1413
+msgid "Btrfs status and maintenance"
+msgstr "Btrfs 状态和维护"
+
+#: src/window.rs:1219
+msgid "Btrfs will move the contents of underused chunks into other chunks and return their space to “unallocated”. It involves intensive disk access and may take a while. The kernel performs it: it continues even if you close the window, and can be paused or cancelled."
+msgstr "Btrfs 会把利用率低的块组中的内容移至其他块组，并将其空间归为“未分配”。此操作会频繁访问磁盘，可能需要一段时间。它由内核执行，即使关闭窗口也会继续，可以暂停或取消。"
+
+#: src/window.rs:628
+msgid "Btrfs will read all data and metadata on the devices. This may take hours and involves intensive disk access. The kernel performs it: it continues even if you close the window, and can be stopped and resumed."
+msgstr "Btrfs 将读取设备上的所有数据和元数据。这可能需要数小时，并会频繁访问磁盘。此操作由内核执行，即使关闭窗口也会继续，可以停止和恢复。"
+
+#: src/window.rs:766
+msgid "Btrfs will track the space used by every subvolume and snapshot. This has a performance cost, especially with many snapshots. Snapper uses quotas if QGROUP is configured."
+msgstr "Btrfs 将跟踪各子卷和快照的空间用量。这会影响性能，快照很多时尤其如此。如果配置了 QGROUP，Snapper 会使用配额。"
+
+#: src/overview.rs:418
+msgid "By Btrfs device number, as in “btrfs device stats”."
+msgstr "按 Btrfs 设备编号排列，与“btrfs device stats”相同。"
+
+#: src/balance_ui.rs:265
+msgid "Can be resumed or cancelled"
+msgstr "可恢复或取消"
+
+#: src/balance_ui.rs:221
+msgid "Cancel"
+msgstr "取消"
+
+#: src/window.rs:1239
+msgid "Cancel balance?"
+msgstr "取消平衡吗？"
+
+#: src/balance_ui.rs:134
+msgid "Cancellation requested, but btrfs did not report the outcome{freed}."
+msgstr "已请求取消，但 btrfs 未报告结果{freed}。"
+
+#: src/balance_ui.rs:117 src/balance_ui.rs:131
+msgid "Cancelled"
+msgstr "已取消"
+
+#: src/balance_ui.rs:254
+msgid "Cancelling…"
+msgstr "正在取消…"
+
+#: src/scrub_ui.rs:87
+msgid "Cannot scrub while a device is being replaced"
+msgstr "更换设备时无法校验"
+
+#: src/balance_ui.rs:84
+msgid "Cannot start a balance: {arg0}"
+msgstr "无法开始平衡：{arg0}"
+
+#: src/balance_ui.rs:269
+msgid "Cannot start now"
+msgstr "现在无法启动"
+
+#: src/window.rs:618
+msgid "Check only"
+msgstr "仅检查"
+
+#: src/scrub_ui.rs:221
+msgid "Check scrub status"
+msgstr "检查校验状态"
+
+#: src/scrub_ui.rs:217
+msgid "Check status"
+msgstr "检查状态"
+
+#: src/balance_ui.rs:260 src/balance_ui.rs:266 src/routines_ui.rs:111
+#: src/scrub_ui.rs:282
+msgid "Checking…"
+msgstr "正在检查…"
+
+#: src/overview.rs:459
+msgid "Checksum"
+msgstr "校验和"
+
+#: src/window.rs:977
+msgid "Choose a folder"
+msgstr "选择文件夹"
+
+#: src/window.rs:1421
+msgid "Close"
+msgstr "关闭"
+
+#: src/balance_ui.rs:197
+msgid "Compacts underused chunks and returns their space to “unallocated”. This is not routine maintenance: it is useful when unallocated space is low."
+msgstr "合并利用率低的块组并将其空间归为“未分配”。这不是常规维护操作，在未分配空间不足时很有用。"
+
+#: src/ops.rs:313
+msgid "Completed"
+msgstr "已完成"
+
+#: src/scrub_ui.rs:72
+msgid "Completed with errors"
+msgstr "已完成，有错误"
+
+#: src/ops.rs:312
+msgid "Completed with warnings"
+msgstr "已完成，有警告"
+
+#: src/scrub_ui.rs:74
+msgid "Completed without an error summary"
+msgstr "已完成，未提供错误摘要"
+
+#: src/scrub_ui.rs:71
+msgid "Completed without errors"
+msgstr "已完成，无错误"
+
+#: src/balance_ui.rs:118
+msgid "Completed{freed}"
+msgstr "已完成{freed}"
+
+#: src/storage_ui.rs:98 src/window.rs:994
+msgid "Compression"
+msgstr "压缩"
+
+#: src/window.rs:1009
+msgid "Compression of “{path}”"
+msgstr "“{path}”的压缩设置"
+
+#: src/window.rs:1037
+msgid "Compression of “{path}”: {arg0}"
+msgstr "“{path}”的压缩设置：{arg0}"
+
+#: src/balance_ui.rs:258
+msgid "Continues even if you close the window"
+msgstr "即使关闭窗口也会继续"
+
+#: src/window.rs:1256
+msgid "Could not cancel balance: {e}"
+msgstr "无法取消平衡：{e}"
+
+#: src/window.rs:1035
+msgid "Could not change compression of “{path}”: {e}"
+msgstr "无法更改“{path}”的压缩设置：{e}"
+
+#: src/window.rs:1130
+msgid "Could not change {timer}: {e}"
+msgstr "无法更改 {timer}：{e}"
+
+#: src/session.rs:352
+msgid "Could not open the administrator session (code {c})"
+msgstr "无法打开管理员会话（代码 {c}）"
+
+#: src/window.rs:1177
+msgid "Could not pause balance: {e}"
+msgstr "无法暂停平衡：{e}"
+
+#: src/window.rs:1100
+msgid "Could not query systemd"
+msgstr "无法查询 systemd"
+
+#: src/overview.rs:248
+msgid "Could not read"
+msgstr "无法读取"
+
+#: src/balance_ui.rs:123
+msgid "Could not read the btrfs result."
+msgstr "无法读取 btrfs 的结果。"
+
+#: src/window.rs:1004
+msgid "Could not read the current setting ({e})."
+msgstr "无法读取当前设置（{e}）。"
+
+#: src/subvol_ui.rs:197
+msgid "Could not read the list"
+msgstr "无法读取列表"
+
+#: src/window.rs:727
+msgid "Could not read the outcome. Check scrub status."
+msgstr "无法读取结果。请检查校验状态。"
+
+#: src/window.rs:901
+msgid "Could not reload the subvolume list: {e}"
+msgstr "无法重新加载子卷列表：{e}"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "无法保存外观设置"
+
+#: src/i18n.rs:343
+msgid "Could not save language: {error}"
+msgstr "无法保存语言设置：{error}"
+
+#: src/session.rs:402
+msgid "Could not send the command to the administrator session: {e}"
+msgstr "无法将命令发送到管理员会话：{e}"
+
+#: src/window.rs:604
+msgid "Could not stop scrub: {e}"
+msgstr "无法停止校验：{e}"
+
+#: src/window.rs:1038
+msgid "Could not verify compression of “{path}”: {e}"
+msgstr "无法验证“{path}”的压缩设置：{e}"
+
+#: src/storage_ui.rs:174
+msgid "Could not verify quota status"
+msgstr "无法验证配额状态"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "深色"
+
+#: src/overview.rs:362
+msgid "Data"
+msgstr "数据"
+
+#: src/window.rs:1240
+msgid "Data already moved stays where it is; the remaining work will not be done. If it is running, the current chunk finishes before stopping."
+msgstr "已移动的数据将保留在当前位置，剩余工作将取消。如果操作正在运行，会在处理完当前块组后停止。"
+
+#: src/overview.rs:363
+msgid "Data and metadata"
+msgstr "数据和元数据"
+
+#: src/window.rs:1202
+msgid "Data chunks to compact"
+msgstr "要合并的数据块组"
+
+#: src/overview.rs:427
+msgid "Device no. {id}"
+msgstr "设备编号 {id}"
+
+#: src/overview.rs:31
+msgid "Device no. {id} is missing"
+msgstr "缺少编号为 {id} 的设备"
+
+#: src/overview.rs:381
+msgid "Device sizes"
+msgstr "设备大小"
+
+#: src/overview.rs:394
+msgid "Devices"
+msgstr "设备"
+
+#: src/window.rs:776
+msgid "Disable quotas?"
+msgstr "禁用配额吗？"
+
+#: src/storage_ui.rs:85
+msgid "Disabled"
+msgstr "已禁用"
+
+#: src/storage_ui.rs:58
+msgid "Disable…"
+msgstr "禁用…"
+
+#: src/overview.rs:358
+msgid "Disk space distribution"
+msgstr "磁盘空间分布"
+
+#: src/ops.rs:215
+msgid "Dismiss"
+msgstr "忽略"
+
+#: src/routines.rs:126
+msgid "Distribution timer for {mount}"
+msgstr "发行版为 {mount} 提供的定时器"
+
+#: src/window.rs:619
+msgid "Does not try to repair damaged data"
+msgstr "不尝试修复损坏的数据"
+
+#: src/window.rs:1195
+msgid "Empty only"
+msgstr "仅空块组"
+
+#: src/window.rs:765
+msgid "Enable quotas?"
+msgstr "启用配额吗？"
+
+#: src/storage_ui.rs:48
+msgid "Enabled"
+msgstr "已启用"
+
+#: src/storage_ui.rs:48
+msgid "Enabled (simple)"
+msgstr "已启用（简单模式）"
+
+#: src/routines_ui.rs:27
+msgid "Enabled, but the timer is not running"
+msgstr "已启用，但定时器未运行"
+
+#: src/storage_ui.rs:87
+msgid "Enable…"
+msgstr "启用…"
+
+#: src/scrub_ui.rs:259
+msgid "Errors"
+msgstr "错误"
+
+#: src/overview.rs:417
+msgid "Errors per device"
+msgstr "各设备错误"
+
+#: src/overview.rs:465
+msgid "Features"
+msgstr "功能"
+
+#: src/balance_ui.rs:254 src/balance_ui.rs:256
+msgid "Finishing the current chunk"
+msgstr "正在完成当前块组"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "跟随系统"
+
+#: src/window.rs:1421
+msgid "General"
+msgstr "常规"
+
+#: src/routines_ui.rs:43
+msgid "Has not run yet"
+msgstr "尚未运行"
+
+#: src/window.rs:1203
+msgid "Higher: frees more space and takes longer"
+msgstr "值越高，释放空间越多，耗时越长"
+
+#: src/overview.rs:51
+msgid "If Btrfs needs a new metadata chunk ({arg0} on disk) and there is no room, it will report “no space” even if there is space in data chunks. A balance (under “Maintenance”) can compact underused chunks and free space."
+msgstr "如果 Btrfs 需要新的元数据块组（占用磁盘空间 {arg0}）而空间不足，即使数据块组中有空间，也会报告“没有空间”。“维护”中的平衡操作可以合并利用率低的块组，释放空间。"
+
+#: src/window.rs:1208
+msgid "Include metadata"
+msgstr "包含元数据"
+
+#: src/overview.rs:450
+msgid "Information"
+msgstr "信息"
+
+#: src/window.rs:725
+msgid "Interrupted; can be resumed"
+msgstr "已中断，可恢复"
+
+#: src/window.rs:1006
+msgid "It currently has its own setting: {c}."
+msgstr "当前使用独立设置：{c}。"
+
+#: src/window.rs:1005
+msgid "It currently uses the mount setting."
+msgstr "当前使用挂载设置。"
+
+#: src/window.rs:1421 src/window.rs:94
+msgid "Keyboard shortcuts"
+msgstr "键盘快捷键"
+
+#: src/overview.rs:452
+msgid "Label"
+msgstr "卷标"
+
+#: src/window.rs:93 src/window.rs:97
+msgid "Language"
+msgstr "语言"
+
+#: src/i18n.rs:340
+msgid "Language saved. Restart the application to apply it."
+msgstr "已保存语言设置。重启应用后生效。"
+
+#: src/scrub_ui.rs:290
+msgid "Last scrub completed"
+msgstr "上次校验已完成"
+
+#: src/scrub_ui.rs:292
+msgid "Last scrub interrupted"
+msgstr "上次校验已中断"
+
+#: src/scrub_ui.rs:291
+msgid "Last scrub stopped"
+msgstr "上次校验已停止"
+
+#: src/routines_ui.rs:41
+msgid "Last: {arg0}{result}"
+msgstr "上次：{arg0}{result}"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "浅色"
+
+#: src/window.rs:100
+msgid "Main menu"
+msgstr "主菜单"
+
+#: src/window.rs:131
+msgid "Maintenance"
+msgstr "维护"
+
+#: src/window.rs:228
+msgid "Maintenance requires administrator permissions"
+msgstr "维护需要管理员权限"
+
+#: src/overview.rs:364
+msgid "Metadata"
+msgstr "元数据"
+
+#: src/overview.rs:425
+msgid "Missing · {sub}"
+msgstr "缺失 · {sub}"
+
+#: src/balance_ui.rs:218
+msgid "Monitor progress"
+msgstr "监视进度"
+
+#: src/balance_ui.rs:128 src/window.rs:1361 src/window.rs:712
+msgid "Monitoring stopped"
+msgstr "已停止监视"
+
+#: src/storage_ui.rs:102
+msgid "Mount option"
+msgstr "挂载选项"
+
+#: src/overview.rs:454
+msgid "Mount point"
+msgid_plural "Mount points"
+msgstr[0] "挂载点"
+
+#: src/window.rs:987
+msgid "Mount setting"
+msgstr "挂载设置"
+
+#: src/overview.rs:330
+msgid "Needs attention"
+msgstr "需要注意"
+
+#: src/routines_ui.rs:26
+msgid "Next: {arg0}"
+msgstr "下次：{arg0}"
+
+#: src/session.rs:460
+msgid "No administrator session"
+msgstr "无管理员会话"
+
+#: src/balance_ui.rs:272
+msgid "No balance running"
+msgstr "没有正在运行的平衡操作"
+
+#: src/balance_ui.rs:86
+msgid "No balance to cancel"
+msgstr "没有可取消的平衡操作"
+
+#: src/storage_ui.rs:105
+msgid "No compression (mount “compress” option)"
+msgstr "不压缩（挂载选项“compress”）"
+
+#: src/overview.rs:423
+msgid "No data"
+msgstr "无数据"
+
+#: src/overview.rs:265 src/scrub_ui.rs:38
+msgid "No errors"
+msgstr "无错误"
+
+#: src/overview.rs:452
+msgid "No label"
+msgstr "无卷标"
+
+#: src/balance_ui.rs:116 src/balance_ui.rs:133 src/balance_ui.rs:142
+#: src/window.rs:727
+msgid "No longer running"
+msgstr "已停止运行"
+
+#: src/routines_ui.rs:137
+msgid "No maintenance timers"
+msgstr "没有维护定时器"
+
+#: src/window.rs:141
+msgid "No mounted Btrfs filesystems"
+msgstr "没有已挂载的 Btrfs 文件系统"
+
+#: src/balance_ui.rs:85
+msgid "No paused balance to resume"
+msgstr "没有已暂停且可恢复的平衡操作"
+
+#: src/overview.rs:462
+msgid "Node and sector size"
+msgstr "节点和扇区大小"
+
+#: src/window.rs:987
+msgid "None"
+msgstr "无"
+
+#: src/session.rs:351
+msgid "Not authorized"
+msgstr "没有授权"
+
+#: src/storage_ui.rs:99
+msgid "Only affects future writes; existing data is unchanged."
+msgstr "只影响今后的写入，现有数据不变。"
+
+#: src/overview.rs:343
+msgid "Operation in progress"
+msgstr "正在执行操作"
+
+#: src/balance_ui.rs:219
+msgid "Pause"
+msgstr "暂停"
+
+#: src/balance_ui.rs:136
+msgid "Pause not confirmed"
+msgstr "未确认暂停"
+
+#: src/balance_ui.rs:115 src/balance_ui.rs:127
+msgid "Paused; can be resumed"
+msgstr "已暂停，可恢复"
+
+#: src/balance_ui.rs:256
+msgid "Pausing…"
+msgstr "正在暂停…"
+
+#: src/routines.rs:157 src/routines.rs:180
+msgid "Periodic balance"
+msgstr "定期平衡"
+
+#: src/routines.rs:125 src/routines.rs:157 src/routines.rs:180
+msgid "Periodic scrub"
+msgstr "定期校验"
+
+#: src/scrub_ui.rs:283
+msgid "Press refresh to check"
+msgstr "点击刷新以检查"
+
+#: src/balance_ui.rs:262
+msgid "Press “Monitor progress” to see how much remains"
+msgstr "点击“监视进度”查看剩余工作量"
+
+#: src/window.rs:1373
+msgid "Previous balance of “{title}”: {message}"
+msgstr "“{title}”上次平衡结果：{message}"
+
+#: src/storage_ui.rs:127
+msgid "Quota group {l}/{id}"
+msgstr "配额组 {l}/{id}"
+
+#: src/storage_ui.rs:42
+msgid "Quotas"
+msgstr "配额"
+
+#: src/overview.rs:44
+msgid "Quotas are out of date"
+msgstr "配额已过期"
+
+#: src/storage_ui.rs:171 src/window.rs:800
+msgid "Quotas disabled"
+msgstr "已禁用配额"
+
+#: src/storage_ui.rs:170 src/window.rs:800
+msgid "Quotas enabled"
+msgstr "已启用配额"
+
+#: src/subvol_ui.rs:196
+msgid "Reading the list…"
+msgstr "正在读取列表…"
+
+#: src/scrub_ui.rs:208
+msgid "Reads all data and metadata and verifies their checksums. With redundant copies (DUP, RAID1…), it repairs damaged data."
+msgstr "读取所有数据和元数据并验证校验和。如果存在冗余副本（DUP、RAID1 等），还会修复损坏的数据。"
+
+#: src/window.rs:1421
+msgid "Refresh"
+msgstr "刷新"
+
+#: src/subvol_ui.rs:95
+msgid "Reload the list"
+msgstr "重新加载列表"
+
+#: src/overview.rs:77
+msgid "Removing a device"
+msgstr "正在移除设备"
+
+#: src/overview.rs:78
+msgid "Replacing a device"
+msgstr "正在更换设备"
+
+#: src/routines_ui.rs:83
+msgid "Reported by {arg0}. Check scrub status under “Maintenance” for details."
+msgstr "由 {arg0} 报告。详情请查看“维护”中的校验状态。"
+
+#: src/storage_ui.rs:57
+msgid "Rescan"
+msgstr "重新扫描"
+
+#: src/window.rs:783
+msgid "Rescanning quotas in the background"
+msgstr "正在后台重新扫描配额"
+
+#: src/overview.rs:79
+msgid "Resizing"
+msgstr "正在调整大小"
+
+#: src/balance_ui.rs:220 src/scrub_ui.rs:224
+msgid "Resume"
+msgstr "继续"
+
+#: src/scrub_ui.rs:286
+msgid "Resumed on {when}"
+msgstr "已于 {when} 恢复"
+
+#: src/subvol_ui.rs:197
+msgid "Retry"
+msgstr "重试"
+
+#: src/routines_ui.rs:96
+msgid "Routines"
+msgstr "例行任务"
+
+#: src/scrub_ui.rs:207
+msgid "Scrub"
+msgstr "校验"
+
+#: src/window.rs:686
+msgid "Scrub of “{title}”"
+msgstr "校验“{title}”"
+
+#: src/scrub_ui.rs:289 src/window.rs:457
+msgid "Scrub running"
+msgstr "正在校验"
+
+#: src/subvol_ui.rs:101
+msgid "Show"
+msgstr "显示"
+
+#: src/window.rs:216
+msgid "Simulated data: read-only"
+msgstr "模拟数据：只读"
+
+#: src/subvol_ui.rs:244
+msgid "Snapshots without a source"
+msgstr "无源子卷的快照"
+
+#: src/overview.rs:353
+msgid "Space"
+msgstr "空间"
+
+#: src/window.rs:1218
+msgid "Start a balance on “{arg0}”?"
+msgstr "对“{arg0}”执行平衡操作吗？"
+
+#: src/window.rs:627
+msgid "Start a scrub on “{arg0}”?"
+msgstr "开始校验“{arg0}”吗？"
+
+#: src/scrub_ui.rs:286
+msgid "Started on {when}"
+msgstr "已于 {when} 开始"
+
+#: src/balance_ui.rs:217 src/scrub_ui.rs:222
+msgid "Start…"
+msgstr "开始…"
+
+#: src/window.rs:130 src/window.rs:153
+msgid "Status"
+msgstr "状态"
+
+#: src/scrub_ui.rs:223
+msgid "Stop"
+msgstr "停止"
+
+#: src/window.rs:724
+msgid "Stopped; can be resumed"
+msgstr "已停止，可恢复"
+
+#: src/window.rs:777
+msgid "Subvolume sizes are no longer tracked and limits that depend on quotas, such as Snapper space limits (SPACE_LIMIT), are lost."
+msgstr "将停止跟踪子卷大小，依赖配额的限制将丢失，例如 Snapper 的空间限制 (SPACE_LIMIT)。"
+
+#: src/subvol_ui.rs:100
+msgid "Subvolumes"
+msgstr "子卷"
+
+#: src/balance_ui.rs:138
+msgid "Successful completion not confirmed"
+msgstr "未确认是否成功完成"
+
+#: src/overview.rs:365
+msgid "System"
+msgstr "系统"
+
+#: src/i18n.rs:365
+msgid "System language"
+msgstr "系统语言"
+
+#: src/session.rs:274
+msgid "The administrator session has closed"
+msgstr "管理员会话已关闭"
+
+#: src/window.rs:938
+msgid "The administrator session has closed: “Maintenance” is locked again"
+msgstr "管理员会话已关闭：“维护”已重新锁定"
+
+#: src/session.rs:271
+msgid "The app is read-only with simulated data (BTRFS_GTK_ROOT)"
+msgstr "使用模拟数据时应用为只读模式 (BTRFS_GTK_ROOT)"
+
+#: src/window.rs:1362
+msgid "The balance continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "内核仍在执行平衡操作。解锁“维护”以恢复监视。"
+
+#: src/routines_ui.rs:138
+msgid "The distribution does not provide any for Btrfs; the btrfsmaintenance package adds them. If you create a timer whose service runs btrfs scrub or btrfs balance on this filesystem, it will appear here."
+msgstr "发行版没有为 Btrfs 提供定时器，可以安装 btrfsmaintenance 软件包来添加。如果创建一个定时器，让对应服务在此文件系统上执行 btrfs scrub 或 btrfs balance，它就会显示在这里。"
+
+#: src/overview.rs:32
+msgid "The kernel cannot find it. Depending on the profile, the filesystem may continue operating in degraded mode or may not allow writes."
+msgstr "内核找不到此设备。根据配置，文件系统可能降级运行或禁止写入。"
+
+#: src/overview.rs:344
+msgid "The kernel performs this operation; it continues even if you close the window."
+msgstr "此操作由内核执行，即使关闭窗口也会继续。"
+
+#: src/routines_ui.rs:86
+msgid "The last run of “{arg0}” failed"
+msgstr "“{arg0}”上次运行失败"
+
+#: src/routines_ui.rs:82
+msgid "The last scheduled scrub found uncorrectable errors"
+msgstr "上次定期校验发现无法修复的错误"
+
+#: src/overview.rs:27
+msgid "The last scrub found errors"
+msgstr "上次校验发现错误"
+
+#: src/session.rs:310
+msgid "The operation is no longer running"
+msgstr "操作已停止运行"
+
+#: src/balance_ui.rs:123
+msgid "The outcome is unknown"
+msgstr "结果未知"
+
+#: src/balance_ui.rs:143
+msgid "The outcome is unknown: btrfs only reports it to the process that started it{freed}."
+msgstr "结果未知：btrfs 只向启动它的进程报告结果{freed}。"
+
+#: src/window.rs:713
+msgid "The scrub continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "内核仍在校验。解锁“维护”以恢复监视。"
+
+#: src/window.rs:737
+msgid "The scrub is no longer running; check its status"
+msgstr "校验已停止运行，请检查状态"
+
+#: src/subvol_ui.rs:244
+msgid "The subvolume they were created from no longer exists"
+msgstr "创建这些快照的源子卷已不存在"
+
+#: src/storage_ui.rs:81
+msgid "This kernel does not expose it in /sys, or it could not be read."
+msgstr "此内核未在 /sys 中提供该信息，或无法读取。"
+
+#: src/storage_ui.rs:86
+msgid "Track the space used by each subvolume and snapshot, at a performance cost."
+msgstr "跟踪各子卷和快照的空间用量，会影响性能。"
+
+#: src/overview.rs:372
+msgid "Unallocated"
+msgstr "未分配"
+
+#: src/overview.rs:50
+msgid "Unallocated space is low ({arg0})"
+msgstr "未分配空间不足 ({arg0})"
+
+#: src/subvol.rs:124
+msgid "Unexpected response from btrfs subvolume list"
+msgstr "btrfs subvolume list 返回了意外响应"
+
+#: src/session.rs:440
+msgid "Unexpected response from the administrator session"
+msgstr "管理员会话返回了意外响应"
+
+#: src/overview.rs:399
+msgid "Unknown size"
+msgstr "大小未知"
+
+#: src/storage_ui.rs:128
+msgid "Unknown sizes"
+msgstr "大小未知"
+
+#: src/balance_ui.rs:129 src/scrub_ui.rs:283
+msgid "Unknown status"
+msgstr "状态未知"
+
+#: src/overview.rs:375
+msgid "Unknown: a device size, chunk type or occupied space is missing"
+msgstr "未知：缺少设备大小、块组类型或已占用空间信息"
+
+#: src/window.rs:221
+msgid "Unlock"
+msgstr "解锁"
+
+#: src/window.rs:229
+msgid "Unlocking asks for your password once. It applies to this entire tab while the app is open."
+msgstr "解锁时只需输入一次密码。在应用打开期间，授权对整个选项卡有效。"
+
+#: src/scrub_ui.rs:294
+msgid "Unrecognized status"
+msgstr "无法识别的状态"
+
+#: src/window.rs:1196
+msgid "Used < 10%"
+msgstr "使用率 < 10%"
+
+#: src/window.rs:1197
+msgid "Used < 25%"
+msgstr "使用率 < 25%"
+
+#: src/window.rs:1198
+msgid "Used < 50%"
+msgstr "使用率 < 50%"
+
+#: src/window.rs:1209
+msgid "Usually unnecessary"
+msgstr "通常不需要"
+
+#: src/storage_ui.rs:112
+msgid "View or change its own compression (btrfs property)"
+msgstr "查看或更改其独立压缩设置（btrfs 属性）"
+
+#: src/ops.rs:201
+msgid "Waiting for authorization…"
+msgstr "正在等待授权…"
+
+#: src/ops.rs:212
+msgid "Warnings"
+msgstr "警告"
+
+#: src/ops.rs:403
+msgid "Warnings ({arg0})"
+msgstr "警告 ({arg0})"
+
+#: src/window.rs:142
+msgid "When you mount one, it will appear here."
+msgstr "挂载后会显示在这里。"
+
+#: src/storage_ui.rs:80
+msgid "Whether quotas are enabled is unknown"
+msgstr "不确定是否已启用配额"
+
+#: src/window.rs:217
+msgid "With BTRFS_GTK_ROOT, the app displays data from that path, not the live system: it does not ask for a password or change anything."
+msgstr "设置 BTRFS_GTK_ROOT 后，应用会显示指定路径的数据，而非当前系统数据。不会要求输入密码或进行任何更改。"
+
+#: src/window.rs:1012
+msgid "_Apply"
+msgstr "_应用"
+
+#: src/window.rs:1012 src/window.rs:1221 src/window.rs:630 src/window.rs:790
+msgid "_Cancel"
+msgstr "_取消"
+
+#: src/window.rs:1242
+msgid "_Cancel balance"
+msgstr "取消平衡(_C)"
+
+#: src/window.rs:1242
+msgid "_Continue"
+msgstr "_继续"
+
+#: src/window.rs:778
+msgid "_Disable"
+msgstr "禁用(_D)"
+
+#: src/window.rs:767
+msgid "_Enable"
+msgstr "启用(_E)"
+
+#: src/window.rs:1221 src/window.rs:630
+msgid "_Start"
+msgstr "_开始"
+
+#: src/main.rs:24
+msgid "btrfs Volumes"
+msgstr "btrfs 卷"
+
+#: src/scrub_ui.rs:37
+msgid "btrfs did not report an error summary"
+msgstr "btrfs 未报告错误摘要"
+
+#: src/scrub_ui.rs:75
+msgid "btrfs did not report an error summary: it is unknown whether errors were found. Check scrub status."
+msgstr "btrfs 未报告错误摘要：无法确定是否发现错误。请检查校验状态。"
+
+#: src/storage_ui.rs:202
+msgid "btrfs did not report the resulting compression"
+msgstr "btrfs 未报告最终压缩设置"
+
+#: src/balance_ui.rs:139
+msgid "btrfs did not return its result{freed}."
+msgstr "btrfs 未返回结果{freed}。"
+
+#: src/balance_ui.rs:136
+msgid "btrfs does not show it as paused."
+msgstr "btrfs 未显示暂停状态。"
+
+#: src/storage_ui.rs:149
+msgid "btrfs exited with code {arg0}"
+msgstr "btrfs 已退出，退出码为 {arg0}"
+
+#: src/session.rs:438
+msgid "btrfs exited with code {code}"
+msgstr "btrfs 已退出，退出码为 {code}"
+
+#: src/balance_ui.rs:121
+msgid "btrfs exited with code {c}."
+msgstr "btrfs 已退出，退出码为 {c}。"
+
+#: src/storage_ui.rs:172
+msgid "btrfs reported no error, but quotas are still disabled"
+msgstr "btrfs 未报告错误，但配额仍处于禁用状态"
+
+#: src/storage_ui.rs:173
+msgid "btrfs reported no error, but quotas are still enabled"
+msgstr "btrfs 未报告错误，但配额仍处于启用状态"
+
+#: src/storage_ui.rs:209
+msgid "btrfs reported no error, but the path still uses the mount compression setting"
+msgstr "btrfs 未报告错误，但该路径仍使用挂载时的压缩设置"
+
+#: src/storage_ui.rs:210
+msgid "btrfs reported no error, but the resulting compression is “{v}”"
+msgstr "btrfs 未报告错误，但最终的压缩方式为“{v}”"
+
+#: src/balance_ui.rs:129
+msgid "btrfs returned an unrecognized response."
+msgstr "btrfs 返回了无法识别的响应。"
+
+#: src/balance_ui.rs:116
+msgid "btrfs says it was paused, but it does not appear paused."
+msgstr "btrfs 表示已暂停，但实际似乎并未暂停。"
+
+#: src/balance_ui.rs:128
+msgid "btrfs still reports that it is running."
+msgstr "btrfs 仍报告其正在运行。"
+
+#: src/routines.rs:145
+msgid "btrfsmaintenance, for all filesystems it configures"
+msgstr "btrfsmaintenance，适用于其配置的所有文件系统"
+
+#: src/scrub.rs:215
+msgid "checksum"
+msgstr "校验和"
+
+#: src/overview.rs:271
+msgid "corruption (checksum)"
+msgstr "损坏（校验和）"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression"
+msgstr "无法读取最终的压缩方式"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression ({err})"
+msgstr "无法读取最终的压缩方式 ({err})"
+
+#: src/routines.rs:191
+msgid "daily"
+msgstr "每天"
+
+#: src/subvol_ui.rs:62
+msgid "default"
+msgstr "默认"
+
+#: src/routines.rs:194
+msgid "disabled in its configuration"
+msgstr "已在其配置中禁用"
+
+#: src/overview.rs:270
+msgid "flush"
+msgstr "刷新写入"
+
+#: src/overview.rs:272
+msgid "generation"
+msgstr "世代"
+
+#: src/routines.rs:193
+msgid "monthly"
+msgstr "每月"
+
+#: src/session.rs:341
+msgid "no input"
+msgstr "无输入"
+
+#: src/session.rs:342
+msgid "no output"
+msgstr "无输出"
+
+#: src/overview.rs:269 src/scrub.rs:216
+msgid "read"
+msgstr "读取"
+
+#: src/subvol_ui.rs:65
+msgid "read-only"
+msgstr "只读"
+
+#: src/subvol_ui.rs:71
+msgid "snapshot of {arg0}"
+msgstr "{arg0} 的快照"
+
+#: src/scrub.rs:218
+msgid "superblock"
+msgstr "超级块"
+
+#: src/routines_ui.rs:97
+msgid "systemd timers running btrfs scrub or btrfs balance on this filesystem: distribution timers and any you add."
+msgstr "在此文件系统上运行 btrfs scrub 或 btrfs balance 的 systemd 定时器：包括发行版自带的和你添加的。"
+
+#: src/scrub.rs:219
+msgid "total"
+msgstr "总计"
+
+#: src/storage_ui.rs:186
+msgid "unrecognized btrfs response: “{arg0}”"
+msgstr "无法识别的 btrfs 响应：“{arg0}”"
+
+#: src/storage_ui.rs:185
+msgid "unrecognized btrfs response: “{line}”"
+msgstr "无法识别的 btrfs 响应：“{line}”"
+
+#: src/storage_ui.rs:193
+msgid "unrecognized compression: “{v}”"
+msgstr "无法识别的压缩方式：“{v}”"
+
+#: src/scrub.rs:217
+msgid "verification"
+msgstr "验证"
+
+#: src/routines.rs:192
+msgid "weekly"
+msgstr "每周"
+
+#: src/overview.rs:268
+msgid "write"
+msgstr "写入"
+
+#: src/storage_ui.rs:17
+msgid "{alg}, level {level}"
+msgstr "{alg}，级别 {level}"
+
+#: src/overview.rs:205
+msgid "{arg0} allocated; used space is unknown"
+msgstr "已分配 {arg0}；已用空间未知"
+
+#: src/routines_ui.rs:87
+msgid "{arg0} ended with “{res}” (code {code}). See the system log (journalctl -u {arg1}) for details."
+msgstr "{arg0} 已结束，结果为“{res}”（代码 {code}）。详情请查看系统日志 (journalctl -u {arg1})。"
+
+#: src/storage_ui.rs:160
+msgid "{arg0} exclusive"
+msgstr "独占 {arg0}"
+
+#: src/overview.rs:374
+msgid "{arg0} free for new chunks of any type"
+msgstr "{arg0} 可用于任何类型的新块组"
+
+#: src/scrub_ui.rs:331
+msgid "{arg0} of {arg1}"
+msgstr "{arg0}，共 {arg1}"
+
+#: src/storage_ui.rs:49
+msgid "{arg0} quota groups"
+msgstr "{arg0} 个配额组"
+
+#: src/storage_ui.rs:159
+msgid "{arg0} referenced"
+msgstr "引用 {arg0}"
+
+#: src/storage_ui.rs:158
+msgid "{arg0} referenced, {arg1} exclusive"
+msgstr "引用 {arg0}，独占 {arg1}"
+
+#: src/overview.rs:203
+msgid "{arg0} used of {arg1} allocated"
+msgstr "已用 {arg0}，已分配 {arg1}"
+
+#: src/overview.rs:204
+msgid "{arg0} used; allocated space is unknown"
+msgstr "已用 {arg0}；已分配空间未知"
+
+#: src/scrub_ui.rs:48
+msgid "{c} corrected"
+msgstr "已修复 {c} 个"
+
+#: src/balance_ui.rs:314
+msgid "{c} of about {e} chunks"
+msgstr "{c} 个块组，共约 {e} 个"
+
+#: src/balance_ui.rs:320
+msgid "{l}% remaining"
+msgstr "剩余 {l}%"
+
+#: src/window.rs:1010
+msgid "{now} The change only affects future writes. “None” disables compression even if the mount enables it."
+msgstr "{now} 此更改只影响今后的写入。即使挂载时启用了压缩，“无”也会禁用压缩。"
+
+#: src/balance_ui.rs:317
+msgid "{n} considered"
+msgstr "已检查 {n} 个"
+
+#: src/overview.rs:38
+msgid "{n} disk error recorded"
+msgid_plural "{n} disk errors recorded"
+msgstr[0] "记录到 {n} 个磁盘错误"
+
+#: src/ops.rs:310
+msgid "{n} operations in progress"
+msgstr "正在执行 {n} 个操作"
+
+#: src/subvol_ui.rs:226
+msgid "{n} snapshot"
+msgid_plural "{n} snapshots"
+msgstr[0] "{n} 个快照"
+
+#: src/subvol_ui.rs:201
+msgid "{n} subvolume"
+msgid_plural "{n} subvolumes"
+msgstr[0] "{n} 个子卷"
+
+#: src/scrub_ui.rs:289
+msgid "{started} · continues even if you close the window"
+msgstr "{started} · 即使关闭窗口也会继续"
+
+#: src/scrub_ui.rs:291 src/scrub_ui.rs:292
+msgid "{started}{lasted} · can be resumed"
+msgstr "{started}{lasted} · 可以恢复"
+
+#: src/overview.rs:65
+msgid "{summary}. Btrfs corrected them using another copy; if they recur, the device may be failing."
+msgstr "{summary}。Btrfs 已使用另一份副本修复这些错误；如果再次出现，设备可能即将发生故障。"
+
+#: src/overview.rs:67
+msgid "{summary}. Btrfs does not indicate that they were corrected. Check scrub status under “Maintenance”; if they recur, the device may be failing."
+msgstr "{summary}。Btrfs 未表明这些错误已修复。请在“维护”中查看校验状态；如果再次出现，设备可能即将发生故障。"
+
+#: src/overview.rs:63
+msgid "{summary}. Uncorrectable errors indicate damaged data without a good copy: recover those files from a backup."
+msgstr "{summary}。无法修复的错误表示数据已损坏且没有完好的副本：请从备份中恢复这些文件。"
+
+#: src/scrub_ui.rs:334
+msgid "{t} remaining"
+msgstr "剩余 {t}"
+
+#: src/scrub_ui.rs:51
+msgid "{u} uncorrected"
+msgstr "{u} 个未修复"
+
+#: src/window.rs:1127
+msgid "“Maintenance” is locked"
+msgstr "“维护”已锁定"
+
+#: src/i18n.rs:372
+msgctxt "language autonym"
+msgid "English"
+msgstr "中文（普通话）"
+
+# TODO: translate (English fallback)
+#: src/management.rs:152
+msgid "Add device"
+msgstr "Add device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:109
+msgid "Allow writing"
+msgstr "Allow writing"
+
+# TODO: translate (English fallback)
+#: src/management.rs:304
+msgid "Apply"
+msgstr "Apply"
+
+# TODO: translate (English fallback)
+#: src/management.rs:165
+msgid "Backups"
+msgstr "Backups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:119
+msgid "Change label"
+msgstr "Change label"
+
+# TODO: translate (English fallback)
+#: src/management.rs:141
+msgid "Clear stale quota groups"
+msgstr "Clear stale quota groups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:270
+msgid "Continue"
+msgstr "Continue"
+
+# TODO: translate (English fallback)
+#: src/management.rs:158
+msgid "Convert data profile"
+msgstr "Convert data profile"
+
+# TODO: translate (English fallback)
+#: src/management.rs:99
+msgid "Create read-only snapshot"
+msgstr "Create read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:94
+msgid "Create subvolume"
+msgstr "Create subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:131
+msgid "Create swap file"
+msgstr "Create swap file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:105
+msgid "Create writable snapshot"
+msgstr "Create writable snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:195
+msgid "Data on the new device may be lost. Check the device carefully."
+msgstr "Data on the new device may be lost. Check the device carefully."
+
+# TODO: translate (English fallback)
+#: src/management.rs:134
+msgid "Defragment folder"
+msgstr "Defragment folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:117
+msgid "Delete subvolume"
+msgstr "Delete subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:185
+msgid "Destination folder"
+msgstr "Destination folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:150
+msgid "Device ID"
+msgstr "Device ID"
+
+# TODO: translate (English fallback)
+#: src/management.rs:151
+msgid "Device IDs"
+msgstr "Device IDs"
+
+# TODO: translate (English fallback)
+#: src/management.rs:169
+msgid "Export snapshot"
+msgstr "Export snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:118
+msgid "Filesystem"
+msgstr "Filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:292
+msgid "Fill in the required fields and use absolute paths."
+msgstr "Fill in the required fields and use absolute paths."
+
+# TODO: translate (English fallback)
+#: src/management.rs:92
+msgid "Folder"
+msgstr "Folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:182
+msgid "Import snapshot"
+msgstr "Import snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:115
+msgid "Limit (10G, none)"
+msgstr "Limit (10G, none)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:145
+msgid "Limit scrub speed per device"
+msgstr "Limit scrub speed per device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:114
+msgid "Limit space"
+msgstr "Limit space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:108
+msgid "Make read-only"
+msgstr "Make read-only"
+
+# TODO: translate (English fallback)
+#: src/management.rs:37 src/window.rs:136
+msgid "Management"
+msgstr "Management"
+
+# TODO: translate (English fallback)
+#: src/management.rs:149
+msgid "New device (/dev/…)"
+msgstr "New device (/dev/…)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:91
+msgid "New path"
+msgstr "New path"
+
+# TODO: translate (English fallback)
+#: src/management.rs:172
+msgid "New stream file"
+msgstr "New stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:45
+msgid "No mount point"
+msgstr "No mount point"
+
+# TODO: translate (English fallback)
+#: src/management.rs:202
+msgid "Only import trusted streams. Untrusted streams can damage your files."
+msgstr "Only import trusted streams. Untrusted streams can damage your files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:346
+msgid "Operation failed"
+msgstr "Operation failed"
+
+# TODO: translate (English fallback)
+#: src/management.rs:175
+msgid "Parent for incremental export (optional)"
+msgstr "Parent for incremental export (optional)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:171
+msgid "Read-only snapshot"
+msgstr "Read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:138
+msgid "Recompress folder with Zstd"
+msgstr "Recompress folder with Zstd"
+
+# TODO: translate (English fallback)
+#: src/management.rs:200
+msgid "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+msgstr "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+
+# TODO: translate (English fallback)
+#: src/management.rs:153
+msgid "Remove device"
+msgstr "Remove device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:154
+msgid "Replace device"
+msgstr "Replace device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:164
+msgid "Reset error counters"
+msgstr "Reset error counters"
+
+# TODO: translate (English fallback)
+#: src/management.rs:124
+msgid "Resize filesystem"
+msgstr "Resize filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:110
+msgid "Set as default"
+msgstr "Set as default"
+
+# TODO: translate (English fallback)
+#: src/management.rs:120
+msgid "Shared and exclusive space"
+msgstr "Shared and exclusive space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:125
+msgid "Size (+10G, -2G, 1:max)"
+msgstr "Size (+10G, -2G, 1:max)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:132
+msgid "Size (2G)"
+msgstr "Size (2G)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:146
+msgid "Speed (50M, 0)"
+msgstr "Speed (50M, 0)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:90
+msgid "Subvolume"
+msgstr "Subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:95
+msgid "Subvolume properties"
+msgstr "Subvolume properties"
+
+# TODO: translate (English fallback)
+#: src/management.rs:127
+msgid "Sync pending writes"
+msgstr "Sync pending writes"
+
+# TODO: translate (English fallback)
+#: src/management.rs:204
+msgid "The export is private to root. A failed transfer may leave an incomplete file."
+msgstr "The export is private to root. A failed transfer may leave an incomplete file."
+
+# TODO: translate (English fallback)
+#: src/management.rs:206
+msgid "The recorded error counts will be lost."
+msgstr "The recorded error counts will be lost."
+
+# TODO: translate (English fallback)
+#: src/management.rs:194
+msgid "This changes future mounts and may affect startup."
+msgstr "This changes future mounts and may affect startup."
+
+# TODO: translate (English fallback)
+#: src/management.rs:197
+msgid "This may relocate data or reduce redundancy. Check your backup first."
+msgstr "This may relocate data or reduce redundancy. Check your backup first."
+
+# TODO: translate (English fallback)
+#: src/management.rs:193
+msgid "This permanently deletes the selected subvolume and its files."
+msgstr "This permanently deletes the selected subvolume and its files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:184
+msgid "Trusted stream file"
+msgstr "Trusted stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:220 src/management.rs:50
+msgid "Update the administrator helper before using these actions"
+msgstr "Update the administrator helper before using these actions"
+
+msgid "Check unmounted filesystem…"
+msgstr "检查未挂载的文件系统…"
+
+msgid "Check unmounted filesystem"
+msgstr "检查未挂载的文件系统"
+
+msgid "btrfs check --readonly reads the whole filesystem and reports any errors. It changes nothing. On large disks it can take a long time."
+msgstr "btrfs check --readonly 会读取整个文件系统并报告所有错误。它不会更改任何内容。在大容量磁盘上可能需要很长时间。"
+
+msgid "No unmounted Btrfs filesystems"
+msgstr "没有未挂载的 Btrfs 文件系统"
+
+msgid "Check"
+msgstr "检查"
+
+msgid "No errors found"
+msgstr "未发现错误"
+
+msgid "Errors found"
+msgstr "发现错误"
+
+msgid "Check cancelled"
+msgstr "已取消检查"
+
+msgid "A check is already running on this filesystem"
+msgstr "此文件系统正在进行检查"

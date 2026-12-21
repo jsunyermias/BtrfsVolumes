@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policyconfig>
+  <action id="io.github.jsunyermias.BtrfsVolumes.admin">
+    <description>Open an administrator session for btrfs Volumes</description>
+    <description xml:lang="am">ለየbtrfs ክፍሎች የአስተዳዳሪ ክፍለ ጊዜ ክፈት</description>
+    <description xml:lang="ar">فتح جلسة مدير لـوحدات تخزين btrfs</description>
+    <description xml:lang="bho">btrfs वॉल्यूम खातिर व्यवस्थापक सत्र खोलीं</description>
+    <description xml:lang="bn">btrfs ভলিউম-এর জন্য প্রশাসক সেশন খুলুন</description>
+    <description xml:lang="de">Eine Administratorsitzung für btrfs-Datenträger öffnen</description>
+    <description xml:lang="es">Abrir una sesión de administrador para Volúmenes btrfs</description>
+    <description xml:lang="fa">باز کردن نشست مدیر برای جلدهای btrfs</description>
+    <description xml:lang="fr">Ouvrir une session administrateur pour Volumes btrfs</description>
+    <description xml:lang="gu">btrfs વોલ્યુમો માટે સંચાલક સત્ર ખોલો</description>
+    <description xml:lang="ha">Buɗe zaman mai gudanarwa don Ma’ajiyar btrfs</description>
+    <description xml:lang="hi">btrfs वॉल्यूम के लिए व्यवस्थापक सत्र खोलें</description>
+    <description xml:lang="id">Buka sesi administrator untuk Volume btrfs</description>
+    <description xml:lang="it">Apri una sessione di amministratore per Volumi btrfs</description>
+    <description xml:lang="ja">btrfs ボリューム の管理者セッションを開く</description>
+    <description xml:lang="jv">Bukak sesi administrator kanggo Volume btrfs</description>
+    <description xml:lang="kn">btrfs ವಾಲ್ಯೂಮ್‌ಗಳು ಗಾಗಿ ನಿರ್ವಾಹಕ ಅಧಿವೇಶನವನ್ನು ತೆರೆಯಿರಿ</description>
+    <description xml:lang="ko">btrfs 볼륨의 관리자 세션 열기</description>
+    <description xml:lang="mr">btrfs खंड साठी प्रशासक सत्र उघडा</description>
+    <description xml:lang="pcm">Open administrator session for btrfs Volumes</description>
+    <description xml:lang="pnb">btrfs والیوم لئی منتظم سیشن کھولو</description>
+    <description xml:lang="pt">Abrir uma sessão de administrador para Volumes btrfs</description>
+    <description xml:lang="ru">Открыть сеанс администратора для приложения «Тома btrfs»</description>
+    <description xml:lang="sw">Fungua kipindi cha msimamizi kwa Sehemu za hifadhi za btrfs</description>
+    <description xml:lang="ta">btrfs தொகுதிகள் க்கான நிர்வாகி அமர்வைத் திற</description>
+    <description xml:lang="te">btrfs వాల్యూమ్‌లు కోసం నిర్వాహక సెషన్‌ను తెరవండి</description>
+    <description xml:lang="th">เปิดเซสชันผู้ดูแลระบบสำหรับ โวลุม btrfs</description>
+    <description xml:lang="tl">Magbukas ng administrator session para sa Mga Volume ng btrfs</description>
+    <description xml:lang="tr">btrfs Birimleri için yönetici oturumu aç</description>
+    <description xml:lang="ur">btrfs والیوم کے لیے منتظم سیشن کھولیں</description>
+    <description xml:lang="vi">Mở phiên quản trị cho Ổ đĩa btrfs</description>
+    <description xml:lang="yo">Ṣí ìgbà alábòójútó fún Àwọn ìpín ibi ìpamọ́ btrfs</description>
+    <description xml:lang="yue">為btrfs 儲存卷開啟管理員工作階段</description>
+    <description xml:lang="zh">为btrfs 卷打开管理员会话</description>
+    <message>Authenticate to allow btrfs Volumes to manage Btrfs volumes and maintenance tasks until you close the application.</message>
+    <message xml:lang="am">መተግበሪያውን እስኪዘጉ ድረስ የbtrfs ክፍሎች የBtrfs ክፍሎችን እና የጥገና ተግባሮቻቸውን እንዲያስተዳድር ያረጋግጡ።</message>
+    <message xml:lang="ar">استوثق للسماح لـوحدات تخزين btrfs بإدارة وحدات تخزين Btrfs ومهام صيانتها حتى تُغلق التطبيق.</message>
+    <message xml:lang="bho">प्रमाणीकरण करीं ताकि ऐप बंद करे तक btrfs वॉल्यूम Btrfs वॉल्यूम आ ओकर रखरखाव के काम सँभाल सके।</message>
+    <message xml:lang="bn">অ্যাপ বন্ধ না করা পর্যন্ত btrfs ভলিউম যাতে Btrfs ভলিউম ও সেগুলোর রক্ষণাবেক্ষণের কাজ পরিচালনা করতে পারে, সেজন্য প্রমাণীকরণ করুন।</message>
+    <message xml:lang="de">Legitimieren Sie sich, damit btrfs-Datenträger Btrfs-Datenträger und deren Wartungsaufgaben verwalten kann, bis Sie die Anwendung schließen.</message>
+    <message xml:lang="es">Autorízate para que Volúmenes btrfs pueda gestionar los volúmenes Btrfs y sus tareas de mantenimiento hasta que cierres la aplicación.</message>
+    <message xml:lang="fa">احراز هویت کنید تا جلدهای btrfs بتواند تا زمانی که برنامه را می‌بندید، جلدهای Btrfs و کارهای نگهداری آن‌ها را مدیریت کند.</message>
+    <message xml:lang="fr">Authentifiez-vous pour permettre à Volumes btrfs de gérer les volumes Btrfs et leurs tâches de maintenance jusqu’à la fermeture de l’application.</message>
+    <message xml:lang="gu">એપ બંધ કરો ત્યાં સુધી btrfs વોલ્યુમો Btrfs વોલ્યુમો અને તેમના જાળવણી કાર્યોનું સંચાલન કરી શકે તે માટે પ્રમાણીકરણ કરો.</message>
+    <message xml:lang="ha">Tabbatar da kai don ba Ma’ajiyar btrfs damar sarrafa ma’ajiyar Btrfs da ayyukan kulawarsu har sai ka rufe manhajar.</message>
+    <message xml:lang="hi">प्रमाणीकरण करें ताकि ऐप बंद करने तक btrfs वॉल्यूम Btrfs वॉल्यूम और उनके रखरखाव कार्य प्रबंधित कर सके।</message>
+    <message xml:lang="id">Lakukan autentikasi agar Volume btrfs dapat mengelola volume Btrfs dan tugas pemeliharaannya sampai Anda menutup aplikasi.</message>
+    <message xml:lang="it">Autenticati per consentire a Volumi btrfs di gestire i volumi Btrfs e le relative attività di manutenzione finché non chiudi l’applicazione.</message>
+    <message xml:lang="ja">アプリを閉じるまで btrfs ボリューム が Btrfs ボリュームとそのメンテナンス作業を管理できるように認証してください。</message>
+    <message xml:lang="jv">Tindakna autentikasi supaya Volume btrfs bisa ngatur volume Btrfs lan tugas pangopènané nganti sampéyan nutup aplikasi.</message>
+    <message xml:lang="kn">ನೀವು ಅಪ್ಲಿಕೇಶನ್ ಮುಚ್ಚುವವರೆಗೆ btrfs ವಾಲ್ಯೂಮ್‌ಗಳು Btrfs ವಾಲ್ಯೂಮ್‌ಗಳನ್ನು ಮತ್ತು ಅವುಗಳ ನಿರ್ವಹಣಾ ಕಾರ್ಯಗಳನ್ನು ನಿರ್ವಹಿಸಲು ದೃಢೀಕರಿಸಿ.</message>
+    <message xml:lang="ko">앱을 닫을 때까지 btrfs 볼륨에서 Btrfs 볼륨과 유지 관리 작업을 관리할 수 있도록 인증하십시오.</message>
+    <message xml:lang="mr">अ‍ॅप बंद करेपर्यंत btrfs खंड ला Btrfs खंड आणि त्यांची देखभाल कामे व्यवस्थापित करता यावीत म्हणून प्रमाणीकरण करा.</message>
+    <message xml:lang="pcm">Confirm say na you, make btrfs Volumes fit manage Btrfs volumes and dia maintenance work until you close di app.</message>
+    <message xml:lang="pnb">تصدیق کرو تاں جے ایپ بند کرن تک btrfs والیوم Btrfs والیوم تے اوہناں دے سانبھ سنبھال دے کم سانبھ سکے۔</message>
+    <message xml:lang="pt">Autentique-se para permitir que Volumes btrfs gira os volumes Btrfs e as respetivas tarefas de manutenção até fechar a aplicação.</message>
+    <message xml:lang="ru">Пройдите аутентификацию, чтобы «Тома btrfs» могло управлять томами Btrfs и задачами их обслуживания, пока вы его не закроете.</message>
+    <message xml:lang="sw">Thibitisha utambulisho ili Sehemu za hifadhi za btrfs iweze kudhibiti sehemu za hifadhi za Btrfs na kazi zake za matengenezo hadi utakapofunga programu.</message>
+    <message xml:lang="ta">பயன்பாட்டை மூடும் வரை btrfs தொகுதிகள் Btrfs தொகுதிகளையும் அவற்றின் பராமரிப்புப் பணிகளையும் நிர்வகிக்க அங்கீகரிக்கவும்.</message>
+    <message xml:lang="te">మీరు యాప్‌ను మూసే వరకు btrfs వాల్యూమ్‌లు Btrfs వాల్యూమ్‌లను మరియు వాటి నిర్వహణ పనులను నిర్వహించేలా ధృవీకరించండి.</message>
+    <message xml:lang="th">ยืนยันตัวตนเพื่ออนุญาตให้ โวลุม btrfs จัดการโวลุม Btrfs และงานบำรุงรักษาได้จนกว่าคุณจะปิดแอป</message>
+    <message xml:lang="tl">Mag-authenticate para payagan ang Mga Volume ng btrfs na pamahalaan ang mga Btrfs volume at ang mga gawain sa pagpapanatili nito hanggang isara mo ang application.</message>
+    <message xml:lang="tr">Uygulamayı kapatana kadar btrfs Birimleri uygulamasının Btrfs birimlerini ve bakım görevlerini yönetebilmesi için kimliğinizi doğrulayın.</message>
+    <message xml:lang="ur">تصدیق کریں تاکہ ایپ بند کرنے تک btrfs والیوم Btrfs والیوم اور ان کے دیکھ بھال کے کاموں کا انتظام کر سکے۔</message>
+    <message xml:lang="vi">Hãy xác thực để cho phép Ổ đĩa btrfs quản lý các ổ đĩa Btrfs và tác vụ bảo trì của chúng cho đến khi bạn đóng ứng dụng.</message>
+    <message xml:lang="yo">Ṣe ìjẹ́rìísí kí Àwọn ìpín ibi ìpamọ́ btrfs lè ṣàkóso àwọn ìpín ibi ìpamọ́ Btrfs àti iṣẹ́ ìtọ́jú wọn títí tí o fi pa áàpù náà.</message>
+    <message xml:lang="yue">請進行身分驗證，以允許btrfs 儲存卷管理 Btrfs 儲存卷及其維護工作，直到你關閉此應用程式。</message>
+    <message xml:lang="zh">请进行身份验证，以允许btrfs 卷管理 Btrfs 卷及其维护任务，直到你关闭该应用。</message>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">@LIBEXECDIR@/btrfs-volumes-admin</annotate>
+  </action>
+</policyconfig>

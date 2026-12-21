@@ -1,0 +1,1624 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: btrfs-gtk 0.1.0\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/routines_ui.rs:33
+msgid " (completed successfully)"
+msgstr " (విజయవంతంగా పూర్తయింది)"
+
+#: src/routines.rs:150
+msgid " (configured in {path})"
+msgstr " ({path}లో ఆకృతీకరించబడింది)"
+
+#: src/routines_ui.rs:36
+msgid " (failed with code {c})"
+msgstr " (కోడ్ {c}తో విఫలమైంది)"
+
+#: src/storage_ui.rs:21
+msgid " (forced: tries to compress everything)"
+msgstr " (బలవంతంగా: అన్నింటినీ కుదించడానికి ప్రయత్నిస్తుంది)"
+
+#: src/routines_ui.rs:35
+msgid " (found uncorrectable errors)"
+msgstr " (సరిదిద్దలేని లోపాలను కనుగొంది)"
+
+#: src/routines_ui.rs:37
+msgid " (was interrupted)"
+msgstr " (అంతరాయం కలిగింది)"
+
+#: src/routines.rs:150
+msgid " · Does not include this filesystem{arg0}"
+msgstr " · ఈ ఫైల్‌సిస్టమ్ చేర్చబడలేదు{arg0}"
+
+#: src/storage_ui.rs:51
+msgid " · Out of date: rescan recommended"
+msgstr " · పాతబడింది: మళ్ళీ స్కాన్ చేయడం మంచిది"
+
+#: src/overview.rs:403
+msgid " · This kernel requires administrator permissions to report errors"
+msgstr " · లోపాలను నివేదించడానికి ఈ కెర్నల్‌కు నిర్వాహక అనుమతి అవసరం"
+
+#: src/overview.rs:212
+msgid " · occupies {arg0} on disk"
+msgstr " · డిస్క్‌పై {arg0} ఆక్రమిస్తుంది"
+
+#: src/scrub_ui.rs:287
+msgid " · took {d}"
+msgstr " · {d} పట్టింది"
+
+#: src/subvol_ui.rs:203
+msgid ". Enable quotas to see how much space each one uses"
+msgstr ". ప్రతి ఒక్కటి ఉపయోగించే స్థలాన్ని చూడటానికి కోటాలను ప్రారంభించండి"
+
+#: src/subvol_ui.rs:206
+msgid ". The default is the filesystem root (ID 5)"
+msgstr ". అప్రమేయం ఫైల్‌సిస్టమ్ మూలం (ID 5)"
+
+#: src/balance_ui.rs:109
+msgid ": unallocated space has not changed"
+msgstr ": కేటాయించని స్థలం మారలేదు"
+
+#: src/balance_ui.rs:108
+msgid ": {arg0} more unallocated"
+msgstr ": మరో {arg0} కేటాయించనిది"
+
+#: src/window.rs:1022
+msgid "A compression change is already in progress on this filesystem"
+msgstr "ఈ ఫైల్‌సిస్టమ్‌లో ఇప్పటికే కుదింపు మార్పు జరుగుతోంది"
+
+#: src/storage_ui.rs:111
+msgid "A folder or file"
+msgstr "ఒక సంచయం లేదా ఫైల్"
+
+#: src/window.rs:841
+msgid "A quota change is already in progress on this filesystem"
+msgstr "ఈ ఫైల్‌సిస్టమ్‌లో ఇప్పటికే కోటా మార్పు జరుగుతోంది"
+
+#: src/scrub_ui.rs:293
+msgid "A scrub has never been run"
+msgstr "తనిఖీ ఎప్పుడూ నడపబడలేదు"
+
+#: src/scrub_ui.rs:85
+msgid "A scrub is already running"
+msgstr "ఒక తనిఖీ ఇప్పటికే నడుస్తోంది"
+
+#: src/window.rs:95
+msgid "About btrfs Volumes"
+msgstr "btrfs వాల్యూమ్‌లు గురించి"
+
+#: src/overview.rs:80
+msgid "Activating a swap file"
+msgstr "స్వాప్ ఫైల్ సక్రియం అవుతోంది"
+
+#: src/overview.rs:76
+msgid "Adding a device"
+msgstr "పరికరం చేర్చబడుతోంది"
+
+#: src/routines.rs:173
+msgid "Additional timer: {timer}"
+msgstr "అదనపు టైమర్: {timer}"
+
+#: src/overview.rs:206
+msgid "Allocated and used space are unknown"
+msgstr "కేటాయించిన మరియు ఉపయోగించిన స్థలం తెలియదు"
+
+#: src/ops.rs:311
+msgid "An operation failed"
+msgstr "ఒక చర్య విఫలమైంది"
+
+#: src/balance_ui.rs:270
+msgid "Another operation is in progress: {arg0}"
+msgstr "మరొక చర్య జరుగుతోంది: {arg0}"
+
+#: src/window.rs:92
+msgid "Appearance"
+msgstr "రూపం"
+
+#: src/session.rs:350
+msgid "Authentication cancelled"
+msgstr "ప్రమాణీకరణ రద్దు చేయబడింది"
+
+#: src/balance_ui.rs:196
+msgid "Balance"
+msgstr "బ్యాలెన్స్"
+
+#: src/balance_ui.rs:120
+msgid "Balance failed"
+msgstr "బ్యాలెన్స్ విఫలమైంది"
+
+#: src/balance_ui.rs:63
+msgid "Balance is no longer being monitored"
+msgstr "బ్యాలెన్స్ ఇకపై పర్యవేక్షించబడటం లేదు"
+
+#: src/window.rs:1321
+msgid "Balance of “{title}”"
+msgstr "“{title}” బ్యాలెన్స్"
+
+#: src/balance_ui.rs:265 src/overview.rs:75
+msgid "Balance paused"
+msgstr "బ్యాలెన్స్ నిలిపివుంచబడింది"
+
+#: src/balance_ui.rs:258 src/balance_ui.rs:260 src/balance_ui.rs:262
+#: src/overview.rs:74
+msgid "Balance running"
+msgstr "బ్యాలెన్స్ నడుస్తోంది"
+
+#: src/overview.rs:39
+msgid "Btrfs counts these since the filesystem was created or the counters were reset. See the error types in the device section below."
+msgstr "ఫైల్‌సిస్టమ్ సృష్టించినప్పటి నుండి లేదా లెక్కింపులను రీసెట్ చేసినప్పటి నుండి Btrfs వీటిని లెక్కిస్తుంది. దిగువ పరికర విభాగంలో లోపాల రకాలను చూడండి."
+
+#: src/window.rs:1413
+msgid "Btrfs status and maintenance"
+msgstr "Btrfs స్థితి మరియు నిర్వహణ"
+
+#: src/window.rs:1219
+msgid "Btrfs will move the contents of underused chunks into other chunks and return their space to “unallocated”. It involves intensive disk access and may take a while. The kernel performs it: it continues even if you close the window, and can be paused or cancelled."
+msgstr "Btrfs తక్కువగా ఉపయోగించిన భాగాల విషయాలను ఇతర భాగాలకు తరలించి, వాటి స్థలాన్ని “కేటాయించనిది”కి తిరిగి ఇస్తుంది. ఇది డిస్క్‌ను ఎక్కువగా వాడుతుంది, సమయం పట్టవచ్చు. ఈ పనిని కెర్నల్ చేస్తుంది: మీరు విండోను మూసివేసినా కొనసాగుతుంది, నిలిపివుంచవచ్చు లేదా రద్దు చేయవచ్చు."
+
+#: src/window.rs:628
+msgid "Btrfs will read all data and metadata on the devices. This may take hours and involves intensive disk access. The kernel performs it: it continues even if you close the window, and can be stopped and resumed."
+msgstr "Btrfs పరికరాలలోని మొత్తం డేటా మరియు మెటాడేటాను చదువుతుంది. దీనికి గంటలు పట్టవచ్చు, డిస్క్‌ను ఎక్కువగా వాడుతుంది. ఈ పనిని కెర్నల్ చేస్తుంది: మీరు విండోను మూసివేసినా కొనసాగుతుంది, ఆపి మళ్ళీ కొనసాగించవచ్చు."
+
+#: src/window.rs:766
+msgid "Btrfs will track the space used by every subvolume and snapshot. This has a performance cost, especially with many snapshots. Snapper uses quotas if QGROUP is configured."
+msgstr "ప్రతి ఉపవాల్యూమ్ మరియు స్నాప్‌షాట్ ఉపయోగించే స్థలాన్ని Btrfs లెక్కిస్తుంది. ఇది పనితీరును తగ్గిస్తుంది, ముఖ్యంగా ఎక్కువ స్నాప్‌షాట్‌లు ఉంటే. QGROUP ఆకృతీకరించబడి ఉంటే Snapper కోటాలను ఉపయోగిస్తుంది."
+
+#: src/overview.rs:418
+msgid "By Btrfs device number, as in “btrfs device stats”."
+msgstr "“btrfs device stats”లో వలె Btrfs పరికర సంఖ్య ప్రకారం."
+
+#: src/balance_ui.rs:265
+msgid "Can be resumed or cancelled"
+msgstr "కొనసాగించవచ్చు లేదా రద్దు చేయవచ్చు"
+
+#: src/balance_ui.rs:221
+msgid "Cancel"
+msgstr "రద్దుచేయి"
+
+#: src/window.rs:1239
+msgid "Cancel balance?"
+msgstr "బ్యాలెన్స్‌ను రద్దు చేయాలా?"
+
+#: src/balance_ui.rs:134
+msgid "Cancellation requested, but btrfs did not report the outcome{freed}."
+msgstr "రద్దు కోరబడింది, కానీ btrfs ఫలితాన్ని నివేదించలేదు{freed}."
+
+#: src/balance_ui.rs:117 src/balance_ui.rs:131
+msgid "Cancelled"
+msgstr "రద్దుచేయబడింది"
+
+#: src/balance_ui.rs:254
+msgid "Cancelling…"
+msgstr "రద్దు చేస్తోంది…"
+
+#: src/scrub_ui.rs:87
+msgid "Cannot scrub while a device is being replaced"
+msgstr "పరికరం మార్చబడుతున్నప్పుడు తనిఖీ చేయడం సాధ్యం కాదు"
+
+#: src/balance_ui.rs:84
+msgid "Cannot start a balance: {arg0}"
+msgstr "బ్యాలెన్స్‌ను ప్రారంభించలేము: {arg0}"
+
+#: src/balance_ui.rs:269
+msgid "Cannot start now"
+msgstr "ఇప్పుడు ప్రారంభించలేము"
+
+#: src/window.rs:618
+msgid "Check only"
+msgstr "తనిఖీ మాత్రమే"
+
+#: src/scrub_ui.rs:221
+msgid "Check scrub status"
+msgstr "తనిఖీ స్థితిని చూడు"
+
+#: src/scrub_ui.rs:217
+msgid "Check status"
+msgstr "స్థితిని చూడు"
+
+#: src/balance_ui.rs:260 src/balance_ui.rs:266 src/routines_ui.rs:111
+#: src/scrub_ui.rs:282
+msgid "Checking…"
+msgstr "తనిఖీ చేస్తోంది…"
+
+#: src/overview.rs:459
+msgid "Checksum"
+msgstr "చెక్‌సమ్"
+
+#: src/window.rs:977
+msgid "Choose a folder"
+msgstr "సంచయాన్ని ఎంచుకోండి"
+
+#: src/window.rs:1421
+msgid "Close"
+msgstr "మూయి"
+
+#: src/balance_ui.rs:197
+msgid "Compacts underused chunks and returns their space to “unallocated”. This is not routine maintenance: it is useful when unallocated space is low."
+msgstr "తక్కువగా ఉపయోగించిన భాగాలను కుదించి, వాటి స్థలాన్ని “కేటాయించనిది”కి తిరిగి ఇస్తుంది. ఇది సాధారణ నిర్వహణ కాదు: కేటాయించని స్థలం తక్కువగా ఉన్నప్పుడు ఉపయోగకరం."
+
+#: src/ops.rs:313
+msgid "Completed"
+msgstr "పూర్తైంది"
+
+#: src/scrub_ui.rs:72
+msgid "Completed with errors"
+msgstr "లోపాలతో పూర్తయింది"
+
+#: src/ops.rs:312
+msgid "Completed with warnings"
+msgstr "హెచ్చరికలతో పూర్తయింది"
+
+#: src/scrub_ui.rs:74
+msgid "Completed without an error summary"
+msgstr "లోపాల సారాంశం లేకుండా పూర్తయింది"
+
+#: src/scrub_ui.rs:71
+msgid "Completed without errors"
+msgstr "లోపాలు లేకుండా పూర్తయింది"
+
+#: src/balance_ui.rs:118
+msgid "Completed{freed}"
+msgstr "పూర్తయింది{freed}"
+
+#: src/storage_ui.rs:98 src/window.rs:994
+msgid "Compression"
+msgstr "కుదింపు"
+
+#: src/window.rs:1009
+msgid "Compression of “{path}”"
+msgstr "“{path}” కుదింపు"
+
+#: src/window.rs:1037
+msgid "Compression of “{path}”: {arg0}"
+msgstr "“{path}” కుదింపు: {arg0}"
+
+#: src/balance_ui.rs:258
+msgid "Continues even if you close the window"
+msgstr "మీరు విండోను మూసివేసినా కొనసాగుతుంది"
+
+#: src/window.rs:1256
+msgid "Could not cancel balance: {e}"
+msgstr "బ్యాలెన్స్‌ను రద్దు చేయలేకపోయింది: {e}"
+
+#: src/window.rs:1035
+msgid "Could not change compression of “{path}”: {e}"
+msgstr "“{path}” కుదింపును మార్చలేకపోయింది: {e}"
+
+#: src/window.rs:1130
+msgid "Could not change {timer}: {e}"
+msgstr "{timer}ను మార్చలేకపోయింది: {e}"
+
+#: src/session.rs:352
+msgid "Could not open the administrator session (code {c})"
+msgstr "నిర్వాహక సెషన్‌ను తెరవలేకపోయింది (కోడ్ {c})"
+
+#: src/window.rs:1177
+msgid "Could not pause balance: {e}"
+msgstr "బ్యాలెన్స్‌ను నిలిపివుంచలేకపోయింది: {e}"
+
+#: src/window.rs:1100
+msgid "Could not query systemd"
+msgstr "systemdని అడగలేకపోయింది"
+
+#: src/overview.rs:248
+msgid "Could not read"
+msgstr "చదవలేకపోయింది"
+
+#: src/balance_ui.rs:123
+msgid "Could not read the btrfs result."
+msgstr "btrfs ఫలితాన్ని చదవలేకపోయింది."
+
+#: src/window.rs:1004
+msgid "Could not read the current setting ({e})."
+msgstr "ప్రస్తుత అమరికను చదవలేకపోయింది ({e})."
+
+#: src/subvol_ui.rs:197
+msgid "Could not read the list"
+msgstr "జాబితాను చదవలేకపోయింది"
+
+#: src/window.rs:727
+msgid "Could not read the outcome. Check scrub status."
+msgstr "ఫలితాన్ని చదవలేకపోయింది. తనిఖీ స్థితిని చూడండి."
+
+#: src/window.rs:901
+msgid "Could not reload the subvolume list: {e}"
+msgstr "ఉపవాల్యూమ్‌ల జాబితాను మళ్ళీ లోడ్ చేయలేకపోయింది: {e}"
+
+#: src/appearance.rs:39
+msgid "Could not save appearance"
+msgstr "రూపాన్ని భద్రపరచలేకపోయింది"
+
+#: src/i18n.rs:343
+msgid "Could not save language: {error}"
+msgstr "భాషను భద్రపరచలేకపోయింది: {error}"
+
+#: src/session.rs:402
+msgid "Could not send the command to the administrator session: {e}"
+msgstr "నిర్వాహక సెషన్‌కు ఆదేశాన్ని పంపలేకపోయింది: {e}"
+
+#: src/window.rs:604
+msgid "Could not stop scrub: {e}"
+msgstr "తనిఖీని ఆపలేకపోయింది: {e}"
+
+#: src/window.rs:1038
+msgid "Could not verify compression of “{path}”: {e}"
+msgstr "“{path}” కుదింపును ధృవీకరించలేకపోయింది: {e}"
+
+#: src/storage_ui.rs:174
+msgid "Could not verify quota status"
+msgstr "కోటాల స్థితిని ధృవీకరించలేకపోయింది"
+
+#: src/appearance.rs:18
+msgid "Dark"
+msgstr "ముదురు"
+
+#: src/overview.rs:362
+msgid "Data"
+msgstr "డేటా"
+
+#: src/window.rs:1240
+msgid "Data already moved stays where it is; the remaining work will not be done. If it is running, the current chunk finishes before stopping."
+msgstr "ఇప్పటికే తరలించిన డేటా ఉన్నచోటే ఉంటుంది; మిగిలిన పని జరగదు. అది నడుస్తూ ఉంటే, ఆగే ముందు ప్రస్తుత భాగం పూర్తవుతుంది."
+
+#: src/overview.rs:363
+msgid "Data and metadata"
+msgstr "డేటా మరియు మెటాడేటా"
+
+#: src/window.rs:1202
+msgid "Data chunks to compact"
+msgstr "కుదించాల్సిన డేటా భాగాలు"
+
+#: src/overview.rs:427
+msgid "Device no. {id}"
+msgstr "పరికరం నం. {id}"
+
+#: src/overview.rs:31
+msgid "Device no. {id} is missing"
+msgstr "పరికరం నం. {id} కనబడలేదు"
+
+#: src/overview.rs:381
+msgid "Device sizes"
+msgstr "పరికరాల పరిమాణాలు"
+
+#: src/overview.rs:394
+msgid "Devices"
+msgstr "పరికరాలు"
+
+#: src/window.rs:776
+msgid "Disable quotas?"
+msgstr "కోటాలను అచేతనం చేయాలా?"
+
+#: src/storage_ui.rs:85
+msgid "Disabled"
+msgstr "అచేతనం"
+
+#: src/storage_ui.rs:58
+msgid "Disable…"
+msgstr "అచేతనం చేయి…"
+
+#: src/overview.rs:358
+msgid "Disk space distribution"
+msgstr "డిస్క్ స్థలం పంపిణీ"
+
+#: src/ops.rs:215
+msgid "Dismiss"
+msgstr "తీసివేయి"
+
+#: src/routines.rs:126
+msgid "Distribution timer for {mount}"
+msgstr "{mount} కోసం పంపిణీ టైమర్"
+
+#: src/window.rs:619
+msgid "Does not try to repair damaged data"
+msgstr "పాడైన డేటాను బాగుచేయడానికి ప్రయత్నించదు"
+
+#: src/window.rs:1195
+msgid "Empty only"
+msgstr "ఖాళీవి మాత్రమే"
+
+#: src/window.rs:765
+msgid "Enable quotas?"
+msgstr "కోటాలను ప్రారంభించాలా?"
+
+#: src/storage_ui.rs:48
+msgid "Enabled"
+msgstr "ప్రారంభించబడ్డాయి"
+
+#: src/storage_ui.rs:48
+msgid "Enabled (simple)"
+msgstr "ప్రారంభించబడ్డాయి (సరళం)"
+
+#: src/routines_ui.rs:27
+msgid "Enabled, but the timer is not running"
+msgstr "ప్రారంభించబడింది, కానీ టైమర్ నడవడం లేదు"
+
+#: src/storage_ui.rs:87
+msgid "Enable…"
+msgstr "ప్రారంభించు…"
+
+#: src/scrub_ui.rs:259
+msgid "Errors"
+msgstr "లోపాలు"
+
+#: src/overview.rs:417
+msgid "Errors per device"
+msgstr "పరికరం వారీగా లోపాలు"
+
+#: src/overview.rs:465
+msgid "Features"
+msgstr "విశేషాలు"
+
+#: src/balance_ui.rs:254 src/balance_ui.rs:256
+msgid "Finishing the current chunk"
+msgstr "ప్రస్తుత భాగాన్ని పూర్తి చేస్తోంది"
+
+#: src/appearance.rs:16
+msgid "Follow system"
+msgstr "వ్యవస్థను అనుసరించు"
+
+#: src/window.rs:1421
+msgid "General"
+msgstr "సాధారణం"
+
+#: src/routines_ui.rs:43
+msgid "Has not run yet"
+msgstr "ఇంకా నడవలేదు"
+
+#: src/window.rs:1203
+msgid "Higher: frees more space and takes longer"
+msgstr "ఎక్కువ: ఎక్కువ స్థలాన్ని ఖాళీ చేస్తుంది, ఎక్కువ సమయం పడుతుంది"
+
+#: src/overview.rs:51
+msgid "If Btrfs needs a new metadata chunk ({arg0} on disk) and there is no room, it will report “no space” even if there is space in data chunks. A balance (under “Maintenance”) can compact underused chunks and free space."
+msgstr "Btrfsకు కొత్త మెటాడేటా భాగం (డిస్క్‌పై {arg0}) అవసరమై, చోటు లేకపోతే, డేటా భాగాలలో స్థలం ఉన్నా “స్థలం లేదు” అని నివేదిస్తుంది. బ్యాలెన్స్ (“నిర్వహణ”లో) తక్కువగా ఉపయోగించిన భాగాలను కుదించి స్థలాన్ని ఖాళీ చేయగలదు."
+
+#: src/window.rs:1208
+msgid "Include metadata"
+msgstr "మెటాడేటాను చేర్చు"
+
+#: src/overview.rs:450
+msgid "Information"
+msgstr "సమాచారం"
+
+#: src/window.rs:725
+msgid "Interrupted; can be resumed"
+msgstr "అంతరాయం కలిగింది; కొనసాగించవచ్చు"
+
+#: src/window.rs:1006
+msgid "It currently has its own setting: {c}."
+msgstr "దీనికి ప్రస్తుతం సొంత అమరిక ఉంది: {c}."
+
+#: src/window.rs:1005
+msgid "It currently uses the mount setting."
+msgstr "ఇది ప్రస్తుతం మౌంట్ అమరికను ఉపయోగిస్తోంది."
+
+#: src/window.rs:1421 src/window.rs:94
+msgid "Keyboard shortcuts"
+msgstr "కీబోర్డ్ సత్వరమార్గాలు"
+
+#: src/overview.rs:452
+msgid "Label"
+msgstr "లేబుల్"
+
+#: src/window.rs:93 src/window.rs:97
+msgid "Language"
+msgstr "భాష"
+
+#: src/i18n.rs:340
+msgid "Language saved. Restart the application to apply it."
+msgstr "భాష భద్రపరచబడింది. వర్తింపజేయడానికి అనువర్తనాన్ని పునఃప్రారంభించండి."
+
+#: src/scrub_ui.rs:290
+msgid "Last scrub completed"
+msgstr "చివరి తనిఖీ పూర్తయింది"
+
+#: src/scrub_ui.rs:292
+msgid "Last scrub interrupted"
+msgstr "చివరి తనిఖీకి అంతరాయం కలిగింది"
+
+#: src/scrub_ui.rs:291
+msgid "Last scrub stopped"
+msgstr "చివరి తనిఖీ ఆపబడింది"
+
+#: src/routines_ui.rs:41
+msgid "Last: {arg0}{result}"
+msgstr "చివరిది: {arg0}{result}"
+
+#: src/appearance.rs:17
+msgid "Light"
+msgstr "లేత"
+
+#: src/window.rs:100
+msgid "Main menu"
+msgstr "ప్రధాన మెనూ"
+
+#: src/window.rs:131
+msgid "Maintenance"
+msgstr "నిర్వహణ"
+
+#: src/window.rs:228
+msgid "Maintenance requires administrator permissions"
+msgstr "నిర్వహణకు నిర్వాహక అనుమతి అవసరం"
+
+#: src/overview.rs:364
+msgid "Metadata"
+msgstr "మెటాడేటా"
+
+#: src/overview.rs:425
+msgid "Missing · {sub}"
+msgstr "కనబడలేదు · {sub}"
+
+#: src/balance_ui.rs:218
+msgid "Monitor progress"
+msgstr "పురోగతిని పర్యవేక్షించు"
+
+#: src/balance_ui.rs:128 src/window.rs:1361 src/window.rs:712
+msgid "Monitoring stopped"
+msgstr "పర్యవేక్షణ ఆగింది"
+
+#: src/storage_ui.rs:102
+msgid "Mount option"
+msgstr "మౌంట్ ఎంపిక"
+
+#: src/overview.rs:454
+msgid "Mount point"
+msgid_plural "Mount points"
+msgstr[0] "మౌంట్ పాయింట్"
+msgstr[1] "మౌంట్ పాయింట్‌లు"
+
+#: src/window.rs:987
+msgid "Mount setting"
+msgstr "మౌంట్ అమరిక"
+
+#: src/overview.rs:330
+msgid "Needs attention"
+msgstr "శ్రద్ధ అవసరం"
+
+#: src/routines_ui.rs:26
+msgid "Next: {arg0}"
+msgstr "తదుపరి: {arg0}"
+
+#: src/session.rs:460
+msgid "No administrator session"
+msgstr "నిర్వాహక సెషన్ లేదు"
+
+#: src/balance_ui.rs:272
+msgid "No balance running"
+msgstr "ఏ బ్యాలెన్స్ నడవడం లేదు"
+
+#: src/balance_ui.rs:86
+msgid "No balance to cancel"
+msgstr "రద్దు చేయడానికి బ్యాలెన్స్ లేదు"
+
+#: src/storage_ui.rs:105
+msgid "No compression (mount “compress” option)"
+msgstr "కుదింపు లేదు (మౌంట్ “compress” ఎంపిక)"
+
+#: src/overview.rs:423
+msgid "No data"
+msgstr "డేటా లేదు"
+
+#: src/overview.rs:265 src/scrub_ui.rs:38
+msgid "No errors"
+msgstr "లోపాలు లేవు"
+
+#: src/overview.rs:452
+msgid "No label"
+msgstr "లేబుల్ లేదు"
+
+#: src/balance_ui.rs:116 src/balance_ui.rs:133 src/balance_ui.rs:142
+#: src/window.rs:727
+msgid "No longer running"
+msgstr "ఇకపై నడవడం లేదు"
+
+#: src/routines_ui.rs:137
+msgid "No maintenance timers"
+msgstr "నిర్వహణ టైమర్లు లేవు"
+
+#: src/window.rs:141
+msgid "No mounted Btrfs filesystems"
+msgstr "మౌంట్ చేసిన Btrfs ఫైల్‌సిస్టమ్‌లు లేవు"
+
+#: src/balance_ui.rs:85
+msgid "No paused balance to resume"
+msgstr "కొనసాగించడానికి నిలిపివుంచిన బ్యాలెన్స్ లేదు"
+
+#: src/overview.rs:462
+msgid "Node and sector size"
+msgstr "నోడ్ మరియు సెక్టార్ పరిమాణం"
+
+#: src/window.rs:987
+msgid "None"
+msgstr "ఏదీ లేదు"
+
+#: src/session.rs:351
+msgid "Not authorized"
+msgstr "అధికారం లేదు"
+
+#: src/storage_ui.rs:99
+msgid "Only affects future writes; existing data is unchanged."
+msgstr "భవిష్యత్తు రాతలను మాత్రమే ప్రభావితం చేస్తుంది; ఉన్న డేటా మారదు."
+
+#: src/overview.rs:343
+msgid "Operation in progress"
+msgstr "చర్య జరుగుతోంది"
+
+#: src/balance_ui.rs:219
+msgid "Pause"
+msgstr "నిలిపివుంచు"
+
+#: src/balance_ui.rs:136
+msgid "Pause not confirmed"
+msgstr "నిలిపివుంచడం నిర్ధారించబడలేదు"
+
+#: src/balance_ui.rs:115 src/balance_ui.rs:127
+msgid "Paused; can be resumed"
+msgstr "నిలిపివుంచబడింది; కొనసాగించవచ్చు"
+
+#: src/balance_ui.rs:256
+msgid "Pausing…"
+msgstr "నిలిపివుంచుతోంది…"
+
+#: src/routines.rs:157 src/routines.rs:180
+msgid "Periodic balance"
+msgstr "క్రమానుగత బ్యాలెన్స్"
+
+#: src/routines.rs:125 src/routines.rs:157 src/routines.rs:180
+msgid "Periodic scrub"
+msgstr "క్రమానుగత తనిఖీ"
+
+#: src/scrub_ui.rs:283
+msgid "Press refresh to check"
+msgstr "చూడటానికి తాజాపరుచు నొక్కండి"
+
+#: src/balance_ui.rs:262
+msgid "Press “Monitor progress” to see how much remains"
+msgstr "ఎంత మిగిలి ఉందో చూడటానికి “పురోగతిని పర్యవేక్షించు” నొక్కండి"
+
+#: src/window.rs:1373
+msgid "Previous balance of “{title}”: {message}"
+msgstr "“{title}” మునుపటి బ్యాలెన్స్: {message}"
+
+#: src/storage_ui.rs:127
+msgid "Quota group {l}/{id}"
+msgstr "కోటా సమూహం {l}/{id}"
+
+#: src/storage_ui.rs:42
+msgid "Quotas"
+msgstr "కోటాలు"
+
+#: src/overview.rs:44
+msgid "Quotas are out of date"
+msgstr "కోటాలు పాతబడ్డాయి"
+
+#: src/storage_ui.rs:171 src/window.rs:800
+msgid "Quotas disabled"
+msgstr "కోటాలు అచేతనం చేయబడ్డాయి"
+
+#: src/storage_ui.rs:170 src/window.rs:800
+msgid "Quotas enabled"
+msgstr "కోటాలు ప్రారంభించబడ్డాయి"
+
+#: src/subvol_ui.rs:196
+msgid "Reading the list…"
+msgstr "జాబితాను చదువుతోంది…"
+
+#: src/scrub_ui.rs:208
+msgid "Reads all data and metadata and verifies their checksums. With redundant copies (DUP, RAID1…), it repairs damaged data."
+msgstr "మొత్తం డేటా మరియు మెటాడేటాను చదివి వాటి చెక్‌సమ్‌లను ధృవీకరిస్తుంది. అదనపు ప్రతులు (DUP, RAID1…) ఉంటే, పాడైన డేటాను బాగుచేస్తుంది."
+
+#: src/window.rs:1421
+msgid "Refresh"
+msgstr "తాజాపరుచు"
+
+#: src/subvol_ui.rs:95
+msgid "Reload the list"
+msgstr "జాబితాను మళ్ళీ లోడ్ చేయి"
+
+#: src/overview.rs:77
+msgid "Removing a device"
+msgstr "పరికరం తీసివేయబడుతోంది"
+
+#: src/overview.rs:78
+msgid "Replacing a device"
+msgstr "పరికరం మార్చబడుతోంది"
+
+#: src/routines_ui.rs:83
+msgid "Reported by {arg0}. Check scrub status under “Maintenance” for details."
+msgstr "{arg0} నివేదించింది. వివరాల కోసం “నిర్వహణ”లో తనిఖీ స్థితిని చూడండి."
+
+#: src/storage_ui.rs:57
+msgid "Rescan"
+msgstr "మళ్ళీ స్కాన్ చేయి"
+
+#: src/window.rs:783
+msgid "Rescanning quotas in the background"
+msgstr "నేపథ్యంలో కోటాలను మళ్ళీ స్కాన్ చేస్తోంది"
+
+#: src/overview.rs:79
+msgid "Resizing"
+msgstr "పరిమాణం మార్చబడుతోంది"
+
+#: src/balance_ui.rs:220 src/scrub_ui.rs:224
+msgid "Resume"
+msgstr "కొనసాగించు"
+
+#: src/scrub_ui.rs:286
+msgid "Resumed on {when}"
+msgstr "{when}న కొనసాగించబడింది"
+
+#: src/subvol_ui.rs:197
+msgid "Retry"
+msgstr "మళ్ళీ ప్రయత్నించు"
+
+#: src/routines_ui.rs:96
+msgid "Routines"
+msgstr "పనులు"
+
+#: src/scrub_ui.rs:207
+msgid "Scrub"
+msgstr "తనిఖీ"
+
+#: src/window.rs:686
+msgid "Scrub of “{title}”"
+msgstr "“{title}” తనిఖీ"
+
+#: src/scrub_ui.rs:289 src/window.rs:457
+msgid "Scrub running"
+msgstr "తనిఖీ నడుస్తోంది"
+
+#: src/subvol_ui.rs:101
+msgid "Show"
+msgstr "చూపు"
+
+#: src/window.rs:216
+msgid "Simulated data: read-only"
+msgstr "అనుకరణ డేటా: చదవడానికి మాత్రమే"
+
+#: src/subvol_ui.rs:244
+msgid "Snapshots without a source"
+msgstr "మూలం లేని స్నాప్‌షాట్‌లు"
+
+#: src/overview.rs:353
+msgid "Space"
+msgstr "స్థలం"
+
+#: src/window.rs:1218
+msgid "Start a balance on “{arg0}”?"
+msgstr "“{arg0}”పై బ్యాలెన్స్ ప్రారంభించాలా?"
+
+#: src/window.rs:627
+msgid "Start a scrub on “{arg0}”?"
+msgstr "“{arg0}”పై తనిఖీ ప్రారంభించాలా?"
+
+#: src/scrub_ui.rs:286
+msgid "Started on {when}"
+msgstr "{when}న ప్రారంభమైంది"
+
+#: src/balance_ui.rs:217 src/scrub_ui.rs:222
+msgid "Start…"
+msgstr "ప్రారంభించు…"
+
+#: src/window.rs:130 src/window.rs:153
+msgid "Status"
+msgstr "స్థితి"
+
+#: src/scrub_ui.rs:223
+msgid "Stop"
+msgstr "ఆపివేయి"
+
+#: src/window.rs:724
+msgid "Stopped; can be resumed"
+msgstr "ఆపబడింది; కొనసాగించవచ్చు"
+
+#: src/window.rs:777
+msgid "Subvolume sizes are no longer tracked and limits that depend on quotas, such as Snapper space limits (SPACE_LIMIT), are lost."
+msgstr "ఉపవాల్యూమ్ పరిమాణాలు ఇకపై లెక్కించబడవు, Snapper స్థల పరిమితులు (SPACE_LIMIT) వంటి కోటాలపై ఆధారపడే పరిమితులు పోతాయి."
+
+#: src/subvol_ui.rs:100
+msgid "Subvolumes"
+msgstr "ఉపవాల్యూమ్‌లు"
+
+#: src/balance_ui.rs:138
+msgid "Successful completion not confirmed"
+msgstr "విజయవంతంగా పూర్తయినట్లు నిర్ధారించబడలేదు"
+
+#: src/overview.rs:365
+msgid "System"
+msgstr "వ్యవస్థ"
+
+#: src/i18n.rs:365
+msgid "System language"
+msgstr "వ్యవస్థ భాష"
+
+#: src/session.rs:274
+msgid "The administrator session has closed"
+msgstr "నిర్వాహక సెషన్ మూసివేయబడింది"
+
+#: src/window.rs:938
+msgid "The administrator session has closed: “Maintenance” is locked again"
+msgstr "నిర్వాహక సెషన్ మూసివేయబడింది: “నిర్వహణ” మళ్ళీ తాళం వేయబడింది"
+
+#: src/session.rs:271
+msgid "The app is read-only with simulated data (BTRFS_GTK_ROOT)"
+msgstr "అనుకరణ డేటాతో అనువర్తనం చదవడానికి మాత్రమే ఉంది (BTRFS_GTK_ROOT)"
+
+#: src/window.rs:1362
+msgid "The balance continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "బ్యాలెన్స్ కెర్నల్‌లో కొనసాగుతోంది. మళ్ళీ పర్యవేక్షించడానికి “నిర్వహణ” తాళం తీయండి."
+
+#: src/routines_ui.rs:138
+msgid "The distribution does not provide any for Btrfs; the btrfsmaintenance package adds them. If you create a timer whose service runs btrfs scrub or btrfs balance on this filesystem, it will appear here."
+msgstr "పంపిణీ Btrfs కోసం ఏ టైమర్‌నూ అందించదు; btrfsmaintenance ప్యాకేజీ వాటిని చేర్చుతుంది. ఈ ఫైల్‌సిస్టమ్‌పై btrfs scrub లేదా btrfs balance నడిపే సేవ ఉన్న టైమర్‌ను మీరు సృష్టిస్తే, అది ఇక్కడ కనిపిస్తుంది."
+
+#: src/overview.rs:32
+msgid "The kernel cannot find it. Depending on the profile, the filesystem may continue operating in degraded mode or may not allow writes."
+msgstr "కెర్నల్ దాన్ని కనుగొనలేకపోతోంది. ప్రొఫైల్‌ను బట్టి, ఫైల్‌సిస్టమ్ క్షీణించిన స్థితిలో కొనసాగవచ్చు లేదా రాతలను అనుమతించకపోవచ్చు."
+
+#: src/overview.rs:344
+msgid "The kernel performs this operation; it continues even if you close the window."
+msgstr "ఈ చర్యను కెర్నల్ చేస్తుంది; మీరు విండోను మూసివేసినా కొనసాగుతుంది."
+
+#: src/routines_ui.rs:86
+msgid "The last run of “{arg0}” failed"
+msgstr "“{arg0}” చివరిసారి నడిచినప్పుడు విఫలమైంది"
+
+#: src/routines_ui.rs:82
+msgid "The last scheduled scrub found uncorrectable errors"
+msgstr "చివరి షెడ్యూల్ తనిఖీ సరిదిద్దలేని లోపాలను కనుగొంది"
+
+#: src/overview.rs:27
+msgid "The last scrub found errors"
+msgstr "చివరి తనిఖీ లోపాలను కనుగొంది"
+
+#: src/session.rs:310
+msgid "The operation is no longer running"
+msgstr "చర్య ఇకపై నడవడం లేదు"
+
+#: src/balance_ui.rs:123
+msgid "The outcome is unknown"
+msgstr "ఫలితం తెలియదు"
+
+#: src/balance_ui.rs:143
+msgid "The outcome is unknown: btrfs only reports it to the process that started it{freed}."
+msgstr "ఫలితం తెలియదు: btrfs దాన్ని ప్రారంభించిన ప్రాసెస్‌కు మాత్రమే నివేదిస్తుంది{freed}."
+
+#: src/window.rs:713
+msgid "The scrub continues in the kernel. Unlock “Maintenance” to resume monitoring."
+msgstr "తనిఖీ కెర్నల్‌లో కొనసాగుతోంది. మళ్ళీ పర్యవేక్షించడానికి “నిర్వహణ” తాళం తీయండి."
+
+#: src/window.rs:737
+msgid "The scrub is no longer running; check its status"
+msgstr "తనిఖీ ఇకపై నడవడం లేదు; దాని స్థితిని చూడండి"
+
+#: src/subvol_ui.rs:244
+msgid "The subvolume they were created from no longer exists"
+msgstr "వీటిని సృష్టించిన మూల ఉపవాల్యూమ్ ఇప్పుడు లేదు"
+
+#: src/storage_ui.rs:81
+msgid "This kernel does not expose it in /sys, or it could not be read."
+msgstr "ఈ కెర్నల్ దీన్ని /sysలో అందించదు, లేదా దాన్ని చదవలేకపోయింది."
+
+#: src/storage_ui.rs:86
+msgid "Track the space used by each subvolume and snapshot, at a performance cost."
+msgstr "పనితీరు తగ్గినా, ప్రతి ఉపవాల్యూమ్ మరియు స్నాప్‌షాట్ ఉపయోగించే స్థలాన్ని లెక్కిస్తుంది."
+
+#: src/overview.rs:372
+msgid "Unallocated"
+msgstr "కేటాయించనిది"
+
+#: src/overview.rs:50
+msgid "Unallocated space is low ({arg0})"
+msgstr "కేటాయించని స్థలం తక్కువగా ఉంది ({arg0})"
+
+#: src/subvol.rs:124
+msgid "Unexpected response from btrfs subvolume list"
+msgstr "btrfs subvolume list నుండి ఊహించని స్పందన"
+
+#: src/session.rs:440
+msgid "Unexpected response from the administrator session"
+msgstr "నిర్వాహక సెషన్ నుండి ఊహించని స్పందన"
+
+#: src/overview.rs:399
+msgid "Unknown size"
+msgstr "తెలియని పరిమాణం"
+
+#: src/storage_ui.rs:128
+msgid "Unknown sizes"
+msgstr "తెలియని పరిమాణాలు"
+
+#: src/balance_ui.rs:129 src/scrub_ui.rs:283
+msgid "Unknown status"
+msgstr "తెలియని స్థితి"
+
+#: src/overview.rs:375
+msgid "Unknown: a device size, chunk type or occupied space is missing"
+msgstr "తెలియదు: పరికర పరిమాణం, భాగం రకం లేదా ఆక్రమించిన స్థలం అందుబాటులో లేదు"
+
+#: src/window.rs:221
+msgid "Unlock"
+msgstr "తాళం తీయి"
+
+#: src/window.rs:229
+msgid "Unlocking asks for your password once. It applies to this entire tab while the app is open."
+msgstr "తాళం తీసేటప్పుడు మీ సంకేతపదం ఒక్కసారే అడుగుతుంది. అనువర్తనం తెరిచి ఉన్నంత వరకు అది ఈ మొత్తం ట్యాబ్‌కు వర్తిస్తుంది."
+
+#: src/scrub_ui.rs:294
+msgid "Unrecognized status"
+msgstr "గుర్తించని స్థితి"
+
+#: src/window.rs:1196
+msgid "Used < 10%"
+msgstr "వాడుక < 10%"
+
+#: src/window.rs:1197
+msgid "Used < 25%"
+msgstr "వాడుక < 25%"
+
+#: src/window.rs:1198
+msgid "Used < 50%"
+msgstr "వాడుక < 50%"
+
+#: src/window.rs:1209
+msgid "Usually unnecessary"
+msgstr "సాధారణంగా అనవసరం"
+
+#: src/storage_ui.rs:112
+msgid "View or change its own compression (btrfs property)"
+msgstr "దాని సొంత కుదింపును చూడండి లేదా మార్చండి (btrfs property)"
+
+#: src/ops.rs:201
+msgid "Waiting for authorization…"
+msgstr "అధికారం కోసం వేచి ఉంది…"
+
+#: src/ops.rs:212
+msgid "Warnings"
+msgstr "హెచ్చరికలు"
+
+#: src/ops.rs:403
+msgid "Warnings ({arg0})"
+msgstr "హెచ్చరికలు ({arg0})"
+
+#: src/window.rs:142
+msgid "When you mount one, it will appear here."
+msgstr "మీరు ఒకదాన్ని మౌంట్ చేసినప్పుడు, అది ఇక్కడ కనిపిస్తుంది."
+
+#: src/storage_ui.rs:80
+msgid "Whether quotas are enabled is unknown"
+msgstr "కోటాలు ప్రారంభించబడ్డాయో లేదో తెలియదు"
+
+#: src/window.rs:217
+msgid "With BTRFS_GTK_ROOT, the app displays data from that path, not the live system: it does not ask for a password or change anything."
+msgstr "BTRFS_GTK_ROOTతో అనువర్తనం నడుస్తున్న వ్యవస్థ డేటాను కాక ఆ పాత్‌లోని డేటాను చూపుతుంది: ఇది సంకేతపదం అడగదు, దేనినీ మార్చదు."
+
+#: src/window.rs:1012
+msgid "_Apply"
+msgstr "_అనువర్తించు"
+
+#: src/window.rs:1012 src/window.rs:1221 src/window.rs:630 src/window.rs:790
+msgid "_Cancel"
+msgstr "_రద్దుచేయి"
+
+#: src/window.rs:1242
+msgid "_Cancel balance"
+msgstr "_బ్యాలెన్స్‌ను రద్దు చేయి"
+
+#: src/window.rs:1242
+msgid "_Continue"
+msgstr "_కొనసాగించు"
+
+#: src/window.rs:778
+msgid "_Disable"
+msgstr "_అచేతనం చేయి"
+
+#: src/window.rs:767
+msgid "_Enable"
+msgstr "_చేతనం చేయి"
+
+#: src/window.rs:1221 src/window.rs:630
+msgid "_Start"
+msgstr "_ప్రారంభించు"
+
+#: src/main.rs:24
+msgid "btrfs Volumes"
+msgstr "btrfs వాల్యూమ్‌లు"
+
+#: src/scrub_ui.rs:37
+msgid "btrfs did not report an error summary"
+msgstr "btrfs లోపాల సారాంశాన్ని నివేదించలేదు"
+
+#: src/scrub_ui.rs:75
+msgid "btrfs did not report an error summary: it is unknown whether errors were found. Check scrub status."
+msgstr "btrfs లోపాల సారాంశాన్ని నివేదించలేదు: లోపాలు కనబడ్డాయో లేదో తెలియదు. తనిఖీ స్థితిని చూడండి."
+
+#: src/storage_ui.rs:202
+msgid "btrfs did not report the resulting compression"
+msgstr "btrfs తుది కుదింపును నివేదించలేదు"
+
+#: src/balance_ui.rs:139
+msgid "btrfs did not return its result{freed}."
+msgstr "btrfs తన ఫలితాన్ని తిరిగి ఇవ్వలేదు{freed}."
+
+#: src/balance_ui.rs:136
+msgid "btrfs does not show it as paused."
+msgstr "btrfs దాన్ని నిలిపివుంచినట్లు చూపడం లేదు."
+
+#: src/storage_ui.rs:149
+msgid "btrfs exited with code {arg0}"
+msgstr "btrfs కోడ్ {arg0}తో ముగిసింది"
+
+#: src/session.rs:438
+msgid "btrfs exited with code {code}"
+msgstr "btrfs కోడ్ {code}తో ముగిసింది"
+
+#: src/balance_ui.rs:121
+msgid "btrfs exited with code {c}."
+msgstr "btrfs కోడ్ {c}తో ముగిసింది."
+
+#: src/storage_ui.rs:172
+msgid "btrfs reported no error, but quotas are still disabled"
+msgstr "btrfs ఏ లోపాన్నీ నివేదించలేదు, కానీ కోటాలు ఇంకా అచేతనంగా ఉన్నాయి"
+
+#: src/storage_ui.rs:173
+msgid "btrfs reported no error, but quotas are still enabled"
+msgstr "btrfs ఏ లోపాన్నీ నివేదించలేదు, కానీ కోటాలు ఇంకా చేతనంగా ఉన్నాయి"
+
+#: src/storage_ui.rs:209
+msgid "btrfs reported no error, but the path still uses the mount compression setting"
+msgstr "btrfs ఏ లోపాన్నీ నివేదించలేదు, కానీ పాత్ ఇంకా మౌంట్ కుదింపు అమరికను ఉపయోగిస్తోంది"
+
+#: src/storage_ui.rs:210
+msgid "btrfs reported no error, but the resulting compression is “{v}”"
+msgstr "btrfs ఏ లోపాన్నీ నివేదించలేదు, కానీ తుది కుదింపు “{v}”"
+
+#: src/balance_ui.rs:129
+msgid "btrfs returned an unrecognized response."
+msgstr "btrfs గుర్తించని స్పందనను ఇచ్చింది."
+
+#: src/balance_ui.rs:116
+msgid "btrfs says it was paused, but it does not appear paused."
+msgstr "దాన్ని నిలిపివుంచినట్లు btrfs చెబుతోంది, కానీ అలా కనిపించడం లేదు."
+
+#: src/balance_ui.rs:128
+msgid "btrfs still reports that it is running."
+msgstr "అది నడుస్తోందని btrfs ఇంకా నివేదిస్తోంది."
+
+#: src/routines.rs:145
+msgid "btrfsmaintenance, for all filesystems it configures"
+msgstr "btrfsmaintenance, అది ఆకృతీకరించే అన్ని ఫైల్‌సిస్టమ్‌ల కోసం"
+
+#: src/scrub.rs:215
+msgid "checksum"
+msgstr "చెక్‌సమ్"
+
+#: src/overview.rs:271
+msgid "corruption (checksum)"
+msgstr "పాడవడం (చెక్‌సమ్)"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression"
+msgstr "తుది కుదింపును చదవలేకపోయింది"
+
+#: src/storage_ui.rs:205
+msgid "could not read the resulting compression ({err})"
+msgstr "తుది కుదింపును చదవలేకపోయింది ({err})"
+
+#: src/routines.rs:191
+msgid "daily"
+msgstr "రోజువారీ"
+
+#: src/subvol_ui.rs:62
+msgid "default"
+msgstr "అప్రమేయం"
+
+#: src/routines.rs:194
+msgid "disabled in its configuration"
+msgstr "దాని ఆకృతీకరణలో అచేతనం"
+
+#: src/overview.rs:270
+msgid "flush"
+msgstr "ఫ్లష్"
+
+#: src/overview.rs:272
+msgid "generation"
+msgstr "జనరేషన్"
+
+#: src/routines.rs:193
+msgid "monthly"
+msgstr "నెలవారీ"
+
+#: src/session.rs:341
+msgid "no input"
+msgstr "ఇన్‌పుట్ లేదు"
+
+#: src/session.rs:342
+msgid "no output"
+msgstr "అవుట్‌పుట్ లేదు"
+
+#: src/overview.rs:269 src/scrub.rs:216
+msgid "read"
+msgstr "చదవడం"
+
+#: src/subvol_ui.rs:65
+msgid "read-only"
+msgstr "చదవడానికి మాత్రమే"
+
+#: src/subvol_ui.rs:71
+msgid "snapshot of {arg0}"
+msgstr "{arg0} స్నాప్‌షాట్"
+
+#: src/scrub.rs:218
+msgid "superblock"
+msgstr "సూపర్‌బ్లాక్"
+
+#: src/routines_ui.rs:97
+msgid "systemd timers running btrfs scrub or btrfs balance on this filesystem: distribution timers and any you add."
+msgstr "ఈ ఫైల్‌సిస్టమ్‌పై btrfs scrub లేదా btrfs balance నడిపే systemd టైమర్లు: పంపిణీవి మరియు మీరు చేర్చినవి."
+
+#: src/scrub.rs:219
+msgid "total"
+msgstr "మొత్తం"
+
+#: src/storage_ui.rs:186
+msgid "unrecognized btrfs response: “{arg0}”"
+msgstr "btrfs నుండి గుర్తించని స్పందన: “{arg0}”"
+
+#: src/storage_ui.rs:185
+msgid "unrecognized btrfs response: “{line}”"
+msgstr "btrfs నుండి గుర్తించని స్పందన: “{line}”"
+
+#: src/storage_ui.rs:193
+msgid "unrecognized compression: “{v}”"
+msgstr "గుర్తించని కుదింపు: “{v}”"
+
+#: src/scrub.rs:217
+msgid "verification"
+msgstr "ధృవీకరణ"
+
+#: src/routines.rs:192
+msgid "weekly"
+msgstr "వారంవారీ"
+
+#: src/overview.rs:268
+msgid "write"
+msgstr "రాయడం"
+
+#: src/storage_ui.rs:17
+msgid "{alg}, level {level}"
+msgstr "{alg}, స్థాయి {level}"
+
+#: src/overview.rs:205
+msgid "{arg0} allocated; used space is unknown"
+msgstr "{arg0} కేటాయించబడింది; ఉపయోగించిన స్థలం తెలియదు"
+
+#: src/routines_ui.rs:87
+msgid "{arg0} ended with “{res}” (code {code}). See the system log (journalctl -u {arg1}) for details."
+msgstr "{arg0} “{res}”తో ముగిసింది (కోడ్ {code}). వివరాల కోసం వ్యవస్థ లాగ్ (journalctl -u {arg1}) చూడండి."
+
+#: src/storage_ui.rs:160
+msgid "{arg0} exclusive"
+msgstr "{arg0} ప్రత్యేకం"
+
+#: src/overview.rs:374
+msgid "{arg0} free for new chunks of any type"
+msgstr "ఏ రకమైన కొత్త భాగాలకైనా {arg0} ఖాళీ"
+
+#: src/scrub_ui.rs:331
+msgid "{arg0} of {arg1}"
+msgstr "{arg1}లో {arg0}"
+
+#: src/storage_ui.rs:49
+msgid "{arg0} quota groups"
+msgstr "{arg0} కోటా సమూహాలు"
+
+#: src/storage_ui.rs:159
+msgid "{arg0} referenced"
+msgstr "{arg0} సూచించబడింది"
+
+#: src/storage_ui.rs:158
+msgid "{arg0} referenced, {arg1} exclusive"
+msgstr "{arg0} సూచించబడింది, {arg1} ప్రత్యేకం"
+
+#: src/overview.rs:203
+msgid "{arg0} used of {arg1} allocated"
+msgstr "కేటాయించిన {arg1}లో {arg0} ఉపయోగించబడింది"
+
+#: src/overview.rs:204
+msgid "{arg0} used; allocated space is unknown"
+msgstr "{arg0} ఉపయోగించబడింది; కేటాయించిన స్థలం తెలియదు"
+
+#: src/scrub_ui.rs:48
+msgid "{c} corrected"
+msgstr "{c} సరిదిద్దబడ్డాయి"
+
+#: src/balance_ui.rs:314
+msgid "{c} of about {e} chunks"
+msgstr "సుమారు {e}లో {c} భాగాలు"
+
+#: src/balance_ui.rs:320
+msgid "{l}% remaining"
+msgstr "{l}% మిగిలి ఉంది"
+
+#: src/window.rs:1010
+msgid "{now} The change only affects future writes. “None” disables compression even if the mount enables it."
+msgstr "{now} ఈ మార్పు భవిష్యత్తు రాతలను మాత్రమే ప్రభావితం చేస్తుంది. మౌంట్ ప్రారంభించినా “ఏదీ లేదు” కుదింపును అచేతనం చేస్తుంది."
+
+#: src/balance_ui.rs:317
+msgid "{n} considered"
+msgstr "{n} పరిశీలించబడ్డాయి"
+
+#: src/overview.rs:38
+msgid "{n} disk error recorded"
+msgid_plural "{n} disk errors recorded"
+msgstr[0] "{n} డిస్క్ లోపం నమోదైంది"
+msgstr[1] "{n} డిస్క్ లోపాలు నమోదయ్యాయి"
+
+#: src/ops.rs:310
+msgid "{n} operations in progress"
+msgstr "{n} చర్యలు జరుగుతున్నాయి"
+
+#: src/subvol_ui.rs:226
+msgid "{n} snapshot"
+msgid_plural "{n} snapshots"
+msgstr[0] "{n} స్నాప్‌షాట్"
+msgstr[1] "{n} స్నాప్‌షాట్‌లు"
+
+#: src/subvol_ui.rs:201
+msgid "{n} subvolume"
+msgid_plural "{n} subvolumes"
+msgstr[0] "{n} ఉపవాల్యూమ్"
+msgstr[1] "{n} ఉపవాల్యూమ్‌లు"
+
+#: src/scrub_ui.rs:289
+msgid "{started} · continues even if you close the window"
+msgstr "{started} · మీరు విండోను మూసివేసినా కొనసాగుతుంది"
+
+#: src/scrub_ui.rs:291 src/scrub_ui.rs:292
+msgid "{started}{lasted} · can be resumed"
+msgstr "{started}{lasted} · కొనసాగించవచ్చు"
+
+#: src/overview.rs:65
+msgid "{summary}. Btrfs corrected them using another copy; if they recur, the device may be failing."
+msgstr "{summary}. Btrfs మరొక ప్రతిని ఉపయోగించి వాటిని సరిదిద్దింది; అవి మళ్ళీ జరిగితే, పరికరం పాడవుతూ ఉండవచ్చు."
+
+#: src/overview.rs:67
+msgid "{summary}. Btrfs does not indicate that they were corrected. Check scrub status under “Maintenance”; if they recur, the device may be failing."
+msgstr "{summary}. అవి సరిదిద్దబడ్డాయని Btrfs చెప్పడం లేదు. “నిర్వహణ”లో తనిఖీ స్థితిని చూడండి; అవి మళ్ళీ జరిగితే, పరికరం పాడవుతూ ఉండవచ్చు."
+
+#: src/overview.rs:63
+msgid "{summary}. Uncorrectable errors indicate damaged data without a good copy: recover those files from a backup."
+msgstr "{summary}. సరిదిద్దలేని లోపాలు అంటే మంచి ప్రతి లేని పాడైన డేటా: ఆ ఫైళ్ళను బ్యాకప్ నుండి తిరిగి పొందండి."
+
+#: src/scrub_ui.rs:334
+msgid "{t} remaining"
+msgstr "{t} మిగిలి ఉంది"
+
+#: src/scrub_ui.rs:51
+msgid "{u} uncorrected"
+msgstr "{u} సరిదిద్దబడలేదు"
+
+#: src/window.rs:1127
+msgid "“Maintenance” is locked"
+msgstr "“నిర్వహణ” తాళం వేయబడింది"
+
+#: src/i18n.rs:372
+msgctxt "language autonym"
+msgid "English"
+msgstr "తెలుగు"
+
+# TODO: translate (English fallback)
+#: src/management.rs:152
+msgid "Add device"
+msgstr "Add device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:109
+msgid "Allow writing"
+msgstr "Allow writing"
+
+# TODO: translate (English fallback)
+#: src/management.rs:304
+msgid "Apply"
+msgstr "Apply"
+
+# TODO: translate (English fallback)
+#: src/management.rs:165
+msgid "Backups"
+msgstr "Backups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:119
+msgid "Change label"
+msgstr "Change label"
+
+# TODO: translate (English fallback)
+#: src/management.rs:141
+msgid "Clear stale quota groups"
+msgstr "Clear stale quota groups"
+
+# TODO: translate (English fallback)
+#: src/management.rs:270
+msgid "Continue"
+msgstr "Continue"
+
+# TODO: translate (English fallback)
+#: src/management.rs:158
+msgid "Convert data profile"
+msgstr "Convert data profile"
+
+# TODO: translate (English fallback)
+#: src/management.rs:99
+msgid "Create read-only snapshot"
+msgstr "Create read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:94
+msgid "Create subvolume"
+msgstr "Create subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:131
+msgid "Create swap file"
+msgstr "Create swap file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:105
+msgid "Create writable snapshot"
+msgstr "Create writable snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:195
+msgid "Data on the new device may be lost. Check the device carefully."
+msgstr "Data on the new device may be lost. Check the device carefully."
+
+# TODO: translate (English fallback)
+#: src/management.rs:134
+msgid "Defragment folder"
+msgstr "Defragment folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:117
+msgid "Delete subvolume"
+msgstr "Delete subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:185
+msgid "Destination folder"
+msgstr "Destination folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:150
+msgid "Device ID"
+msgstr "Device ID"
+
+# TODO: translate (English fallback)
+#: src/management.rs:151
+msgid "Device IDs"
+msgstr "Device IDs"
+
+# TODO: translate (English fallback)
+#: src/management.rs:169
+msgid "Export snapshot"
+msgstr "Export snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:118
+msgid "Filesystem"
+msgstr "Filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:292
+msgid "Fill in the required fields and use absolute paths."
+msgstr "Fill in the required fields and use absolute paths."
+
+# TODO: translate (English fallback)
+#: src/management.rs:92
+msgid "Folder"
+msgstr "Folder"
+
+# TODO: translate (English fallback)
+#: src/management.rs:182
+msgid "Import snapshot"
+msgstr "Import snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:115
+msgid "Limit (10G, none)"
+msgstr "Limit (10G, none)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:145
+msgid "Limit scrub speed per device"
+msgstr "Limit scrub speed per device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:114
+msgid "Limit space"
+msgstr "Limit space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:108
+msgid "Make read-only"
+msgstr "Make read-only"
+
+# TODO: translate (English fallback)
+#: src/management.rs:37 src/window.rs:136
+msgid "Management"
+msgstr "Management"
+
+# TODO: translate (English fallback)
+#: src/management.rs:149
+msgid "New device (/dev/…)"
+msgstr "New device (/dev/…)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:91
+msgid "New path"
+msgstr "New path"
+
+# TODO: translate (English fallback)
+#: src/management.rs:172
+msgid "New stream file"
+msgstr "New stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:45
+msgid "No mount point"
+msgstr "No mount point"
+
+# TODO: translate (English fallback)
+#: src/management.rs:202
+msgid "Only import trusted streams. Untrusted streams can damage your files."
+msgstr "Only import trusted streams. Untrusted streams can damage your files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:346
+msgid "Operation failed"
+msgstr "Operation failed"
+
+# TODO: translate (English fallback)
+#: src/management.rs:175
+msgid "Parent for incremental export (optional)"
+msgstr "Parent for incremental export (optional)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:171
+msgid "Read-only snapshot"
+msgstr "Read-only snapshot"
+
+# TODO: translate (English fallback)
+#: src/management.rs:138
+msgid "Recompress folder with Zstd"
+msgstr "Recompress folder with Zstd"
+
+# TODO: translate (English fallback)
+#: src/management.rs:200
+msgid "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+msgstr "Recursive operation. Shared extents may be duplicated, increasing disk usage."
+
+# TODO: translate (English fallback)
+#: src/management.rs:153
+msgid "Remove device"
+msgstr "Remove device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:154
+msgid "Replace device"
+msgstr "Replace device"
+
+# TODO: translate (English fallback)
+#: src/management.rs:164
+msgid "Reset error counters"
+msgstr "Reset error counters"
+
+# TODO: translate (English fallback)
+#: src/management.rs:124
+msgid "Resize filesystem"
+msgstr "Resize filesystem"
+
+# TODO: translate (English fallback)
+#: src/management.rs:110
+msgid "Set as default"
+msgstr "Set as default"
+
+# TODO: translate (English fallback)
+#: src/management.rs:120
+msgid "Shared and exclusive space"
+msgstr "Shared and exclusive space"
+
+# TODO: translate (English fallback)
+#: src/management.rs:125
+msgid "Size (+10G, -2G, 1:max)"
+msgstr "Size (+10G, -2G, 1:max)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:132
+msgid "Size (2G)"
+msgstr "Size (2G)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:146
+msgid "Speed (50M, 0)"
+msgstr "Speed (50M, 0)"
+
+# TODO: translate (English fallback)
+#: src/management.rs:90
+msgid "Subvolume"
+msgstr "Subvolume"
+
+# TODO: translate (English fallback)
+#: src/management.rs:95
+msgid "Subvolume properties"
+msgstr "Subvolume properties"
+
+# TODO: translate (English fallback)
+#: src/management.rs:127
+msgid "Sync pending writes"
+msgstr "Sync pending writes"
+
+# TODO: translate (English fallback)
+#: src/management.rs:204
+msgid "The export is private to root. A failed transfer may leave an incomplete file."
+msgstr "The export is private to root. A failed transfer may leave an incomplete file."
+
+# TODO: translate (English fallback)
+#: src/management.rs:206
+msgid "The recorded error counts will be lost."
+msgstr "The recorded error counts will be lost."
+
+# TODO: translate (English fallback)
+#: src/management.rs:194
+msgid "This changes future mounts and may affect startup."
+msgstr "This changes future mounts and may affect startup."
+
+# TODO: translate (English fallback)
+#: src/management.rs:197
+msgid "This may relocate data or reduce redundancy. Check your backup first."
+msgstr "This may relocate data or reduce redundancy. Check your backup first."
+
+# TODO: translate (English fallback)
+#: src/management.rs:193
+msgid "This permanently deletes the selected subvolume and its files."
+msgstr "This permanently deletes the selected subvolume and its files."
+
+# TODO: translate (English fallback)
+#: src/management.rs:184
+msgid "Trusted stream file"
+msgstr "Trusted stream file"
+
+# TODO: translate (English fallback)
+#: src/management.rs:220 src/management.rs:50
+msgid "Update the administrator helper before using these actions"
+msgstr "Update the administrator helper before using these actions"
+
+msgid "Check unmounted filesystem…"
+msgstr "మౌంట్ చేయని ఫైల్‌సిస్టమ్‌ను తనిఖీ చేయి…"
+
+msgid "Check unmounted filesystem"
+msgstr "మౌంట్ చేయని ఫైల్‌సిస్టమ్‌ను తనిఖీ చేయి"
+
+msgid "btrfs check --readonly reads the whole filesystem and reports any errors. It changes nothing. On large disks it can take a long time."
+msgstr "btrfs check --readonly మొత్తం ఫైల్‌సిస్టమ్‌ను చదివి ఏవైనా లోపాలు ఉంటే తెలియజేస్తుంది. ఇది దేనినీ మార్చదు. పెద్ద డిస్క్‌లలో చాలా సమయం పట్టవచ్చు."
+
+msgid "No unmounted Btrfs filesystems"
+msgstr "మౌంట్ చేయని Btrfs ఫైల్‌సిస్టమ్‌లు లేవు"
+
+msgid "Check"
+msgstr "తనిఖీ చేయి"
+
+msgid "No errors found"
+msgstr "లోపాలు ఏవీ కనబడలేదు"
+
+msgid "Errors found"
+msgstr "లోపాలు కనబడ్డాయి"
+
+msgid "Check cancelled"
+msgstr "తనిఖీ రద్దయింది"
+
+msgid "A check is already running on this filesystem"
+msgstr "ఈ ఫైల్‌సిస్టమ్‌లో ఇప్పటికే తనిఖీ జరుగుతోంది"
