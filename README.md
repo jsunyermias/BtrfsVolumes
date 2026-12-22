@@ -5,7 +5,9 @@ in Rust with GTK 4 and libadwaita. It exposes existing Btrfs and btrfs-progs
 functionality. It does not implement a separate storage engine or create
 systemd timers.
 
-![btrfs Volumes showing space allocation and mounted devices](docs/overview.png)
+[![btrfs Volumes — Space allocation and device capacity](docs/overview.png)](docs/SCREENSHOTS.md)
+
+[Browse all 55 screenshots by task](docs/SCREENSHOTS.md)
 
 ## Features
 
